@@ -389,6 +389,44 @@ linear-gradient(115deg,rgba(255,255,255,.06) 0 16%,transparent 16%),radial-gradi
 }
 @media(prefers-reduced-motion:no-preference){.cd{transition:transform .2s,box-shadow .2s}}
 </style>
+<style id="ls">
+/* Landscape phones: two cards side by side, compact */
+@media (orientation:landscape) and (max-height:520px){
+main{padding:6px 14px 16px!important}
+.hdr{margin:0 auto 6px!important;padding:0 12px 6px;border-radius:14px}
+.hdr .brand{padding:3px 10px!important;margin:0 -12px!important}
+.hdr .brand .lg img{height:34px;width:34px}
+.hdr .brand a:not(.lg){font-size:18px!important;padding-bottom:2px}
+.hdr .gbar{margin-top:4px!important;padding:4px 10px!important}
+.hero{margin:2px 0 4px}.hero h1,.hero .sub:not(.tn){display:none}.hero .eb{font-size:11px}
+.tabs{margin:4px 0!important;gap:5px!important}.tabs .tab{padding:4px 9px!important;font-size:12px!important}
+.chips,.rtabs{margin:0 0 4px!important}.chip{padding:2px 9px!important;font-size:12px!important}
+.duel{flex-wrap:nowrap!important;flex-direction:row!important;gap:6px!important;align-items:stretch}
+.duel .cd{flex:1 1 0!important;min-width:0;max-width:none!important;width:auto!important;padding:10px 12px 8px!important;border-radius:16px}
+.duel .vs{width:42px;height:42px;font-size:18px;border-width:2px;margin:0!important;align-self:center}
+.cd .who{gap:10px!important;margin:0 0 6px!important}
+.cd .who::before{display:none}
+.cd .who .ph{width:60px!important;height:60px!important;font-size:20px!important;border-width:3px}
+.cd .who .av .dia{width:30px;height:30px;right:-10px;bottom:-6px}
+.cd .fn{font-size:11px!important;letter-spacing:.14em}
+.cd .sn{font-size:clamp(20px,3.6vw,30px)!important}
+.cd .who .nm .fg{width:20px;height:14px}.cd .who .nm .cn{font-size:11px}
+.cd .who .cp{margin-top:3px;font-size:11px;gap:5px}.cd .who .cp .pos{font-size:10px;padding:2px 6px}
+.cd .fx{margin:0 0 6px;padding:5px 9px;gap:8px;border-radius:10px}
+.cd .fx small{display:none}.cd .fx strong{font-size:13px}.cd .fx span{font-size:10.5px}
+.cd .dt{width:30px;font-size:8px}.cd .dt b{font-size:16px}
+.cd .sts{padding:3px 0;gap:4px}.cd .st b{font-size:17px}.cd .st i{font-size:8px}
+.cd .bars{margin-top:5px;gap:4px}
+.cd .fb{height:50px}.duel.intro>.cd,.duel.intro>.vs{animation:none!important}.cd .who .cp .agx{display:none}.cd .sts .st{padding:3px 2px!important}.cd .bars{padding-top:0}.cd .fb .fv,.cd .fv{font-size:11px}
+.cd .fo{font-size:9.5px!important;padding:1px 5px!important}.cd .fs{font-size:10.5px}.cd .fl{font-size:10px}
+.cd.on{transform:none}
+.nav2{margin-top:6px}.nav2 button{padding:5px 12px;font-size:12px}
+.hero{display:none!important}
+.rh{display:block!important;margin-bottom:4px!important}.rh .cn{display:none}.rh .eb{font-size:11px;margin:0}
+.hdr .gbar .gb2{display:none}.hdr .gbar{padding:3px 8px 3px 12px!important}.hdr .gbtn{padding:4px 11px!important;font-size:12px!important}
+.stat{margin-top:4px;min-height:0;font-size:12px}
+}
+</style>
 <script>
 /* Telegram Mini App: loads the SDK only when opened inside Telegram */
 const TGBOT='Pitchduel_bot';let TG=null;
@@ -396,7 +434,7 @@ const inTG=/tgWebApp/.test(location.hash+location.search)||!!window.TelegramWebv
 function tgB64(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 function tgUnB64(s){try{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return decodeURIComponent(escape(atob(s)))}catch(e){return''}}
 function tgStartParam(){try{const u=new URLSearchParams(location.search).get('tgWebAppStartParam');if(u)return u;const h=new URLSearchParams(location.hash.slice(1)).get('tgWebAppStartParam');if(h)return h}catch(e){}return(TG&&TG.initDataUnsafe&&TG.initDataUnsafe.start_param)||''}
-function tgInit(){const W=window.Telegram&&Telegram.WebApp;if(!W||!(W.initData||inTG))return;TG=W;try{TG.ready();TG.expand();TG.setHeaderColor('#0A1812');TG.setBackgroundColor('#0A1812')}catch(e){}
+function tgInit(){const W=window.Telegram&&Telegram.WebApp;if(!W||!(W.initData||inTG))return;TG=W;try{TG.ready();TG.expand();try{if(TG.unlockOrientation)TG.unlockOrientation()}catch(e){}TG.setHeaderColor('#0A1812');TG.setBackgroundColor('#0A1812')}catch(e){}
  const sp=tgStartParam();if(sp&&sp[0]==='r'){const r=tgUnB64(sp.slice(1)).trim();try{if(/^[A-Za-z0-9_.\- ]{2,20}$/.test(r)&&!localStorage.getItem('pd_ref'))localStorage.setItem('pd_ref',r)}catch(e){}}
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a||!TG)return;const h=a.href;if(h.indexOf(location.origin)===0&&a.target!=='_blank')return;e.preventDefault();/^https:\/\/t\.me\//.test(h)?TG.openTelegramLink(h):TG.openLink(h)},true)}
 {const sc=document.createElement('script');sc.async=true;sc.src='https://telegram.org/js/telegram-web-app.js';sc.onload=()=>{tgInit();if(TG&&window.draw)try{draw()}catch(e){}};document.head.appendChild(sc)}
