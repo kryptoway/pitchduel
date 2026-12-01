@@ -47,6 +47,21 @@ for q in pr['pairs']:
     for s in 'ab':
         if q[s]['id'] not in pl: warn(f"pairs {q['id']}: brak zawodnika {q[s]['id']} w dashboardzie")
     if q.get('result') not in (None, 'A', 'B', 'void'): warn(f"pairs {q['id']}: zły result {q.get('result')}")
+
+# 5) wyniki meczow: zapis ZAWSZE gospodarz:gosc u obu klubow (gra sama odwraca dla gosci)
+for key, fx in d.get('fx', {}).items():
+    for club, v in fx.items():
+        o = fx.get(v.get('o'))
+        if v.get('h') == 1 and v.get('s') and o and o.get('h') == 0 and o.get('s') and o['s'] != v['s']:
+            warn(f"wynik {key} {club}-{v['o']}: {v['s']} vs {o['s']} (obie strony maja miec ten sam zapis gospodarz:gosc)")
+        if v.get('s') and not re.fullmatch(r'\d+:\d+', v['s']): warn(f"wynik {key} {club}: zly format {v['s']}")
+
+# 6) runda z punktami, ale bez wpisow goli/asyst (rozbicie na rundy): to lista zaleglosci, nie blad
+for c in d['comps']:
+    for i, r in enumerate(c['rounds']):
+        has_pts = any(i < len(p['pts'].get(c['id'], [])) and isinstance(p['pts'][c['id']][i], (int, float)) for p in d['players'])
+        if has_pts and c['id'] >= 'c136' and not d.get('gi', {}).get(f"{c['id']}|{r}"):
+            warn(f"{c['id']}|{r}: sa punkty, ale brak golow/asyst w rundzie (gi)")
 import subprocess,sys as _s,os
 if subprocess.run([_s.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'refresh_pairs.py'),'--check'],capture_output=True).returncode: warn('pairs.json nieaktualny wzgledem dashboardu (avg/played/best/forma): uruchom python3 tools/refresh_pairs.py')
 print(f'\nSprawdzono. Uwag: {issues}')
