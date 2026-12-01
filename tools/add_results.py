@@ -56,6 +56,7 @@ def main():
         if fh['o'] != aw or fa['o'] != h: err.append(f'{h}-{aw}: rywale w terminarzu to {fh["o"]}/{fa["o"]}'); continue
         if fh['h'] != 1 or fa['h'] != 0: err.append(f'{h}-{aw}: gospodarz w terminarzu jest odwrotnie (h/a). Sprawdz kolejnosc.'); continue
         changes.append(f'{h} {sc} {aw}')
+        if fh.get('s') and fh['s'] != sc: print(f'UWAGA: {h}-{aw} mial wynik {fh["s"]}, zmieniam na {sc}')
         fh['s'] = fa['s'] = sc
         club = {h, aw}; hs, as_ = map(int, sc.split(':'))
         got = {}
