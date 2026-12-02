@@ -1,0 +1,37 @@
+name: Lineups
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lineups-data
+  cancel-in-progress: false
+jobs:
+  lineups:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Previous lineups.json
+        run: |
+          if git fetch -q origin lineups-data:refs/remotes/origin/lineups-data 2>/dev/null; then
+            git show origin/lineups-data:lineups.json > prev.json || echo '{}' > prev.json
+          else
+            echo '{}' > prev.json
+          fi
+      - name: Update
+        id: upd
+        run: python3 tools/lineups.py prev.json lineups.json
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          LINEUP_SOURCES: apif
+      - name: Publish to lineups-data branch
+        if: steps.upd.outputs.changed == 'true'
+        run: |
+          mkdir /tmp/pub && cp lineups.json /tmp/pub/ && cd /tmp/pub
+          git init -q -b lineups-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lineups.json && git commit -qm "lineups data"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" lineups-data

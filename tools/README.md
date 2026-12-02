@@ -10,3 +10,6 @@ Narzędzia:
 - `add_results.py wyniki.json [--write] [--ledger KATALOG]` — wpisuje wyniki jednej paczki (punkty, wynik, gole, asysty), waliduje i jest bezpieczny przy ponownym uruchomieniu.
 - `check.py` — tylko odczyt, kontrola spójności.
 - `refresh_pairs.py [--check]`, `grade.py [--write]`, `archive_month.py` — pary i ocena.
+
+- `lineups.py prev.json out.json` — składy przed meczem (workflow `lineups.yml`, co 5 min, wynik na gałęzi `lineups-data`). Dla meczów z `status.json` w oknie od 70 do 10 min przed startem pyta źródła co ok. 10 min, aż skład będzie znany (potem przestaje pytać o ten mecz); zapisuje per zawodnik `xi` / `bench` / `out` (poza kadrą meczową; tylko gdy pewne, przy niejednoznacznym nazwisku brak etykiety). Źródła: `LINEUP_SOURCES=apif` (API-Football, klucz w sekrecie `API_FOOTBALL_KEY`), opcjonalnie `espn` (publiczny, nieoficjalny, eksperymentalny — włączać dopiero po teście w Actions). Własny dzienny bezpiecznik `LINEUP_LIMIT` (domyślnie 40). Dashboard pokazuje znacznik przy zawodniku i w pasku statusu.
+- `parse_ev.py zdarzenia.txt COMP RUNDA out.json` — zamienia zdarzenia meczów ze sport.fun (strzelcy i asystenci) na plik dla `add_results.py`.
