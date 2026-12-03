@@ -60,7 +60,8 @@ def soccer_tags(call):
                     t=t.strip()
                     if t and t not in ids and t!='1':ids.append(t)   # '1' = ogolny tag "Sports"
     except Exception as e:print('sports:',e)
-    return ids[:12]
+    print('tagi:',len(ids),ids[:60])
+    return ids[:60]
 def fetch_events(call,tags):
     seen={};tried=[];cur=None
     for tg in tags:
@@ -165,12 +166,11 @@ def run(prev,now,call=get):
                 if res:slug=e.get('slug');break
         if res:
             h,d,a=pct(*res[:3]);m={'m':f"{g['h']} v {g['a']}",'ko':g['ko'].strftime('%Y-%m-%d %H:%M'),'h':h,'d':d,'a':a,'vol':int(res[3]),'slug':slug,'at':now.astimezone(LN.TZ).strftime('%d %b %H:%M')}
-        elif old:m=dict(old)
+        elif old and (old.get('vol') or 0)>=MINVOL:m=dict(old)
         else:
             if not frozen:
-                ts=[t for t in toks(g['h'])|toks(g['a']) if len(t)>=4]
-                c=[(e.get('title') or '')[:60] for e in events if any(t in norm(e.get('title')) for t in ts)][:3]
-                print('brak:',g['m'] if 'm' in g else f"{g['h']} v {g['a']}",'| kandydaci:',c)
+                c=[(e.get('title') or '')[:70] for e in events if any(same_team(x,g['h']) or same_team(x,g['a']) for x in ev_teams(e) if x)][:4]
+                print('brak:',f"{g['h']} v {g['a']}",'| kandydaci:',c)
             continue
         out['matches'][k]=m
         for pid in g['ids']:
