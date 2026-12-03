@@ -106,85 +106,81 @@ def yes_price(m):
         i=outs.index('yes') if 'yes' in outs else 0
         v=float(pr[i]);return v if 0<=v<=1 else None
     except Exception:return None
-def read_event(e,h,a):
-    """-> (ph,pd,pa,volume) albo None. h,a = nazwy druzyn wg NASZEGO terminarza."""
-    th,ta=ev_teams(e);flip=None
-    if th and ta:
-        if same_team(th,h) and same_team(ta,a):flip=False
-        elif same_team(th,a) and same_team(ta,h):flip=True
-    if flip is None:return None
+def read_event(e,club):
+    """-> (p_klubu,p_remis,p_rywala,volume) albo None. club = kod naszego klubu (np. 'FCB')."""
+    th,ta=ev_teams(e)
+    if not th or not ta:return None
+    if code_of(th)==club:other=ta
+    elif code_of(ta)==club:other=th
+    else:return None
     got={};vol=0.0
     for m in e.get('markets') or []:
-        txt=' '.join(str(m.get(k) or '') for k in('groupItemTitle','question','sportsMarketType'))
         smt=str(m.get('sportsMarketType') or '').lower()
         if smt and smt!='moneyline':continue
         if BAD.search(m.get('groupItemTitle') or '') or BAD.search(m.get('question') or ''):continue
         p=yes_price(m)
         if p is None:continue
         q=(m.get('groupItemTitle') or m.get('question') or '')
+        subj=re.sub(r'^will\s+|\s+(win|end|beat).*$','',q,flags=re.I)
         if re.search(r'draw|tie',q,re.I):role='d'
-        elif same_team(re.sub(r'^will\s+|\s+(win|end|beat).*$','',q,flags=re.I),h):role='h'
-        elif same_team(re.sub(r'^will\s+|\s+(win|end|beat).*$','',q,flags=re.I),a):role='a'
+        elif code_of(subj)==club:role='c'
+        elif same_team(subj,other):role='o'
         else:continue
-        got[role]=p;
+        got[role]=p
         try:vol+=float(m.get('volumeNum') or m.get('volume') or 0)
         except Exception:pass
-    if set(got)!={'h','d','a'}:return None
+    if set(got)!={'c','d','o'}:return None
     s=sum(got.values())
-    if s<0.93 or s>1.12:return None           # ceny 3 wynikow musza sumowac sie do ok. 100% (inaczej rynek nieplynny/niespojny)
-    if vol<MINVOL:return None                  # zbyt cienki rynek = niewiarygodna cena
-    return got['h']/s,got['d']/s,got['a']/s,vol
+    if s<0.93 or s>1.12:return None           # ceny 3 wynikow musza sumowac sie do ok. 100%
+    if vol<MINVOL:return None
+    return got['c']/s,got['d']/s,got['o']/s,vol
 def pct(ph,pd,pa):
     x=[ph*100,pd*100,pa*100];f=[int(v) for v in x];r=100-sum(f)
     for i in sorted(range(3),key=lambda i:-(x[i]-f[i]))[:r]:f[i]+=1
     return f
+def load_fixtures():
+    """-> (players_by_club, {club:[(ko,opp_code,home)]}) z dashboard.html - tylko mecze bez wyniku."""
+    t=open(os.path.join(ROOT,'dashboard.html'),encoding='utf-8').read()
+    d=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',t,re.S).group(1))
+    fx={}
+    for k,v in d['fx'].items():
+        for club,m in v.items():
+            if m.get('s') or not m.get('d') or not m.get('t'):continue
+            try:ko=dt.datetime.strptime(m['d']+' '+m['t'],'%Y-%m-%d %H:%M').replace(tzinfo=LN.TZ)
+            except Exception:continue
+            fx.setdefault(club,[]).append((ko,m.get('o'),m.get('h')))
+    by={}
+    for p in d['players']:by.setdefault(p['club'],[]).append(p)
+    return by,{c:sorted(v) for c,v in fx.items()}
 def run(prev,now,call=get):
-    try:st=json.load(open(os.path.join(ROOT,'status.json')))['players']
-    except Exception:st={}
-    games={}
-    for pid,v in st.items():
-        ko=parse_ko(v.get('next'));h,a=split_teams(v.get('m'))
-        if not ko or not h:continue
-        k=f"{v['next'][:16]}|{norm(h)}|{norm(a)}"
-        g=games.setdefault(k,{'ko':ko,'h':h,'a':a,'ids':[]});g['ids'].append(pid)
+    by,fx=load_fixtures()
     pm=prev.get('matches') or {}
-    live=[k for k,g in games.items() if g['ko']>now-dt.timedelta(hours=1) and g['ko']<now+dt.timedelta(days=8)]
+    nxt={}
+    for club in by:
+        up=[g for g in fx.get(club,[]) if g[0]>now-dt.timedelta(minutes=185) and g[0]<now+dt.timedelta(days=8)]
+        if up:nxt[club]=up[0]
     events=[];err=None
-    if any(g['ko']>now for k,g in games.items() if k in live):
+    if any(g[0]>now for g in nxt.values()):
         try:events=fetch_events(call,soccer_tags(call))
         except Exception as e:err=str(e);print('blad API:',e)
     out={'matches':{},'players':{},'events':len(events)}
-    by=LN.load_players()
-    for k in live:
-        g=games[k];old=pm.get(k);frozen=g['ko']<=now
-        res=None
+    for club,(ko,opp,home) in sorted(nxt.items()):
+        k=f"{ko.strftime('%Y-%m-%d %H:%M')}|{club}"
+        frozen=ko<=now;res=None;slug=None;title=None
         if not frozen:
             for e in events:
                 et=ev_time(e)
-                if et and abs((et-g['ko'].astimezone(dt.timezone.utc)).total_seconds())>36*3600:continue
-                res=read_event(e,g['h'],g['a'])
-                if res:slug=e.get('slug');break
+                if et and abs((et-ko.astimezone(dt.timezone.utc)).total_seconds())>36*3600:continue
+                res=read_event(e,club)
+                if res:slug=e.get('slug');title=e.get('title');break
         if res:
-            h,d,a=pct(*res[:3]);m={'m':f"{g['h']} v {g['a']}",'ko':g['ko'].strftime('%Y-%m-%d %H:%M'),'h':h,'d':d,'a':a,'vol':int(res[3]),'slug':slug,'at':now.astimezone(LN.TZ).strftime('%d %b %H:%M')}
-        elif old and (old.get('vol') or 0)>=MINVOL:m=dict(old)
+            w,d,l=pct(*res[:3]);m={'m':title,'ko':ko.strftime('%Y-%m-%d %H:%M'),'w':w,'d':d,'l':l,'vol':int(res[3]),'slug':slug,'at':now.astimezone(LN.TZ).strftime('%d %b %H:%M')}
+        elif pm.get(k):m=dict(pm[k])
         else:
-            if not frozen:
-                c=[(e.get('title') or '')[:70] for e in events if any(same_team(x,g['h']) or same_team(x,g['a']) for x in ev_teams(e) if x)][:4]
-                print('brak:',f"{g['h']} v {g['a']}",'| kandydaci:',c)
-                for e in events:
-                    th,ta=ev_teams(e)
-                    if th and ta and ((same_team(th,g['h']) and same_team(ta,g['a'])) or (same_team(th,g['a']) and same_team(ta,g['h']))) and ' - ' not in (e.get('title') or ''):
-                        ms=[(str(m.get('groupItemTitle'))[:22],m.get('sportsMarketType'),m.get('outcomePrices'),m.get('volumeNum')) for m in (e.get('markets') or [])[:4]]
-                        print('  diag:',e.get('title'),'| t=',ev_time(e),'| ko=',g['ko'].astimezone(dt.timezone.utc).strftime('%m-%d %H:%M'),'| keys=',{k:e.get(k) for k in('gameStartTime','startTime','startDate','endDate')},'| mk=',ms)
+            if not frozen:print('brak:',club,'vs',opp,ko.strftime('%m-%d %H:%M'))
             continue
         out['matches'][k]=m
-        for pid in g['ids']:
-            club=next((p['club'] for cl,ps in by.items() for p in ps if str(p['id'])==str(pid)),None)
-            if not club:continue
-            home=code_of(g['h'])==club;away=code_of(g['a'])==club
-            if home==away:continue
-            w,l=(m['h'],m['a']) if home else (m['a'],m['h'])
-            out['players'][str(pid)]={'k':k,'w':w,'d':m['d'],'l':l}
+        for p in by[club]:out['players'][str(p['id'])]={'k':k,'w':m['w'],'d':m['d'],'l':m['l']}
     return out
 def main():
     prev={}
