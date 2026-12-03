@@ -613,8 +613,8 @@ render();
 .cmpw .mb{width:100%}
 .cmpw tr.wcr td{vertical-align:top}.wcp{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line);font-style:normal;width:100%}
 .wcp u{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:11.5px;font-weight:700;color:#0d1f17;white-space:nowrap;overflow:hidden;min-width:3px}
-.wcp em{font-style:normal;margin-right:3px}.wcl{text-align:center;font-size:10.5px;color:var(--mut);margin-top:4px;white-space:nowrap}.wcl b{font-weight:700}.wcl i{font-style:normal}.wcl .w{color:#46c08a}.wcl .d{color:#a9b5b0}.wcl .l{color:#e07a5f}.wcp .w{background:#46c08a}.wcp .d{background:#8a9a93}.wcp .l{background:#e07a5f;color:#fff}
-@media(max-width:640px){.cmpw table tr>:nth-child(1){width:88px}.wcp{height:14px}.wcp u{font-size:10.5px}.wcp em{font-size:0;margin:0}.wcl{font-size:9.5px}.wcl i{display:none}}
+.wcp em{font-style:normal;margin-right:3px}.wcl{text-align:center;font-size:inherit;color:var(--mut);margin-top:4px;white-space:nowrap}.wcl b{font-weight:700}.wcl i{font-style:normal}.wcl .w{color:#46c08a}.wcl .d{color:#a9b5b0}.wcl .l{color:#e07a5f}.wcp .w{background:#46c08a}.wcp .d{background:#8a9a93}.wcp .l{background:#e07a5f;color:#fff}
+@media(max-width:640px){.cmpw table tr>:nth-child(1){width:88px}.wcp{height:14px}.wcp u{font-size:10.5px}.wcp em{font-size:0;margin:0}.wcl{font-size:13px}.wcl i{display:none}}
 .gl{display:none;margin:10px 2px 0;font-size:13px}.gl summary{cursor:pointer;color:var(--acc);font-weight:600}.gl p{margin:6px 0}
 @media(max-width:640px){.cmpw .md{display:none}.cmpw table tr>:nth-child(1){min-width:84px!important;max-width:92px!important}.gl{display:block}}
 
@@ -659,8 +659,8 @@ document.addEventListener('click',e=>{
  const a=b.dataset.pro;
  if(a==='pv'){const v=b.dataset.v;gateSet({st:v,nick:v==='guest'?'':'TestPlayer',bal:v==='ok'?12:0});return}
  if(GATE.st!=='ok')return;
- if(a==='squad')MODE=MODE==='squad'?null:'squad';
- else if(a==='cmp')MODE=MODE==='cmp'?null:'cmp';
+ if(a==='squad'){MODE=MODE==='squad'?null:'squad';ONLY=MODE==='squad'}
+ else if(a==='cmp'){MODE=MODE==='cmp'?null:'cmp';ONLY=false}
  else if(a==='only')ONLY=!ONLY;
  else if(a==='imp')IMP=!IMP;
  else if(a==='doimp'){doImp();return}
@@ -691,17 +691,11 @@ function results(){
  return head+L.map(p=>`<div class="ddi" data-cmp="${p.id}" role="option"><span>${own.has(String(p.id))?'<b style="color:var(--gold)">★</b> ':''}${esc(p.name)}</span><small>${p.pos} · ${esc(p.club||'')} · avg ${fmt(ST.avg(series(p)))}</small></div>`).join('')}
 function last(p){const a=raw(p);for(let i=a.length-1;i>=0;i--){if(typeof a[i]==='number')return fmt(a[i]);if(a[i]==='DNP')return'DNP'}return'–'}
 function squad(){
- const L=OWN.map(P).filter(Boolean);
- let h=`<div class="ph" style="margin-top:10px"><button class="tab${ONLY?' on':''}" data-pro="only">Only my squad in tables</button><button data-pro="imp">${IMP?'Cancel import':'Import by names'}</button>${L.length?'<button data-pro="clrown">Clear squad</button>':''}</div>`;
+ const n=OWN.filter(id=>P(id)).length;
+ let h=`<div class="ph" style="margin-top:10px"><button data-pro="imp">${IMP?'Cancel import':'Import by names'}</button>${n?'<button data-pro="clrown">Clear squad</button>':''}</div>`;
  if(IMP)h+=`<div style="margin-top:10px"><textarea id="impt" rows="5" style="width:100%;box-sizing:border-box;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px" placeholder="Paste player names, one per line (as shown on sport.fun)"></textarea><div style="margin-top:6px"><button class="tab on" data-pro="doimp">Add to my squad</button></div></div>`;
- if(!L.length)return h+'<p class="hint" style="margin-top:10px">Your squad is empty. Tap the ☆ next to every player you own on sport.fun, or use “Import by names”.</p>';
- h+='<div class="cmpw sq">';
- POS.slice().reverse().forEach(pos=>{const G=L.filter(p=>p.pos===pos).sort((a,b)=>(ST.avg(series(b))||0)-(ST.avg(series(a))||0));if(!G.length)return;
-  h+=`<h4>${PN[pos]}</h4><table><thead><tr><th>Player</th><th>Last</th><th>Avg</th><th>L4</th><th>Pl.</th><th>G</th><th>A</th></tr></thead><tbody>`+G.map(p=>{const t=stOf(p),a=series(p);
-   const st=t?`<span class="sd ${stCls(t)}" style="display:inline-block;vertical-align:middle;margin-right:5px"></span>${esc(stLab(t))}`:'<span style="color:var(--mut)">no info</span>';
-   const nx=t&&t.next&&t.next!=='-'?`<div class="hint" style="font-size:11px">Next: ${t.m?esc(t.m)+' · ':''}${esc(t.next)}</div>`:'';
-   return`<tr><td style="text-align:left"><div style="display:flex;align-items:flex-start;gap:2px;min-width:170px;max-width:none;white-space:normal"><button class="wb on" data-own="${p.id}" title="Remove from my squad" style="margin:0">★</button><span style="overflow:visible;text-overflow:clip">${esc(p.name)} <small style="color:var(--mut)">${esc(p.club||'')}</small>${typeof lnTag==='function'?' '+lnTag(p):''}<br>${st}${nx}</span></div></td><td>${last(p)}</td><td>${fmt(ST.avg(a))}</td><td>${fmt(ST.form(a))}</td><td>${ST.apps(a)}</td><td>${stat(p,'goals')||'–'}</td><td>${stat(p,'ass')||'–'}</td></tr>`}).join('')+'</tbody></table>'});
- return h+'</div>'}
+ h+=n?'<p class="hint" style="margin-top:8px">The tables below show only your squad. Tap ★ again to close.</p>':'<p class="hint" style="margin-top:8px">Your squad is empty. Tap the ☆ next to every player you own on sport.fun, or use “Import by names”.</p>';
+ return h}
 function cmpPanel(){
  const L=CMP.map(P).filter(Boolean);
  let h=`<div class="ph" style="margin-top:10px">${L.map((p,i)=>`<span class="chip"><i style="width:9px;height:9px;border-radius:50%;background:${PAL[i%6]};display:inline-block"></i>${esc(p.name)} <small style="color:var(--mut)">${esc(p.club||'')}</small><button data-cmp="${p.id}" aria-label="Remove ${esc(p.name)}">×</button></span>`).join('')}${L.length?'<button data-pro="clrcmp">Clear</button>':''}</div>`;
