@@ -609,6 +609,12 @@ render();
 
 .cmpw .mt{display:block;font-weight:600;color:var(--ink);font-size:13px;line-height:1.2}.cmpw .md{display:block;margin-top:2px;font-size:11px;font-weight:400;line-height:1.25;color:var(--mut);white-space:normal;max-width:150px}.cmpw table tr>:nth-child(1){min-width:104px!important}.cmpw .mb{position:relative}.cmpw .mb.mz:before{content:'';position:absolute;left:50%;top:-1px;bottom:-1px;width:1px;background:var(--mut);opacity:.6}.cmpw .mb.mz b{position:absolute;top:0;height:100%}
 
+.cmpw table{table-layout:fixed;width:100%}.cmpw table tr>:nth-child(1){width:220px}
+.cmpw .mb{width:100%}
+.cmpw tr.wcr td{vertical-align:top}.wcp{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line);font-style:normal;width:100%}
+.wcp u{display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:11.5px;font-weight:700;color:#0d1f17;white-space:nowrap;overflow:hidden;min-width:3px}
+.wcp em{font-style:normal;margin-right:3px}.wcl{text-align:center;font-size:10.5px;color:var(--mut);margin-top:4px;white-space:nowrap}.wcl b{font-weight:700}.wcl i{font-style:normal}.wcl .w{color:#46c08a}.wcl .d{color:#a9b5b0}.wcl .l{color:#e07a5f}.wcp .w{background:#46c08a}.wcp .d{background:#8a9a93}.wcp .l{background:#e07a5f;color:#fff}
+@media(max-width:640px){.cmpw table tr>:nth-child(1){width:88px}.wcp{height:14px}.wcp u{font-size:10.5px}.wcp em{font-size:0;margin:0}.wcl{font-size:9.5px}.wcl i{display:none}}
 .gl{display:none;margin:10px 2px 0;font-size:13px}.gl summary{cursor:pointer;color:var(--acc);font-weight:600}.gl p{margin:6px 0}
 @media(max-width:640px){.cmpw .md{display:none}.cmpw table tr>:nth-child(1){min-width:84px!important;max-width:92px!important}.gl{display:block}}
 
@@ -694,7 +700,7 @@ function squad(){
   h+=`<h4>${PN[pos]}</h4><table><thead><tr><th>Player</th><th>Last</th><th>Avg</th><th>L4</th><th>Pl.</th><th>G</th><th>A</th></tr></thead><tbody>`+G.map(p=>{const t=stOf(p),a=series(p);
    const st=t?`<span class="sd ${stCls(t)}" style="display:inline-block;vertical-align:middle;margin-right:5px"></span>${esc(stLab(t))}`:'<span style="color:var(--mut)">no info</span>';
    const nx=t&&t.next&&t.next!=='-'?`<div class="hint" style="font-size:11px">Next: ${t.m?esc(t.m)+' · ':''}${esc(t.next)}</div>`:'';
-   return`<tr><td style="text-align:left"><div style="display:flex;align-items:flex-start;gap:2px;min-width:170px;max-width:none;white-space:normal"><button class="wb on" data-own="${p.id}" title="Remove from my squad" style="margin:0">★</button><span style="overflow:visible;text-overflow:clip">${esc(p.name)} <small style="color:var(--mut)">${esc(p.club||'')}</small>${lvTag(p)}<br>${st}${nx}</span></div></td><td>${last(p)}</td><td>${fmt(ST.avg(a))}</td><td>${fmt(ST.form(a))}</td><td>${ST.apps(a)}</td><td>${stat(p,'goals')||'–'}</td><td>${stat(p,'ass')||'–'}</td></tr>`}).join('')+'</tbody></table>'});
+   return`<tr><td style="text-align:left"><div style="display:flex;align-items:flex-start;gap:2px;min-width:170px;max-width:none;white-space:normal"><button class="wb on" data-own="${p.id}" title="Remove from my squad" style="margin:0">★</button><span style="overflow:visible;text-overflow:clip">${esc(p.name)} <small style="color:var(--mut)">${esc(p.club||'')}</small>${typeof lnTag==='function'?' '+lnTag(p):''}<br>${st}${nx}</span></div></td><td>${last(p)}</td><td>${fmt(ST.avg(a))}</td><td>${fmt(ST.form(a))}</td><td>${ST.apps(a)}</td><td>${stat(p,'goals')||'–'}</td><td>${stat(p,'ass')||'–'}</td></tr>`}).join('')+'</tbody></table>'});
  return h+'</div>'}
 function cmpPanel(){
  const L=CMP.map(P).filter(Boolean);
@@ -797,7 +803,7 @@ function compare(L){
  h+=`<div class="cmpw"><table><thead><tr><th></th>${L.map((p,i)=>`<th><i style="display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:${PAL[i%6]}"></i>${esc(p.name)}<div style="font-weight:400;color:var(--mut);font-size:12px">${p.pos} · ${esc(p.club||'')}</div></th>`).join('')}</tr></thead><tbody>`;
  h+=`<tr><td>Status</td>${L.map(p=>{const t=stOf(p);return`<td style="white-space:normal;min-width:96px">${t?`<span class="sd ${stCls(t)}" style="display:inline-block;margin-right:4px"></span>${esc(stLab(t))}`:'<span style="color:var(--mut)">–</span>'}</td>`}).join('')}</tr>`;
  h+=`<tr><td>Next match</td>${L.map(p=>{const t=stOf(p);return`<td style="white-space:normal;font-size:12px;color:var(--mut)">${t&&t.next&&t.next!=='-'?(t.m?esc(t.m)+'<br>':'')+esc(t.next):'–'}</td>`}).join('')}</tr>`;
- h+=`<tr><td><b class="mt">Win chance</b><small class="md">Next match, from Polymarket prediction markets (win / draw / loss)</small></td>${L.map(p=>{const x=typeof odOf==='function'?odOf(p):null;return`<td style="white-space:normal;font-size:12px">${x?`<b style="font-size:14px">${x.w}%</b><div style="color:var(--mut)">D ${x.d}% · L ${x.l}%</div>`:'<span style="color:var(--mut)">–</span>'}</td>`}).join('')}</tr>`;
+ h+=`<tr class="wcr"><td><b class="mt">Win chance</b><small class="md">Next match, from Polymarket prediction markets (win / draw / loss)</small></td>${L.map(p=>{const x=typeof odOf==='function'?odOf(p):null;return`<td>${x?`<i class="wcp" title="Win ${x.w}% · Draw ${x.d}% · Loss ${x.l}% (Polymarket, not betting advice)">${[['w','W',x.w],['d','D',x.d],['l','L',x.l]].map(([c,k,v])=>`<u class="${c}" style="flex:${Math.max(v,0.0001)} 1 0"></u>`).join('')}</i>${`<div class="wcl"><b class="w"><i>W </i>${x.w}%</b> / <b class="d"><i>D </i>${x.d}%</b> / <b class="l"><i>L </i>${x.l}%</b></div>`}`:'<span style="color:var(--mut)">–</span>'}</td>`}).join('')}</tr>`;
  MET.forEach(([g,rows],gi)=>{h+=`<tr class="grp"><td colspan="${L.length+1}">${g}</td></tr>`;
   rows.forEach((m,ri)=>{const v=vals.map(x=>x[gi][ri]),ok=v.filter(x=>x!=null),best=ok.length>1?(m[3]>0?Math.max(...ok):Math.min(...ok)):null,mx=Math.max(...ok.map(Math.abs),0),lowGood=m[3]<0,sign=m[4]==='sign';
    const bar=(x,i)=>{if(x==null||!ok.length)return'';let w,l=0,col=PAL[i%6];
