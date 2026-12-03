@@ -8,7 +8,23 @@ To nie sa porady ani zaklady - tylko prawdopodobienstwa implikowane przez rynek;
 import gzip,json,os,re,sys,urllib.error,urllib.parse,urllib.request,datetime as dt
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import lineups as LN
-norm,same_team,split_teams,parse_ko,team_code=LN.norm,LN.same_team,LN.split_teams,LN.parse_ko,LN.team_code
+norm,split_teams,parse_ko=LN.norm,LN.split_teams,LN.parse_ko
+MINVOL=float(os.environ.get('ODDS_MINVOL','500'))   # rynki z mniejszym wolumenem (USD) uznajemy za zbyt cienkie
+STOP={'fc','sc','ac','cf','sv','vfb','fk','afc','ssc','us','bsc','rc','ud','cd','as','the','de','1907','07','04','1899','1909','1900','1913'}
+_AL=sorted(((norm(a),c) for c,al in LN.ALIAS.items() for a in al),key=lambda x:-len(x[0]))
+def code_of(name):
+    n=norm(name)
+    if not n:return None
+    for a,c in _AL:
+        if re.search(r'(?<![a-z0-9])'+re.escape(a)+r'(?![a-z0-9])',n):return c
+    return None
+def toks(name):return {t for t in norm(name).split() if t not in STOP}
+def same_team(a,b):
+    if not a or not b:return False
+    ca,cb=code_of(a),code_of(b)
+    if ca or cb:return ca==cb
+    sa,sb=toks(a),toks(b)
+    return bool(sa and sb and (sa<=sb or sb<=sa))
 ROOT=LN.ROOT
 GAMMA='https://gamma-api.polymarket.com'
 PAGES=int(os.environ.get('ODDS_PAGES','8'));PAGE=100
@@ -106,8 +122,8 @@ def read_event(e,h,a):
         if p is None:continue
         q=(m.get('groupItemTitle') or m.get('question') or '')
         if re.search(r'draw|tie',q,re.I):role='d'
-        elif same_team(re.sub(r'^will\s+|\s+win.*$','',q,flags=re.I),h) or norm(h) in norm(q):role='h'
-        elif same_team(re.sub(r'^will\s+|\s+win.*$','',q,flags=re.I),a) or norm(a) in norm(q):role='a'
+        elif same_team(re.sub(r'^will\s+|\s+(win|end|beat).*$','',q,flags=re.I),h):role='h'
+        elif same_team(re.sub(r'^will\s+|\s+(win|end|beat).*$','',q,flags=re.I),a):role='a'
         else:continue
         got[role]=p;
         try:vol+=float(m.get('volumeNum') or m.get('volume') or 0)
@@ -115,6 +131,7 @@ def read_event(e,h,a):
     if set(got)!={'h','d','a'}:return None
     s=sum(got.values())
     if s<=0.5 or s>1.6:return None            # rynki nie tworza spojnego 1X2
+    if vol<MINVOL:return None                  # zbyt cienki rynek = niewiarygodna cena
     return got['h']/s,got['d']/s,got['a']/s,vol
 def pct(ph,pd,pa):
     x=[ph*100,pd*100,pa*100];f=[int(v) for v in x];r=100-sum(f)
@@ -149,12 +166,17 @@ def run(prev,now,call=get):
         if res:
             h,d,a=pct(*res[:3]);m={'m':f"{g['h']} v {g['a']}",'ko':g['ko'].strftime('%Y-%m-%d %H:%M'),'h':h,'d':d,'a':a,'vol':int(res[3]),'slug':slug,'at':now.astimezone(LN.TZ).strftime('%d %b %H:%M')}
         elif old:m=dict(old)
-        else:continue
+        else:
+            if not frozen:
+                ts=[t for t in toks(g['h'])|toks(g['a']) if len(t)>=4]
+                c=[(e.get('title') or '')[:60] for e in events if any(t in norm(e.get('title')) for t in ts)][:3]
+                print('brak:',g['m'] if 'm' in g else f"{g['h']} v {g['a']}",'| kandydaci:',c)
+            continue
         out['matches'][k]=m
         for pid in g['ids']:
             club=next((p['club'] for cl,ps in by.items() for p in ps if str(p['id'])==str(pid)),None)
             if not club:continue
-            home=team_code(g['h'])==club;away=team_code(g['a'])==club
+            home=code_of(g['h'])==club;away=code_of(g['a'])==club
             if home==away:continue
             w,l=(m['h'],m['a']) if home else (m['a'],m['h'])
             out['players'][str(pid)]={'k':k,'w':w,'d':m['d'],'l':l}
