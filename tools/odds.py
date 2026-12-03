@@ -5,7 +5,7 @@ Mecze bierzemy z status.json (pole next/m, tak jak w lineups.py). Dla kazdego me
 Polymarket wydarzenia o tych samych druzynach (+- ~1,5 doby od startu), czytamy ceny 3 rynkow (gospodarz / remis / goscie),
 normalizujemy do 100% (usuwamy marze rynku). Po starcie meczu NIE aktualizujemy (ceny in-play to inna rzecz) - zostaje ostatni szacunek.
 To nie sa porady ani zaklady - tylko prawdopodobienstwa implikowane przez rynek; w dashboardzie pokazujemy je z opisem zrodla."""
-import json,os,re,sys,urllib.parse,urllib.request,datetime as dt
+import gzip,json,os,re,sys,urllib.error,urllib.parse,urllib.request,datetime as dt
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import lineups as LN
 norm,same_team,split_teams,parse_ko,team_code=LN.norm,LN.same_team,LN.split_teams,LN.parse_ko,LN.team_code
@@ -16,9 +16,11 @@ FOOT={'epl','lal','bun','fl1','sea','ucl','uel','uecl','dfb','cde','itc','fac','
 BAD=re.compile(r'half|both|spread|total|over|under|exact|score|goal|corner|card|handicap|btts|1h|2h',re.I)
 def get(path,**q):
     u=GAMMA+path+('?'+urllib.parse.urlencode(q) if q else '')
-    h={'User-Agent':'Mozilla/5.0 (compatible; pitchduel-dashboard/1.0)','Accept':'application/json, text/plain, */*'}
+    h={'User-Agent':'Mozilla/5.0 (compatible; pitchduel-dashboard/1.0)','Accept':'application/json, text/plain, */*','Accept-Encoding':'gzip'}
     try:
-        r=urllib.request.urlopen(urllib.request.Request(u,headers=h),timeout=30);return json.load(r)
+        r=urllib.request.urlopen(urllib.request.Request(u,headers=h),timeout=30);raw=r.read()
+        if raw[:2]==b'\x1f\x8b':raw=gzip.decompress(raw)
+        return json.loads(raw.decode('utf-8'))
     except urllib.error.HTTPError as e:
         body=''
         try:body=e.read().decode('utf-8','replace')[:300].replace('\n',' ')
