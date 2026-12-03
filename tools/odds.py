@@ -14,7 +14,7 @@ STOP={'fc','sc','ac','cf','sv','vfb','fk','afc','ssc','us','bsc','rc','ud','cd',
 _AL=sorted(((norm(a),c) for c,al in LN.ALIAS.items() for a in al),key=lambda x:-len(x[0]))
 def code_of(name):
     n=norm(name)
-    if not n:return None
+    if not n or 'espanyol' in n:return None
     for a,c in _AL:
         if re.search(r'(?<![a-z0-9])'+re.escape(a)+r'(?![a-z0-9])',n):return c
     return None
@@ -175,7 +175,7 @@ def run(prev,now,call=get):
                 if res:slug=e.get('slug');title=e.get('title');break
         if res:
             w,d,l=pct(*res[:3]);m={'m':title,'ko':ko.strftime('%Y-%m-%d %H:%M'),'w':w,'d':d,'l':l,'vol':int(res[3]),'slug':slug,'at':now.astimezone(LN.TZ).strftime('%d %b %H:%M')}
-        elif pm.get(k):m=dict(pm[k])
+        elif pm.get(k) and any(code_of(t)==club for t in re.split(r'\s+vs\.?\s+',pm[k].get('m') or '')):m=dict(pm[k])
         else:
             if not frozen:print('brak:',club,'vs',opp,ko.strftime('%m-%d %H:%M'))
             continue
