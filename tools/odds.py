@@ -171,6 +171,11 @@ def run(prev,now,call=get):
             if not frozen:
                 c=[(e.get('title') or '')[:70] for e in events if any(same_team(x,g['h']) or same_team(x,g['a']) for x in ev_teams(e) if x)][:4]
                 print('brak:',f"{g['h']} v {g['a']}",'| kandydaci:',c)
+                for e in events:
+                    th,ta=ev_teams(e)
+                    if th and ta and ((same_team(th,g['h']) and same_team(ta,g['a'])) or (same_team(th,g['a']) and same_team(ta,g['h']))) and ' - ' not in (e.get('title') or ''):
+                        ms=[(str(m.get('groupItemTitle'))[:22],m.get('sportsMarketType'),m.get('outcomePrices'),m.get('volumeNum')) for m in (e.get('markets') or [])[:4]]
+                        print('  diag:',e.get('title'),'| t=',ev_time(e),'| ko=',g['ko'].astimezone(dt.timezone.utc).strftime('%m-%d %H:%M'),'| keys=',{k:e.get(k) for k in('gameStartTime','startTime','startDate','endDate')},'| mk=',ms)
             continue
         out['matches'][k]=m
         for pid in g['ids']:
