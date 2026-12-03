@@ -9,7 +9,7 @@ import gzip,json,os,re,sys,urllib.error,urllib.parse,urllib.request,datetime as 
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import lineups as LN
 norm,split_teams,parse_ko=LN.norm,LN.split_teams,LN.parse_ko
-MINVOL=float(os.environ.get('ODDS_MINVOL','500'))   # rynki z mniejszym wolumenem (USD) uznajemy za zbyt cienkie
+MINVOL=float(os.environ.get('ODDS_MINVOL','0'))   # opcjonalny prog wolumenu (USD); domyslnie 0 - przedmeczowe rynki maja male obroty, jakosc sprawdzamy spójnoscia cen
 STOP={'fc','sc','ac','cf','sv','vfb','fk','afc','ssc','us','bsc','rc','ud','cd','as','the','de','1907','07','04','1899','1909','1900','1913'}
 _AL=sorted(((norm(a),c) for c,al in LN.ALIAS.items() for a in al),key=lambda x:-len(x[0]))
 def code_of(name):
@@ -131,7 +131,7 @@ def read_event(e,h,a):
         except Exception:pass
     if set(got)!={'h','d','a'}:return None
     s=sum(got.values())
-    if s<=0.5 or s>1.6:return None            # rynki nie tworza spojnego 1X2
+    if s<0.93 or s>1.12:return None           # ceny 3 wynikow musza sumowac sie do ok. 100% (inaczej rynek nieplynny/niespojny)
     if vol<MINVOL:return None                  # zbyt cienki rynek = niewiarygodna cena
     return got['h']/s,got['d']/s,got['a']/s,vol
 def pct(ph,pd,pa):
