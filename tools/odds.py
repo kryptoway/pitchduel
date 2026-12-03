@@ -16,8 +16,14 @@ FOOT={'epl','lal','bun','fl1','sea','ucl','uel','uecl','dfb','cde','itc','fac','
 BAD=re.compile(r'half|both|spread|total|over|under|exact|score|goal|corner|card|handicap|btts|1h|2h',re.I)
 def get(path,**q):
     u=GAMMA+path+('?'+urllib.parse.urlencode(q) if q else '')
-    r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'pitchduel-dashboard/1.0','Accept':'application/json'}),timeout=30)
-    return json.load(r)
+    h={'User-Agent':'Mozilla/5.0 (compatible; pitchduel-dashboard/1.0)','Accept':'application/json, text/plain, */*'}
+    try:
+        r=urllib.request.urlopen(urllib.request.Request(u,headers=h),timeout=30);return json.load(r)
+    except urllib.error.HTTPError as e:
+        body=''
+        try:body=e.read().decode('utf-8','replace')[:300].replace('\n',' ')
+        except Exception:pass
+        raise RuntimeError(f'HTTP {e.code} {path} {q} -> {body}')
 def jl(x):
     if isinstance(x,str):
         try:return json.loads(x)
@@ -38,14 +44,29 @@ def soccer_tags(call):
     except Exception as e:print('sports:',e)
     return ids[:12]
 def fetch_events(call,tags):
-    seen={};
+    seen={};tried=[];cur=None
     for tg in tags:
-        for pg in range(PAGES):
-            try:ev=call('/events',tag_id=tg,active='true',closed='false',limit=PAGE,offset=pg*PAGE)
-            except Exception as e:print('events',tg,pg,e);break
-            if not isinstance(ev,list) or not ev:break
-            for e in ev:seen[e.get('id') or e.get('slug')]=e
-            if len(ev)<PAGE:break
+        got=0
+        for mode in ('events','keyset'):
+            try:
+                for pg in range(PAGES):
+                    if mode=='events':ev=call('/events',tag_id=tg,active='true',closed='false',limit=PAGE,offset=pg*PAGE)
+                    else:
+                        q={'tag_id':tg,'active':'true','closed':'false','limit':PAGE}
+                        if cur:q['after_cursor']=cur
+                        r=call('/events/keyset',**q);ev=r.get('events') if isinstance(r,dict) else r;cur=(r or {}).get('next_cursor') if isinstance(r,dict) else None
+                    if not isinstance(ev,list) or not ev:break
+                    got+=len(ev)
+                    for e in ev:seen[e.get('id') or e.get('slug')]=e
+                    if mode=='events' and len(ev)<PAGE:break
+                    if mode=='keyset' and not cur:break
+                break
+            except Exception as e:
+                tried.append(str(e)[:260])
+                cur=None
+                if got:break
+        print('tag',tg,'->',got,'wydarzen')
+    for t in tried[:3]:print('blad:',t)
     return list(seen.values())
 def ev_teams(e):
     t=e.get('title') or ''
