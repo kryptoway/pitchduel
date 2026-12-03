@@ -23,6 +23,29 @@ jobs:
       - name: Update (Polymarket public API, no key)
         id: upd
         run: python3 tools/odds.py prev.json odds.json
+      - name: Archive history (odds-history)
+        id: arch
+        run: |
+          if git fetch -q origin odds-history:refs/remotes/origin/odds-history 2>/dev/null; then
+            git show origin/odds-history:odds-history.jsonl > hist.jsonl || : > hist.jsonl
+          else
+            : > hist.jsonl
+          fi
+          python3 tools/history.py odds odds.json hist.jsonl
+      - name: Publish history to odds-history branch (append-only)
+        if: steps.arch.outputs.hchanged == 'true'
+        run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          if git ls-remote --exit-code --heads origin odds-history >/dev/null 2>&1; then
+            git clone -q --branch odds-history --single-branch "$URL" /tmp/hist
+          else
+            mkdir /tmp/hist && git -C /tmp/hist init -q -b odds-history
+          fi
+          cp hist.jsonl /tmp/hist/odds-history.jsonl && cd /tmp/hist
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add odds-history.jsonl && git commit -qm "odds-history"
+          git push -q "$URL" odds-history
       - name: Publish to odds-data branch
         if: steps.upd.outputs.changed == 'true'
         run: |
