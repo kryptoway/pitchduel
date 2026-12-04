@@ -432,11 +432,17 @@ main{padding:6px 14px 16px!important}
 <script>
 /* Telegram Mini App: loads the SDK only when opened inside Telegram */
 const TGBOT='Pitchduel_bot';let TG=null;
+const TGAPI='https://pitchduel-bot.pitchduelx.workers.dev'; /* Telegram bot worker URL, e.g. https://pitchduel-bot.NAME.workers.dev */
+function tgReg(){if(!TGAPI||!TG||!TG.initData)return;const u=TG.initDataUnsafe&&TG.initDataUnsafe.user;if(!u||!u.id)return;const k='pd_tgreg_'+u.id;let st=null;try{st=localStorage.getItem(k)}catch(e){}
+const send=ok=>fetch(TGAPI+'/reg',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({initData:TG.initData,allowed:ok})}).then(r=>r.json()).then(r=>{if(r&&r.ok)try{localStorage.setItem(k,ok?'ok':'no')}catch(e){}}).catch(()=>{});
+if(u.allows_write_to_pm){if(st!=='ok')send(true);return}
+if(st||!(TG.isVersionAtLeast&&TG.isVersionAtLeast('6.9')))return;try{localStorage.setItem(k,'asked')}catch(e){}
+setTimeout(()=>{try{TG.requestWriteAccess(ok=>send(!!ok))}catch(e){}},5000)}
 const inTG=/tgWebApp/.test(location.hash+location.search)||!!window.TelegramWebviewProxy;
 function tgB64(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 function tgUnB64(s){try{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return decodeURIComponent(escape(atob(s)))}catch(e){return''}}
 function tgStartParam(){try{const u=new URLSearchParams(location.search).get('tgWebAppStartParam');if(u)return u;const h=new URLSearchParams(location.hash.slice(1)).get('tgWebAppStartParam');if(h)return h}catch(e){}return(TG&&TG.initDataUnsafe&&TG.initDataUnsafe.start_param)||''}
-function tgInit(){const W=window.Telegram&&Telegram.WebApp;if(!W||!(W.initData||inTG))return;TG=W;try{TG.ready();TG.expand();try{if(TG.unlockOrientation)TG.unlockOrientation()}catch(e){}TG.setHeaderColor('#0A1812');TG.setBackgroundColor('#0A1812')}catch(e){}
+function tgInit(){const W=window.Telegram&&Telegram.WebApp;if(!W||!(W.initData||inTG))return;TG=W;setTimeout(tgReg,0);try{TG.ready();TG.expand();try{if(TG.unlockOrientation)TG.unlockOrientation()}catch(e){}TG.setHeaderColor('#0A1812');TG.setBackgroundColor('#0A1812')}catch(e){}
  const sp=tgStartParam();if(sp&&sp[0]==='r'){const r=tgUnB64(sp.slice(1)).trim();try{if(/^[A-Za-z0-9_.\- ]{2,20}$/.test(r)&&!localStorage.getItem('pd_ref'))localStorage.setItem('pd_ref',r)}catch(e){}}
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a||!TG)return;const h=a.href;if(h.indexOf(location.origin)===0&&a.target!=='_blank')return;e.preventDefault();/^https:\/\/t\.me\//.test(h)?TG.openTelegramLink(h):TG.openLink(h)},true)}
 {const sc=document.createElement('script');sc.async=true;sc.src='https://telegram.org/js/telegram-web-app.js';sc.onload=()=>{tgInit();if(TG&&window.draw)try{draw()}catch(e){}};document.head.appendChild(sc)}
