@@ -740,8 +740,8 @@ document.addEventListener('click',e=>{
  if(a==='pv'){const v=b.dataset.v;gateSet({st:v,nick:v==='guest'?'':'TestPlayer',bal:v==='ok'?12:0});return}
  if(GATE.st!=='ok')return;
  if(a==='open'||a==='close'){PROOPEN=a==='open';try{localStorage.setItem('pd_pro_open',PROOPEN?'1':'0')}catch(x){}if(PROOPEN){MODE=MODE||'squad';ONLY=MODE==='squad'}else{MODE=null;ONLY=false}}
-  else if(a==='squad'){MODE='squad';ONLY=true}
- else if(a==='cmp'){MODE='cmp';ONLY=false}
+  else if(a==='squad'){MODE=MODE==='squad'?null:'squad';ONLY=MODE==='squad'}
+ else if(a==='cmp'){MODE=MODE==='cmp'?null:'cmp';ONLY=false}
  else if(a==='only')ONLY=!ONLY;
  else if(a==='imp')IMP=!IMP;
  else if(a==='doimp'){doImp();return}
@@ -798,7 +798,6 @@ function post(){
  OWN=OWN.filter(id=>P(id));CMP=CMP.filter(id=>P(id));
  const hd=(r)=>`<div class="proh"><span class="pdi">◆</span><b>PRO TOOLS</b><span class="pbeta">BETA</span>${r}</div>`;
  if(!UNL){bar.className='pro lock';bar.innerHTML=hd('<span class="plk">🔒</span>')+`<div class="prob">${lockedBar()}</div>`;return}
- if(PROOPEN&&!MODE){MODE='squad';ONLY=true}
  bar.className='pro'+(PROOPEN?' open':'');
  if(!PROOPEN){bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="open">▾ Open</button>`);return}
  bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="close">▴ Close</button>`)+`<div class="prob"><div class="pseg"><button class="tab${MODE==='squad'?' on':''}" data-pro="squad">★ My squad (${ownIds().length})</button><button class="tab${MODE==='cmp'?' on':''}" data-pro="cmp">⚖ Compare${CMP.length?' ('+CMP.length+')':''}</button><button class="tab" disabled title="Coming soon">🔔 Alerts <small>soon</small></button></div>${MODE==='squad'?squad():MODE==='cmp'?cmpPanel():''}</div>`;
