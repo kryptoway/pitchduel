@@ -148,7 +148,8 @@ section.tl0{border-top-left-radius:0}
 </style>
 <style>@media(max-width:640px){.brand{flex-wrap:nowrap;justify-content:space-between;gap:0 6px;white-space:nowrap;margin:0 0 8px}.brand a{font-size:min(4vw,24px);border-bottom-width:2px;padding-bottom:2px}}</style>
 <style>.about-seo{max-width:760px;margin:28px auto 8px;color:var(--mut,#8fa59b);font-size:14px;line-height:1.55}.about-seo h2{font-size:20px;margin:0 0 6px;color:var(--ink,#eef3ef)}.about-seo a{color:var(--acc,#f4be34)}</style>
-<style>@media(min-width:901px){.hdr{max-width:none!important}}</style></head><body><main>
+<style>@media(min-width:901px){.hdr{max-width:none!important}}.wal{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.wal input{flex:1 1 260px;min-width:0;font:inherit;font-size:13px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px}.wb.ww{color:#4FB583}
+</style></head><body><main>
 <style>.brand h1{display:contents}.brand{align-items:center!important;flex-wrap:nowrap!important;white-space:nowrap;gap:0 3vw}.brand a.lg{padding:0;border:0;flex:none;display:block;line-height:0}.brand .lg img{height:96px;width:96px;display:block}.brand a:not(.lg){line-height:1;padding-bottom:4px;font-size:clamp(22px,3.6vw,40px)}@media(max-width:640px){.brand{justify-content:space-between;gap:0 4px!important}.brand .lg img{height:44px;width:44px}.brand a:not(.lg){font-size:min(calc((100vw - 104px)/17.9),22px);border-bottom-width:2px;padding-bottom:3px}}.hdr{position:relative;z-index:20;margin:0 0 16px;padding:0 18px 14px;border:1px solid rgba(255,255,255,.14);border-radius:22px;background:radial-gradient(300px 130px at 0 0,rgba(255,236,170,.13),transparent 70%),radial-gradient(300px 130px at 100% 0,rgba(255,236,170,.13),transparent 70%),linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 44px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.08)}
 .hdr .brand{margin:0 -18px!important;padding:6px 18px;background:rgba(255,255,255,.075);border-radius:22px 22px 0 0}
 .hdr .brand a.on{border-bottom-color:transparent!important;border-image:linear-gradient(90deg,#4FB583,#F2C230) 1}
@@ -644,10 +645,30 @@ render();
 </style><script id="pro">(function(){
 const OK='pd_own_v1',CK='pd_cmp_v1',MAX=6,PAL=['#4FB583','#F2C230','#6B8FD6','#C2763A','#9B6BD6','#3FA7A0'];
 const ld=k=>{try{return JSON.parse(localStorage.getItem(k)||'[]').map(String)}catch(e){return[]}};
+const FID={"2":"453750","3":"159506","4":"555894","5":"169187","6":"116535","7":"461358","8":"165196","9":"215379","10":"467169","11":"171384","12":"215977","13":"244855","14":"519322","15":"141746","16":"225485","17":"486672","18":"111732","19":"515501","20":"466052","21":"485335","22":"60772","23":"593110","24":"179268","25":"61366","26":"172649","27":"219438","28":"230650","29":"93661","30":"493250","31":"244731","32":"248875","33":"204936","34":"570810","35":"199432","36":"218449","37":"510663","38":"232413","39":"448047","40":"118342","41":"209244","42":"226597","43":"222531","44":"133798","45":"441266","46":"106004","47":"209036","48":"162275","49":"520250","50":"477424","51":"224117","52":"223094","53":"223760","54":"132015","55":"497894","56":"554605","57":"219168","58":"449928","59":"551150","60":"475168","61":"421821","62":"445122","63":"78830","64":"544877","65":"165687","66":"185513","67":"199798","68":"220325","69":"460842","70":"440668","71":"593109","72":"209737","73":"224919","74":"171387","75":"129487","76":"98980","77":"430871","78":"220160","79":"446008","80":"195851","81":"204335","82":"20388","83":"219265","84":"465206","85":"81352","86":"184029","87":"443661","88":"179370","89":"438234","90":"218543","91":"244851","92":"487606","93":"490541","94":"247632","95":"111234","96":"98747","97":"441164","98":"176413","99":"441428","100":"219961","101":"176297","102":"154561","103":"204480","104":"214225","105":"220566","106":"221632","107":"171314","108":"201379","109":"106921","110":"223340","111":"462424","112":"215059","113":"470836","114":"85633","115":"493362","116":"212769","117":"511505","118":"437922","119":"521052","120":"164454","121":"424969","122":"466006","123":"432422","124":"432720","125":"199661","126":"223255","127":"97032","128":"184254","129":"246333","130":"437858","131":"494595","132":"470313","133":"547103","134":"550864"};
+const PTOK='0x71c8b0c5148edb0399d1edf9bf0c8c81dea16918',RPCS=['https://mainnet.base.org','https://base-rpc.publicnode.com'],WK='pd_wallet_v1';
+let WAL=(()=>{try{return JSON.parse(localStorage.getItem(WK)||'null')||{a:'',b:{},t:0}}catch(e){return{a:'',b:{},t:0}}})(),WST='',WIN=WAL.a||'';
+const WSET=()=>new Set(Object.keys(WAL.b||{}));
+const isOwn=id=>OWN.includes(String(id))||!!(WAL.b&&WAL.b[String(id)]);
+const ownIds=()=>[...new Set([...OWN,...Object.keys(WAL.b||{})])].filter(id=>P(id));
+const kfmt=v=>v>=1e4?Math.round(v/1e3)+'k':v>=1e3?(v/1e3).toFixed(1)+'k':String(Math.round(v));
+async function wLoad(addr,quiet){addr=String(addr||'').trim();
+ if(!/^0x[0-9a-fA-F]{40}$/.test(addr)){WST='Enter a valid Base address (0x… 42 characters).';render();return}
+ WST='Reading your wallet on Base…';if(!quiet)render();
+ const ids=Object.keys(FID),N=ids.length,h=x=>BigInt(x).toString(16).padStart(64,'0'),w=addr.slice(2).toLowerCase().padStart(64,'0');
+ const data='0x4e1273f4'+h(64)+h(64+32*(1+N))+h(N)+ids.map(()=>w).join('')+h(N)+ids.map(i=>h(FID[i])).join('');
+ let res=null;for(const u of RPCS){try{const r=await fetch(u,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:'eth_call',params:[{to:PTOK,data},'latest']})}).then(r=>r.json());if(r&&r.result&&r.result.length>130){res=r.result;break}}catch(e){}}
+ if(!res){WST='Could not read the wallet right now. Try again in a moment.';render();return}
+ const x=res.slice(2),n=parseInt(x.slice(64,128),16),b={};
+ for(let k=0;k<n;k++){const v=BigInt('0x'+x.slice(128+64*k,192+64*k));if(v>0n)b[ids[k]]=Number(v/10n**16n)/100}
+ WAL={a:addr,b,t:Date.now()};WIN=addr;WST='';try{localStorage.setItem(WK,JSON.stringify(WAL))}catch(e){}render()}
+function wAuto(){if(WAL.a&&Date.now()-(WAL.t||0)>10*6e4)wLoad(WAL.a,true)}
+document.addEventListener('input',e=>{if(e.target&&e.target.id==='wadr')WIN=e.target.value});
+document.addEventListener('keydown',e=>{if(e.target&&e.target.id==='wadr'&&e.key==='Enter'){e.preventDefault();wLoad(e.target.value)}});
 let OWN=ld(OK),CMP=ld(CK),MODE=null,ONLY=false,IMP=false,Q='',RNG=0,CM='pts',KEEP=false;
 const PRO_API='https://script.google.com/macros/s/AKfycbyP1tl_PjaoxJd0mftwOnMRn8HxS7R6k-gN9fq_cgnOd_20vTiIpb5j0uDAhPRgqHSU/exec',PRO_PREVIEW=false,GK='pd_pro_gate';
 let GATE={st:'check',nick:'',bal:0};
-function gateSet(g){GATE=g;window.PROOK=g.st==='ok';window.PROST=g.st;try{if(g.st==='ok'||g.st==='zero')localStorage.setItem(GK,JSON.stringify({...g,t:Date.now()}))}catch(e){}if(g.st!=='ok'){MODE=null;ONLY=false}render()}
+function gateSet(g){GATE=g;window.PROOK=g.st==='ok';window.PROST=g.st;try{if(g.st==='ok'||g.st==='zero')localStorage.setItem(GK,JSON.stringify({...g,t:Date.now()}))}catch(e){}if(g.st!=='ok'){MODE=null;ONLY=false}else wAuto();render()}
 async function gateCheck(){
  let u=null;try{u=JSON.parse(localStorage.getItem('sdfbattle')||'null')}catch(e){}
  if(!u||!u.n||!u.p){if(PRO_PREVIEW&&GATE.st==='ok')return;gateSet({st:'guest',nick:'',bal:0});return}
@@ -674,7 +695,7 @@ function togCmp(id){id=String(id);const i=CMP.indexOf(id);if(i>=0)CMP.splice(i,1
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-own],[data-cmp],[data-pro]');if(!b)return;e.stopPropagation();
  if(GATE.st!=='ok'&&(b.dataset.own||b.dataset.cmp))return;
- if(b.dataset.own){togOwn(b.dataset.own);return}
+ if(b.dataset.own){if(WAL.b&&WAL.b[String(b.dataset.own)]&&!OWN.includes(String(b.dataset.own))){try{toast('This player is in your wallet. Sell him on sport.fun or remove the wallet to unstar.')}catch(e){}return}togOwn(b.dataset.own);return}
  if(b.dataset.cmp){KEEP=true;Q='';togCmp(b.dataset.cmp);return}
  const a=b.dataset.pro;
  if(a==='pv'){const v=b.dataset.v;gateSet({st:v,nick:v==='guest'?'':'TestPlayer',bal:v==='ok'?12:0});return}
@@ -684,7 +705,7 @@ document.addEventListener('click',e=>{
  else if(a==='only')ONLY=!ONLY;
  else if(a==='imp')IMP=!IMP;
  else if(a==='doimp'){doImp();return}
- else if(a==='clrown'){OWN=[];sv()}
+ else if(a==='clrown'){OWN=[];sv()}  else if(a==='wload'){const el=document.getElementById('wadr');wLoad(el?el.value:WIN);return}  else if(a==='wclr'){WAL={a:'',b:{},t:0};WIN='';WST='';try{localStorage.removeItem(WK)}catch(e){}}
  else if(a==='clrcmp'){CMP=[];sv()}
  else if(a==='rng'){RNG=+b.dataset.n}
  else if(a==='cm'){CM=b.dataset.m}
@@ -702,7 +723,7 @@ function doImp(){
   if(m.length===1){if(!OWN.includes(String(m[0].id))){OWN.push(String(m[0].id));add++}}else miss.push(q+(m.length>1?' (several matches)':''))});
  sv();IMP=false;toast('Added '+add+' players to My squad.'+(miss.length?' Not found: '+miss.join(', ')+'.':''),9000);render()}
 function results(){
- const q=nrm(Q).split(/\s+/).filter(Boolean),own=new Set(OWN);
+ const q=nrm(Q).split(/\s+/).filter(Boolean),own=new Set(ownIds());
  let L=S.players.filter(p=>!CMP.includes(String(p.id)));
  let head='';
  if(q.length){L=L.filter(p=>{const h=HAY(p);return q.every(w=>h.includes(w))});L.sort((x,y)=>own.has(String(y.id))-own.has(String(x.id))||(ST.avg(series(y))||0)-(ST.avg(series(x))||0));L=L.slice(0,8)}
@@ -711,10 +732,13 @@ function results(){
  return head+L.map(p=>`<div class="ddi" data-cmp="${p.id}" role="option"><span>${own.has(String(p.id))?'<b style="color:var(--gold)">★</b> ':''}${esc(p.name)}</span><small>${p.pos} · ${esc(p.club||'')} · avg ${fmt(ST.avg(series(p)))}</small></div>`).join('')}
 function last(p){const a=raw(p);for(let i=a.length-1;i>=0;i--){if(typeof a[i]==='number')return fmt(a[i]);if(a[i]==='DNP')return'DNP'}return'–'}
 function squad(){
- const n=OWN.filter(id=>P(id)).length;
- let h=`<div class="ph" style="margin-top:10px"><button data-pro="imp">${IMP?'Cancel import':'Import by names'}</button>${n?'<button data-pro="clrown">Clear squad</button>':''}</div>`;
+ const n=ownIds().length,nw=Object.keys(WAL.b||{}).filter(id=>P(id)).length;
+ const t=WAL.t?new Date(WAL.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}):'';
+ let h=`<div class="wal"><input id="wadr" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Your sport.fun wallet address on Base (0x…)" value="${esc(WIN)}"><button class="tab on" data-pro="wload">${WAL.a?'Refresh':'Load from wallet'}</button>${WAL.a?'<button data-pro="wclr">Remove</button>':''}</div>`;
+ h+=WST?`<p class="hint" style="margin-top:6px">${esc(WST)}</p>`:WAL.a?`<p class="hint" style="margin-top:6px">✓ ${nw} player${nw===1?'':'s'} from wallet ${esc(WAL.a.slice(0,6)+'…'+WAL.a.slice(-4))} · updated ${t}. Read-only from the Base blockchain, nothing is signed.</p>`:'<p class="hint" style="margin-top:6px">Paste the address of your sport.fun wallet to fill your squad automatically, or tap ☆ next to any player.</p>';
+ h+=`<div class="ph" style="margin-top:8px"><button data-pro="imp">${IMP?'Cancel import':'Import by names'}</button>${OWN.length?'<button data-pro="clrown">Clear manual stars</button>':''}</div>`;
  if(IMP)h+=`<div style="margin-top:10px"><textarea id="impt" rows="5" style="width:100%;box-sizing:border-box;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px" placeholder="Paste player names, one per line (as shown on sport.fun)"></textarea><div style="margin-top:6px"><button class="tab on" data-pro="doimp">Add to my squad</button></div></div>`;
- h+=n?'<p class="hint" style="margin-top:8px">The tables below show only your squad. Tap ★ again to close.</p>':'<p class="hint" style="margin-top:8px">Your squad is empty. Tap the ☆ next to every player you own on sport.fun, or use “Import by names”.</p>';
+ h+=n?'<p class="hint" style="margin-top:8px">The tables below show only your squad. Tap ★ My squad again to close.</p>':'';
  return h}
 function cmpPanel(){
  const L=CMP.map(P).filter(Boolean);
@@ -724,8 +748,8 @@ function cmpPanel(){
 function post(){
  const UNL=GATE.st==='ok';
  if(UNL)document.querySelectorAll('tr.pl[data-pl]').forEach(tr=>{
-  const id=tr.dataset.pl,on=OWN.includes(String(id)),nm=tr.querySelector('.nm');if(!nm||nm.querySelector('.wb'))return;
-  const b=document.createElement('button');b.className='wb'+(on?' on':'');b.dataset.own=id;b.type='button';b.textContent=on?'★':'☆';b.title=on?'In my squad (tap to remove)':'I own this player';b.setAttribute('aria-label',b.title);nm.prepend(b);
+  const id=tr.dataset.pl,on=isOwn(id),wv=WAL.b&&WAL.b[String(id)],nm=tr.querySelector('.nm');if(!nm||nm.querySelector('.wb'))return;
+  const b=document.createElement('button');b.className='wb'+(on?' on':'');b.dataset.own=id;b.type='button';b.textContent=on?'★':'☆';b.title=wv?'In your wallet: '+wv.toLocaleString('en-US')+' shares':on?'In my squad (tap to remove)':'I own this player';if(wv)b.classList.add('ww');b.setAttribute('aria-label',b.title);nm.prepend(b);
   if(ONLY&&!on){tr.style.display='none';const n=tr.nextElementSibling;if(n&&n.classList.contains('det'))n.style.display='none'}});
  let bar=document.getElementById('probar');
  if(!bar){bar=document.createElement('div');bar.id='probar';document.querySelector('.hdr').insertAdjacentElement('afterend',bar)}
@@ -734,7 +758,7 @@ function post(){
  if(!UNL){const x=lockedBar(),k=x.indexOf('</div>')+6;ph.innerHTML=x.slice(0,k);if(pm)pm.innerHTML=x.slice(k);bar.innerHTML='';return}
  if(pm)pm.innerHTML='';
 
- ph.innerHTML=`<div class="ph"><h3>Pro Tools <span class="pbeta">BETA</span></h3><button class="tab${MODE==='squad'?' on':''}" data-pro="squad">★ My squad (${OWN.length})</button><button class="tab${MODE==='cmp'?' on':''}" data-pro="cmp">⚖ Compare${CMP.length?' ('+CMP.length+')':''}</button></div>`;
+ ph.innerHTML=`<div class="ph"><h3>Pro Tools <span class="pbeta">BETA</span></h3><button class="tab${MODE==='squad'?' on':''}" data-pro="squad">★ My squad (${ownIds().length})</button><button class="tab${MODE==='cmp'?' on':''}" data-pro="cmp">⚖ Compare${CMP.length?' ('+CMP.length+')':''}</button></div>`;
  bar.innerHTML=(MODE==='squad'?squad():MODE==='cmp'?cmpPanel():'');
  if(ONLY&&MODE==='squad')document.querySelectorAll('#secs section').forEach(s=>{if(![...s.querySelectorAll('tr.pl')].some(r=>r.style.display!=='none')){const t=s.querySelector('tbody');if(t)t.innerHTML='<tr><td colspan="30" style="color:var(--mut)">None of your players in this list.</td></tr>'}});
  const q=document.getElementById('pcs');if(q&&KEEP&&!q.disabled){q.focus()}KEEP=false;
