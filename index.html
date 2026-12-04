@@ -447,7 +447,42 @@ function tgInit(){const W=window.Telegram&&Telegram.WebApp;if(!W||!(W.initData||
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a||!TG)return;const h=a.href;if(h.indexOf(location.origin)===0&&a.target!=='_blank')return;e.preventDefault();/^https:\/\/t\.me\//.test(h)?TG.openTelegramLink(h):TG.openLink(h)},true)}
 {const sc=document.createElement('script');sc.async=true;sc.src='https://telegram.org/js/telegram-web-app.js';sc.onload=()=>{tgInit();if(TG&&window.draw)try{draw()}catch(e){}};document.head.appendChild(sc)}
 </script>
-<style>@media(min-width:901px){.hdr{width:min(1652px,calc(100vw - 44px))!important;max-width:none!important;margin-left:calc((100% - min(1652px,100vw - 44px))/2)!important;margin-right:0!important}}</style></head><body><main>
+<style>@media(min-width:901px){.hdr{width:min(1652px,calc(100vw - 44px))!important;max-width:none!important;margin-left:calc((100% - min(1652px,100vw - 44px))/2)!important;margin-right:0!important}}
+/* match odds row (win chance) */
+.odr{margin:0 0 14px;text-align:center}
+.odr .op{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line)}
+.odr .op u{display:block;text-decoration:none;min-width:2px}
+.odr .op .w{background:#4FB583}.odr .op .d{background:#8a9a93}.odr .op .l{background:#EE7A68}
+.odr .ol{margin-top:6px;font-size:13px;font-weight:700;color:var(--mut);white-space:nowrap}
+.odr .ol small{font-size:10px;letter-spacing:.14em;font-weight:500;margin-right:8px}
+.odr .ol i{font-style:normal;margin:0 5px;opacity:.6}
+.odr .ol .w{color:#4FB583}.odr .ol .d{color:#B8C8BE}.odr .ol .l{color:#EE7A68}
+/* tablet: one card under the other, centred and more compact */
+@media(min-width:641px) and (max-width:1023px){
+ .duel{flex-direction:column!important;flex-wrap:nowrap!important;align-items:center!important;gap:0!important}
+ .duel>.cd{width:100%!important;max-width:560px!important;flex:0 0 auto!important;padding:16px 20px 14px!important;border-radius:22px}
+ .duel>.vs{width:50px!important;height:50px!important;font-size:21px!important;margin:-12px 0!important;border-width:2px!important}
+ .duel>.cd .who{min-height:0!important;margin:0 0 10px!important;gap:20px!important}
+ .duel>.cd .who .ph{width:78px!important;height:78px!important;font-size:24px!important;border-width:2px!important}
+ .duel>.cd .who .av .dia{width:42px!important;height:42px!important;right:-12px!important;bottom:-9px!important}
+ .duel>.cd .who .nm{font-size:34px!important}
+ .duel>.cd .who .cp{margin-top:4px!important;font-size:14px!important}
+ .duel>.cd .fx{padding:8px 14px!important;margin:0 0 10px!important;gap:14px!important}
+ .duel>.cd .fx small{font-size:10px!important}.duel>.cd .fx strong{font-size:16px!important}.duel>.cd .fx span{font-size:12px!important}
+ .duel>.cd .dt b{font-size:26px!important}
+ .duel>.cd .odr{margin:0 0 10px}.duel>.cd .odr .op{height:9px}.duel>.cd .odr .ol{font-size:12px;margin-top:4px}
+ .duel>.cd .sts.sts4{padding:0 0 6px!important}
+ .duel>.cd .sts4 .st{padding:6px 2px!important}.duel>.cd .sts4 .st b{font-size:22px!important}.duel>.cd .sts4 .st i{font-size:9px!important;margin-top:3px!important}
+ .duel>.cd .fb{height:60px!important}.duel>.cd .bars{margin-top:4px!important}
+}
+/* phone: a bit more compact */
+@media(max-width:640px){
+ .odr{margin:0 0 5px}.odr .op{height:7px;border-radius:4px}.odr .ol{font-size:10.5px;margin-top:3px}.odr .ol small{font-size:8px;margin-right:5px}.odr .ol i{margin:0 3px}
+ .sts.sts4{padding:2px 0 4px;gap:5px}
+ .sts4 .st{padding:4px 2px;border-radius:8px}.sts4 .st b{font-size:17px}.sts4 .st i{font-size:8px;margin-top:2px}
+ .duel>.cd .fb{height:40px!important}
+}
+</style></head><body><main>
 <style>.brand h1{display:contents}.brand{align-items:center!important;flex-wrap:nowrap!important;white-space:nowrap;gap:0 3vw}.brand a.lg{padding:0;border:0;flex:none;display:block;line-height:0}.brand .lg img{height:96px;width:96px;display:block}.brand a:not(.lg){line-height:1;padding-bottom:4px;font-size:clamp(22px,3.6vw,40px)}@media(max-width:640px){.brand{justify-content:space-between;gap:0 4px!important}.brand .lg img{height:44px;width:44px}.brand a:not(.lg){font-size:min(calc((100vw - 104px)/17.9),22px);border-bottom-width:2px;padding-bottom:3px}}</style>
 <div class="hdr"><nav class="brand" aria-label="Pages"><a class="lg" href="./"><img src="logo.png" alt="PitchDuel logo" width="96" height="96"></a><a class="on pd" aria-current="page" href="./">PitchDuel</a><a href="dashboard.html">SDF Dashboard</a><a href="about.html">About the Game</a></nav>
 <div class="snv" id="sn"><div class="snr" role="tablist" aria-label="PitchDuel sections"><button class="snb" role="tab" data-act="view" data-v="picks"><svg class="sic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 19l6-6M16 16l4 4M19 21l2-2"/></svg>Picks</button><button class="snb" role="tab" data-act="view" data-v="mine"><svg class="sic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>My picks</button><button class="snb" role="tab" data-act="view" data-v="board"><svg class="sic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="5" height="9"/><rect x="9.5" y="4" width="5" height="17"/><rect x="16" y="9" width="5" height="12"/></svg>Leaderboard</button><button class="snb" role="tab" data-act="view" data-v="trophies"><svg class="sic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Trophies</button><button class="snb" role="tab" data-act="view" data-v="rules"><svg class="sic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Rules</button></div></div><div id="gbs"></div></div>
@@ -492,6 +527,11 @@ const NAT3={ENG:'ENG',SCT:'SCO',WLS:'WAL',NIR:'NIR',SI:'SVN',ES:'ESP',FR:'FRA',N
 function fitSn(){document.querySelectorAll('.cd .sn').forEach(e=>{e.style.fontSize='';const par=e.parentElement,fn0=par.querySelector('.fn'),cn0=par.querySelector('.nr .cn');if(fn0)fn0.style.fontSize='';if(cn0)cn0.style.display='';const w=par.clientWidth;if(!w)return;const l1=par.querySelector('.l1'),nr=par.querySelector('.nr'),f=parseFloat(getComputedStyle(e).fontSize);if(l1&&getComputedStyle(l1).display==='contents'){const rs=nr?nr.offsetWidth+14:0,nd=fn0.offsetWidth+12+e.scrollWidth+rs;if(nd>w+1){const kk=Math.max(.78,w/nd-.02);e.style.fontSize=(f*kk)+'px';fn0.style.fontSize=(parseFloat(getComputedStyle(fn0).fontSize)*kk)+'px';if(cn0&&fn0.offsetWidth+12+e.scrollWidth+nr.offsetWidth+14>w+1)cn0.style.display='none'}return}if(e.scrollWidth<=w+1)return;e.style.fontSize=Math.max(14,Math.floor(f*w/e.scrollWidth*10)/10-.5)+'px'})}
 new MutationObserver(()=>requestAnimationFrame(fitSn)).observe(document.documentElement,{childList:true,subtree:true});addEventListener('resize',fitSn);
 const nmh=(n,r='')=>{const t=String(n).trim(),i=t.indexOf(' '),L=(f,c)=>r?`<span class="l1"><small class="fn${c}">${f}</small>${r}</span>`:`<small class="fn${c}">${f}</small>`;return i>0&&!/^(di|de|le|van|von|da|dos)$/i.test(t.slice(0,i))?`${L(esc(t.slice(0,i)),'')}<span class="sn">${esc(t.slice(i+1))}</span>`:`${L('&nbsp;',' fe')}<span class="sn">${esc(t)}</span>`};
+const OD_URL='https://raw.githubusercontent.com/kryptoway/pitchduel/odds-data/odds.json';let OD=null;
+function loadOdds(){fetch(OD_URL+'?t='+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.players){OD=d;try{draw()}catch(e){}}}).catch(()=>{})}
+function oddsRow(x,m){if(!OD||!m)return'';const o=OD.players&&OD.players[String(x.id)];if(!o||!num(o.w))return'';const mt=OD.matches&&OD.matches[o.k];if(mt&&mt.ko&&m.date&&mt.ko.slice(0,10)!==m.date)return'';
+let a=[['w','W',o.w],['d','D',o.d],['l','L',o.l]];if(m.venue==='A')a=a.reverse();
+return`<div class="odr" title="Win ${o.w}% · Draw ${o.d}% · Loss ${o.l}% (${esc(x.club)}, from Polymarket prediction markets)"><div class="op">${a.map(([c,k,v])=>`<u class="${c}" style="flex:${Math.max(+v,0.0001)} 1 0"></u>`).join('')}</div><div class="ol"><small>WIN CHANCE</small>${a.map(([c,k,v])=>`<b class="${c}">${k} ${v}%</b>`).join('<i>/</i>')}</div></div>`}
 function card(p,side){const x=p[side],m=x.match,pk=S.picks[p.id],on=pk===side.toUpperCase(),fin=done(p),win=p.result===side.toUpperCase(),vals=[...p.a.form,...p.b.form].map(f=>f.v).filter(num),mx=Math.max(...vals,1);
 const off=locked(p);
 const fv=x.form.filter(f=>num(f.v)).map(f=>f.v),fa=fv.length?fv.reduce((u,v)=>u+v,0)/fv.length:null;
@@ -509,7 +549,7 @@ const sc=fin?(win?`<span class="rib w">HIGHER SCORE${hs?' · '+pts:''}</span>`:h
 return`<button class="cd${on?' on':''}${fin&&win?' win':''}${fin&&!win&&p.result!=='void'?' dim':''}" data-act="pick" data-side="${side}" aria-pressed="${on}" aria-label="Pick ${esc(x.name)}"${off?' disabled':''}>${sc}
 <div class="who"><div class="av">${x.av?`<img class="ph" src="${esc(x.av)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph mono',textContent:'${esc(x.name.replace(/[^A-Za-zÀ-ž]/g,'').slice(0,3).toUpperCase())}'}))">`:`<div class="ph mono">${esc(x.name.replace(/[^A-Za-zÀ-ž]/g,'').slice(0,3).toUpperCase())}</div>`}${dia(x.avg)}</div><div class="wh"><div class="nm">${nmh(x.full||x.name,`<span class="nr">${flag(x.nat)}${x.nat?`<span class="cn">${esc(NAT3[x.nat]||x.nat)}</span>`:''}</span>`)}</div><div class="cp">${esc(CLUBN[x.club]||x.club)}<i>·</i><span class="pos">${x.pos}</span>${age(x.dob)?`<i>·</i><span class="agx">${age(x.dob)}</span>`:''}</div></div></div>
 <div class="fx">${dateBlock(m.date)}<div><small>NEXT MATCH</small><strong>${esc(m.venue==='H'?m.clubName+' v '+m.oppName:m.oppName+' v '+m.clubName)}</strong><span>${esc(m.comp||'')}${m.comp?' · ':''}${m.venue==='H'?'Home':'Away'} · <b>${esc(m.time)} CET</b></span></div></div>
-<div class="sts sts4"><div class="st"><b><u style="color:#FF7AD0">${x.avg.toFixed(1)}</u></b><i>AVG</i></div><div class="st"><b>${fa===null?'–':fa.toFixed(1)}</b><i>LAST 4</i></div><div class="st"><b>${x.max}</b><i>BEST</i></div><div class="st"><b>${x.played}</b><i>PLAYED</i></div></div>
+${oddsRow(x,m)}<div class="sts sts4"><div class="st"><b><u style="color:#FF7AD0">${x.avg.toFixed(1)}</u></b><i>AVG</i></div><div class="st"><b>${fa===null?'–':fa.toFixed(1)}</b><i>LAST 4</i></div><div class="st"><b>${x.max}</b><i>BEST</i></div><div class="st"><b>${x.played}</b><i>PLAYED</i></div></div>
 <div class="bars">${bars}</div></button>`}
 function status(p){if(done(p)){const pk=S.picks[p.id];if(p.result==='void')return'<span class="gold">Void: no points for this pair</span>';return!pk?'<span style="color:var(--mut)">Scored. You did not pick this pair.</span>':pk===p.result?'<span class="ok">Correct: +1 point</span>':'<span style="color:var(--red)">Missed: 0 points</span>'}
 if(soon(p))return'<span class="gold">Coming soon: voting for this round opens later.</span>';
@@ -879,7 +919,7 @@ document.addEventListener('keydown',e=>{if(S.view!=='picks'||S.sum||S.gate||/INP
 window.swHint=function(){const coarse=window.matchMedia&&matchMedia('(pointer:coarse)').matches;let v=0;try{v=(JSON.parse(localStorage.getItem('pd_swd')||'[]')).length}catch(e){}const on=coarse&&!seen()&&v<=4&&S.view==='picks'&&!S.sum&&!S.gate&&S.pairs.length>1,b=document.body.classList;b.toggle('sw-l',on&&S.cur>0);b.toggle('sw-r',on&&S.cur<S.pairs.length-1)};
 try{const d=new Date().toISOString().slice(0,10),a=JSON.parse(localStorage.getItem('pd_swd')||'[]');if(a.indexOf(d)<0){a.push(d);localStorage.setItem('pd_swd',JSON.stringify(a))}}catch(e){}
 if(/[?&]dbg\b/.test(location.search)){const bx=document.createElement('div');bx.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:999;background:rgba(0,0,0,.85);color:#9f9;font:11px/1.3 monospace;padding:4px 6px;pointer-events:none;white-space:pre-wrap';document.body.appendChild(bx);const lg=[];window.dbgL=m=>{lg.push(m);if(lg.length>7)lg.shift();bx.textContent=navigator.userAgent.slice(-70)+'\nview='+S.view+' sum='+S.sum+' gate='+S.gate+' cur='+S.cur+'/'+S.pairs.length+' user='+(S.user?1:0)+' seen='+seen()+' coarse='+(matchMedia('(pointer:coarse)').matches?1:0)+'\n'+lg.join('\n')};['touchstart','touchmove','touchend','touchcancel'].forEach(t=>app.addEventListener(t,e=>{const p=(e.touches[0]||e.changedTouches[0]||{});if(t!=='touchmove'||Math.random()<.15)window.dbgL(t+' x='+Math.round(p.clientX)+' y='+Math.round(p.clientY)+' tgt='+((e.target.className&&e.target.className.baseVal===undefined?e.target.className:e.target.tagName)+'').slice(0,18)+' mode='+mode+' ok='+(ok?1:0))},{passive:true,capture:true}))}})();
-(async function init(){try{const r=await fetch('pairs.json?'+Date.now());const d=await r.json();S.all=d.pairs||[];S.soon=d.soon||[];S.round=d.round||'';{const o=RS().filter(r=>!S.soon.includes(r));setRd(o.length?o[o.length-1]:(RS()[0]||''))}S.loaded=true;S.cur=featIdx()}catch(e){S.failed=true}
+(async function init(){loadOdds();setInterval(loadOdds,15*6e4);try{const r=await fetch('pairs.json?'+Date.now());const d=await r.json();S.all=d.pairs||[];S.soon=d.soon||[];S.round=d.round||'';{const o=RS().filter(r=>!S.soon.includes(r));setRd(o.length?o[o.length-1]:(RS()[0]||''))}S.loaded=true;S.cur=featIdx()}catch(e){S.failed=true}
 try{const pm=addM(MONTH,-1);fetch('pairs-'+pm+'.json?'+Date.now()).then(r=>{if(r.ok){S.prevM=pm;draw()}}).catch(()=>{})}catch(e){}
 let sv=null;try{sv=JSON.parse(localStorage.getItem('sdfbattle')||'null')}catch(e){}
 document.body.insertAdjacentHTML('afterbegin',glowHtml());if(!(sv&&sv.n&&sv.p)){S.intro=true;setTimeout(()=>{S.intro=false},2200)}
