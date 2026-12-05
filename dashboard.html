@@ -189,15 +189,52 @@ section.tl0{border-top-left-radius:0}
 #probar .pkh4{text-align:center;margin:14px 0 8px;font:800 18px 'Barlow Condensed',sans-serif;letter-spacing:.05em}
 #probar .pkh{text-align:center;max-width:680px;margin:6px auto 0}
 #probar .pkg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-#probar .pkc{position:relative;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:8px 10px;background:var(--card);display:flex;flex-direction:column;gap:2px;text-align:center;min-width:0}
-#probar .pkc.cap{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
-#probar .pkc.e{opacity:.5}
-#probar .pkc small{font-size:10px;letter-spacing:.1em;color:var(--mut);font-weight:700}
-#probar .pkc b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#probar .pkm{font-size:11.5px;color:var(--mut)}#probar .pkv{font:800 24px 'Barlow Condensed',sans-serif;color:#4FB583}
-#probar .pkw{font-size:11px;color:var(--mut);line-height:1.25}
-#probar .pka{display:flex;justify-content:center;gap:6px;margin-top:4px}#probar .pka button{font-size:11px;padding:2px 8px}
-#probar .cb{position:absolute;top:6px;right:8px;font-style:normal;background:var(--gold);color:#10251B;border-radius:999px;width:20px;height:20px;line-height:20px;font-size:11px;font-weight:800}
+@property --pka{syntax:'<angle>';inherits:false;initial-value:0deg}
+#probar .pkg{gap:12px}
+@property --pka{syntax:'<angle>';inherits:false;initial-value:0deg}
+#probar .pkg{gap:14px}
+#probar .pkc{--pka:0deg;position:relative;overflow:hidden;border-radius:16px;padding:12px 12px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0;isolation:isolate;color:#2A1C02;
+ background:linear-gradient(160deg,#FFF0B8 0%,#F1CD62 22%,#D8A632 52%,#B98317 78%,#E9C35A 100%);
+ box-shadow:inset 0 0 0 1px rgba(255,248,214,.9),inset 0 0 0 4px rgba(150,104,12,.35),inset 0 0 0 5px rgba(255,240,190,.55),inset 0 2px 0 6px rgba(255,255,255,.15),0 10px 22px rgba(0,0,0,.55);
+ animation:pkIn .6s cubic-bezier(.2,.9,.3,1.25) both;animation-delay:var(--d,0ms);transition:transform .25s}
+#probar .pkc:hover{transform:translateY(-4px) scale(1.02)}
+#probar .pkc::after{content:'';position:absolute;inset:9px;z-index:-1;border-radius:10px;border:1px solid rgba(120,80,6,.28);background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px);pointer-events:none}
+#probar .pksh{position:absolute;z-index:2;top:-60%;left:-80%;width:40%;height:220%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);mix-blend-mode:soft-light;animation:pkSh 4.5s ease-in-out infinite;animation-delay:calc(var(--d,0ms) + 700ms);pointer-events:none}
+#probar .pkc.cap{color:#1B1E2A;background:conic-gradient(from var(--pka) at 50% 50%,#F4F6FA,#FFD9E8,#E3F0FF,#D9FFF0,#FFF6D6,#F2E3FF,#F4F6FA);
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.95),inset 0 0 0 4px rgba(150,160,190,.35),inset 0 0 0 5px rgba(255,255,255,.7),0 0 0 2px rgba(220,230,255,.7),0 0 22px rgba(190,210,255,.55),0 10px 22px rgba(0,0,0,.55);
+ animation:pkIn .6s cubic-bezier(.2,.9,.3,1.25) both,pkRot 6s linear infinite;animation-delay:var(--d,0ms),0ms}
+#probar .pkc.cap::after{border-color:rgba(90,100,140,.25)}
+#probar .pkc.e{opacity:.5;animation:none}
+#probar .pkpos{font:800 15px/1 'Barlow Condensed',sans-serif;letter-spacing:.08em}
+#probar .pkn{font:900 23px/1.05 'Barlow Condensed',sans-serif;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#probar .cpl{position:relative;display:block;width:100%;max-width:168px;box-sizing:border-box;padding:3px 8px;border-radius:999px;font:800 10.5px/1.2 'Barlow',sans-serif;letter-spacing:.05em;text-transform:uppercase;color:transparent;white-space:nowrap;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.6),0 2px 5px rgba(0,0,0,.35)}
+#probar .cpl>span{position:absolute;inset:0;padding:inherit;-webkit-background-clip:text;background-clip:text;color:transparent}
+#probar .pkr{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:168px;box-sizing:border-box;padding:0 4px}
+#probar .pkr.p1{margin-top:6px;padding-bottom:5px;border-bottom:1px solid rgba(90,60,0,.25)}
+#probar .pkc.cap .pkr.p1{border-bottom-color:rgba(60,70,110,.2)}
+#probar .pkl{font:800 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.08em}
+#probar .pkv{font:900 26px/1 'Barlow Condensed',sans-serif;letter-spacing:.01em}
+#probar .pkr.p2{padding-top:1px}
+#probar .pkr.p2 b{font:900 20px/1 'Barlow Condensed',sans-serif;color:#3B3FB3}
+#probar .pkc.cap .pkr.p2 b{color:#3B3FB3}
+#probar .sal{width:20px;height:20px;flex:none;vertical-align:-4px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.3))}
+#probar .pks .sal{width:17px;height:17px;margin:0 3px 0 6px}
+#probar .pka{display:flex;justify-content:center;gap:6px;margin-top:6px}#probar .pka button{font-size:11px;padding:2px 8px;background:rgba(16,37,27,.85);color:#E8EFE9;border-color:rgba(16,37,27,.85)}
+#probar .cb{position:absolute;z-index:3;top:9px;right:10px;font-style:normal;background:#111;color:#fff;border-radius:6px;width:22px;height:22px;line-height:22px;font-size:13px;font-weight:900;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+#probar .pktot{display:flex;justify-content:center;align-items:center;gap:14px;margin:12px 0 0;font:800 18px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:#E8EFE9}
+#probar .pktot b{color:#FFE08A;font-size:22px}
+#probar .pktot small{font:600 12px 'Barlow',sans-serif;letter-spacing:0;color:var(--mut)}
+@keyframes pkIn{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes pkSh{0%,55%{left:-80%}100%{left:140%}}
+@keyframes pkRot{to{--pka:360deg}}
+
+#probar .pkc.cap{color:#2A1C02;background:linear-gradient(160deg,#FFF0B8 0%,#F1CD62 22%,#D8A632 52%,#B98317 78%,#E9C35A 100%);box-shadow:inset 0 0 0 1px rgba(255,248,214,.9),inset 0 0 0 4px rgba(150,104,12,.35),inset 0 0 0 5px rgba(255,240,190,.55),0 10px 22px rgba(0,0,0,.55);animation:pkIn .6s cubic-bezier(.2,.9,.3,1.25) both;animation-delay:var(--d,0ms)}
+#probar .pkc.cap::after{border-color:rgba(120,80,6,.28)}
+#probar .cb{animation:cbGlow 1.8s ease-in-out infinite}
+@keyframes cbGlow{0%,100%{box-shadow:0 0 6px rgba(255,224,138,.6),0 0 0 1px rgba(255,224,138,.6)}50%{box-shadow:0 0 16px rgba(255,224,138,1),0 0 0 2px rgba(255,224,138,.9)}}
+#probar .pkr{justify-content:center;gap:10px}
+#probar .pkr.p2{gap:6px}
+@media (prefers-reduced-motion:reduce){#probar .pkc,#probar .pksh{animation:none!important}}
 #probar .pks{text-align:center;margin:10px 0 0;font-size:13px;color:var(--mut)}#probar .pks b{color:var(--ink)}#probar .pks button{margin-left:8px}#probar .pkx{color:#EE7A68}
 .pkb{border:0;background:transparent;padding:0 3px 0 0;cursor:pointer;opacity:.35;font-size:13px}.pkb.on{opacity:1}
 @media(max-width:640px){#probar .pkg{grid-template-columns:1fr 1fr}#probar .pkc:last-child:nth-child(odd){grid-column:1/-1}}
@@ -794,23 +831,23 @@ function bestFive(pool){
    if(!best||tot>best.tot)best={L,tot,sal:sal+x.x.sal};break}}
  if(!best)return null;const cap=best.L.reduce((a,o)=>o.x.v>a.x.v?o:a,best.L[0]);
  return{ids:best.L.map(o=>String(o.p.id)),cap:String(cap.p.id),tot:Math.round(best.tot*10)/10,sal:best.sal}}
-const SLOT=['GK','DEF','MID','FWD','FLEX'];
-function pkCard(id,i,cap,opts){const p=P(id);if(!p)return'<div class="pkc e"><small>'+SLOT[i]+'</small><b>–</b></div>';const x=proj(p);
- return`<div class="pkc${String(cap)===String(id)?' cap':''}"><small>${i<4?SLOT[i]:'FLEX · '+p.pos}</small>${String(cap)===String(id)?'<i class="cb" title="Captain ×1.5">C</i>':''}<b>${esc(p.name)}</b><span class="pkm">${esc(p.club||'')} · ${x?x.sal:(SAL&&SAL.s&&SAL.s[String(id)])||'?'} sal</span><span class="pkv">${x?fmt(x.v):'–'}</span><span class="pkw">${x?esc(x.why.join(' · ')):'no fixture'}</span>${opts?`<span class="pka">${String(cap)!==String(id)?`<button type="button" data-pro="pkcap" data-id="${id}">Make captain</button>`:''}<button type="button" data-pro="pkdel" data-id="${id}" aria-label="Remove">✕</button></span>`:''}</div>`}
+const SLOT=['GK','DEF','MID','FWD','WILD'];
+const CLC={"ARS":["#EF0107","#FFFFFF"],"FCB":["#DC052D","#FFFFFF"],"LIV":["#C8102E","#FFFFFF"],"MUN":["#DA291C","#000000"],"ACM":["#FB090B","#000000"],"NFO":["#E53233","#FFFFFF"],"B04":["#000000","#E32221"],"SGE":["#000000","#FFFFFF"],"ATH":["#EE2523","#FFFFFF"],"BOU":["#B50E12","#000000"],"ATM":["#CB3524","#FFFFFF"],"STU":["#FFFFFF","#E32219"],"RMD":["#FFFFFF","#D4AF37"],"LEE":["#FFFFFF","#1D428A"],"TOT":["#FFFFFF","#132257"],"OM":["#FFFFFF","#2FAEE0"],"CHE":["#034694","#FFFFFF"],"EVE":["#003399","#FFFFFF"],"IPS":["#3A64A3","#FFFFFF"],"MCI":["#6CABDD","#1C2C5B"],"NAP":["#12A0D7","#FFFFFF"],"COM":["#0D2C6C","#5EB6E4"],"INT":["#0068A8","#000000"],"JUV":["#000000","#FFFFFF"],"NEW":["#FFFFFF","#000000"],"BVB":["#FDE100","#000000"],"ROM":["#8E1F2F","#F0BC42"],"BAR":["#A50044","#004D98"],"PSG":["#004170","#DA291C"],"CRY":["#C4122E","#1B458F"],"BET":["#00954C","#FFFFFF"]};
+const lum=h=>{h=h.replace('#','');const c=[0,2,4].map(k=>{let v=parseInt(h.substr(k,2),16)/255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]};
+const ctr=(a,b)=>{const x=lum(a),y=lum(b);return(Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+const tcol=(bg,ot)=>ctr(bg,ot)>=2.6?ot:(lum(bg)>.4?'#10251B':'#FFFFFF');
+function clubPill(c){const k=CLC[c]||['#2B4A3B','#18352A'],a=k[0],b=k[1]||k[0],n=esc((typeof CLUBF!=='undefined'&&CLUBF[c])||c);
+ return`<span class="cpl" style="background:linear-gradient(110deg,${a} 0 50%,${b} 50% 100%)">${n}<span style="background-image:linear-gradient(110deg,${tcol(a,b)} 0 50%,${tcol(b,a)} 50% 100%)">${n}</span></span>`}
+const COIN='<svg class="sal" viewBox="0 0 20 20" aria-hidden="true"><defs><linearGradient id="slg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6F86FF"/><stop offset="1" stop-color="#5A4BE6"/></linearGradient></defs><circle cx="10" cy="10" r="9" fill="url(#slg)"/><path d="M10 3.8C10.5 7.8 12.2 9.5 16.2 10C12.2 10.5 10.5 12.2 10 16.2C9.5 12.2 7.8 10.5 3.8 10C7.8 9.5 9.5 7.8 10 3.8Z" fill="#fff" transform="rotate(45 10 10)"/></svg>';
+function pkCard(id,i,cap,opts){const p=P(id);if(!p)return'<div class="pkc e"><span class="pkpos">'+SLOT[i]+'</span><b class="pkn">–</b></div>';const x=proj(p),isC=String(cap)===String(id),sal=x?x.sal:(SAL&&SAL.s&&SAL.s[String(id)]);
+ return`<div class="pkc${isC?' cap':''}" style="--d:${i*90}ms"><i class="pksh"></i>${isC?'<i class="cb" title="Captain ×1.5 points">C</i>':''}<span class="pkpos">${i<4?SLOT[i]:'WILD · '+p.pos}</span><b class="pkn">${esc(p.name)}</b>${clubPill(p.club)}<span class="pkr p1"><span class="pkl">PREDICTED</span><span class="pkv">${x?fmt(x.v):'–'}</span></span><span class="pkr p2" title="Salary">${COIN}<b>${sal??'?'}</b></span>${opts?`<span class="pka">${!isC?`<button type="button" data-pro="pkcap" data-id="${id}">Make captain</button>`:''}<button type="button" data-pro="pkdel" data-id="${id}" aria-label="Remove">✕</button></span>`:''}</div>`}
 function picksPanel(){
  if(!SAL)return'<p class="hint pkh">Loading salaries…</p>';
- const own=ownIds();if(!PKM)PKM=own.length>=5?'squad':'all';
- const pool=PKM==='squad'?own.map(P).filter(Boolean):S.players;
- if(!PKC||PKC.m!==PKM||PKC.n!==pool.length)PKC={m:PKM,n:pool.length,r:bestFive(pool)};const r=PKC.r;
- let h=`<div class="pkt"><button class="tab${PKM==='squad'?' on':''}" data-pro="pkm" data-m="squad">From my squad (${own.length})</button><button class="tab${PKM==='all'?' on':''}" data-pro="pkm" data-m="all">All players</button></div>`;
- h+='<h4 class="pkh4">Suggested picks <span class="pbeta">BETA</span></h4>';
- if(!r)h+=`<p class="hint pkh">${PKM==='squad'?'Not enough players in your squad with a fixture this round (need a GK, DEF, MID, FWD and one more within 100 salary).':'No valid lineup found yet. Odds or fixtures may still be missing.'}</p>`;
- else h+=`<div class="pkg">${r.ids.map((id,i)=>pkCard(id,i,r.cap)).join('')}</div><p class="pks">Projected <b>${fmt(r.tot)}</b> with captain ×1.5 · salary <b>${r.sal}</b>/100 · max 2 per club <button class="tab on" data-pro="pkuse">Use as my Picks</button></p>`;
- const my=PKS.ids.filter(id=>P(id));
- h+='<h4 class="pkh4">🎯 My Picks</h4>';
- if(!my.length)h+='<p class="hint pkh">No Picks saved yet. Tap “Use as my Picks” or the 🎯 next to a player in the tables below.</p>';
- else{const sal=my.reduce((a,id)=>a+((SAL.s||{})[id]||0),0),cl={};my.forEach(id=>{const c=(P(id)||{}).club;cl[c]=(cl[c]||0)+1});const warn=[sal>100?'salary over 100':'',Object.values(cl).some(v=>v>2)?'more than 2 from one club':'',my.length<5?(5-my.length)+' slot'+(my.length===4?'':'s')+' empty':''].filter(Boolean);
-  h+=`<div class="pkg">${my.map((id,i)=>pkCard(id,i,PKS.cap,1)).join('')}</div><p class="pks">Salary <b>${sal}</b>/100${warn.length?` · <span class="pkx">⚠ ${warn.join(' · ')}</span>`:''} <button data-pro="pkclr">Clear</button></p>`}
+ const pool=S.players;
+ if(!PKC||PKC.n!==pool.length)PKC={n:pool.length,r:bestFive(pool)};const r=PKC.r;
+ let h='<h4 class="pkh4">Suggested picks <span class="pbeta">BETA</span></h4>';
+ if(!r)h+='<p class="hint pkh">No valid lineup found yet. Odds or fixtures may still be missing.</p>';
+ else h+=`<div class="pkg">${r.ids.map((id,i)=>pkCard(id,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Best 5 from all players · total includes captain ×1.5 · max 2 per club</small></p>`;
  h+='<p class="hint pkh">Projection = recent form, chance to start (status and line-ups) and this fixture from Polymarket odds (result, clean sheet, goals for and against). Salaries via SDF Data. A guide, not a guarantee.</p>';
  return h}
 function pkToggle(id){id=String(id);const i=PKS.ids.indexOf(id);if(i>=0){PKS.ids.splice(i,1);if(PKS.cap===id)PKS.cap=null}else{if(PKS.ids.length>=5){try{toast('You already have 5 Picks. Remove one first.')}catch(e){}return}PKS.ids.push(id)}
@@ -912,7 +949,6 @@ function post(){
  if(UNL)document.querySelectorAll('tr.pl[data-pl]').forEach(tr=>{
   const id=tr.dataset.pl,on=isOwn(id),wv=WAL.b&&WAL.b[String(id)],nm=tr.querySelector('.nm');if(!nm||nm.querySelector('.wb'))return;
   const b=document.createElement('button');b.className='wb'+(on?' on':'');b.dataset.own=id;b.type='button';b.textContent=on?'★':'☆';b.title=wv?'In your wallet: '+wv.toLocaleString('en-US')+' shares':on?'In my squad (tap to remove)':'I own this player';if(wv)b.classList.add('ww');b.setAttribute('aria-label',b.title);nm.prepend(b);
-  if(MODE==='picks'){const k=document.createElement('button');k.type='button';k.className='pkb'+(PKS.ids.includes(String(id))?' on':'');k.dataset.pk=id;k.textContent='🎯';k.title=PKS.ids.includes(String(id))?'In my Picks (tap to remove)':'Add to my Picks';nm.prepend(k)}
   if(ONLY&&!on){tr.style.display='none';const n=tr.nextElementSibling;if(n&&n.classList.contains('det'))n.style.display='none'}});
  let bar=document.getElementById('probar');
  if(!bar){bar=document.createElement('div');bar.id='probar';document.querySelector('.hdr').insertAdjacentElement('afterend',bar)}
