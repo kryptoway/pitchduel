@@ -435,7 +435,9 @@ def main():
     pred = dict(prev.get('pred', {})) if prev and prev.get('round') == rid else {}
     for pid in info:
         if locked(pid):
-            continue  # frozen at kick-off (never written after it starts)
+            if pid in pred:  # prediction frozen at kick-off; only fill in display fields
+                pred[pid].update({'opp': info[pid]['opp'], 'h': info[pid]['h'], 'sal': S.get(pid)})
+            continue
         x = P.get(pid)
         pred[pid] = {'v': x['v'] if x else 0, 'v1': (P1.get(pid) or {}).get('v', 0), 'sp': SP.get(pid), 'xmin': (x or {}).get('xmin'), 'ko': info[pid]['kos'], 'opp': info[pid]['opp'], 'h': info[pid]['h'], 'sal': S.get(pid)}
     res = {'round': rid, 'rname': rid.split('|')[1], 'from': win[0].strftime('%Y-%m-%d'), 'to': (win[1] - timedelta(days=1)).strftime('%Y-%m-%d'),
