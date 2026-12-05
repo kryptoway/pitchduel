@@ -25,7 +25,8 @@ jobs:
         run: python3 tools/lineups.py prev.json lineups.json
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
-          LINEUP_SOURCES: apif
+          LINEUP_SOURCES: apif,espn
+          LINEUP_LIMIT: '80'
       - name: Archive history (lineups-history)
         id: arch
         run: |

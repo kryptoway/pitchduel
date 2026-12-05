@@ -147,11 +147,12 @@ def run(prev,now,call=api,sources=None):
             if now<g['ko']+dt.timedelta(minutes=KEEP) and old:out['matches'][k]=m
             continue
         last=dt.datetime.fromisoformat(old['last']) if old.get('last') else None
-        if last and (now-last).total_seconds()<EVERY*60-90:out['matches'][k]=m;continue
+        gap=EVERY*2 if (old.get('last') and not old.get('fid')) else EVERY   # mecz nieznany w API: rzadziej (oszczedza limit)
+        if last and (now-last).total_seconds()<gap*60-90:out['matches'][k]=m;continue
         m['last']=now.isoformat(timespec='seconds')
         lineup=None;src=None
         for s in sources:
-            if out['calls']['n']>=LIMIT:break
+            if s=='apif' and out['calls']['n']>=LIMIT:continue   # limit API: przechodzimy do zapasowego zrodla
             def c(*a,**kw):
                 return call(*a,**kw)
             try:lineup,used=SOURCES[s](g,by,out,c)
