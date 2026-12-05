@@ -137,9 +137,11 @@ def main():
         return sum(v for v in (p.get(key) or {}).values() if isinstance(v, (int, float)))
 
     players = {str(p['id']): p for p in D['players']}
+    nt = rid.endswith('N')  # national-team round: team = nationality
+    team = lambda p: (p.get('nat') if nt else p.get('club')) or '?'
     info = {}
     for pid, p in players.items():
-        m = fx.get(p.get('club'))
+        m = fx.get(team(p))
         if not m or not m.get('d'):
             continue
         ko = ko_dt(m['d'] + ' ' + (m.get('t') or '12:00'))
@@ -214,7 +216,7 @@ def main():
     sal_used = sum(S.get(k[0], 0) for k in keep)
     clubs = {}
     for k in keep:
-        c = players[k[0]]['club']
+        c = team(players[k[0]])
         clubs[c] = clubs.get(c, 0) + 1
 
     cand = [pid for pid, x in P.items() if not locked(pid) and x['v'] > 0 and pid not in keep_ids]
@@ -246,7 +248,7 @@ def main():
             s2 = sal_ + P[c]['sal']
             if s2 > 100:
                 continue
-            cc = players[c]['club']
+            cc = team(players[c])
             if cl.get(cc, 0) >= 2:
                 continue
             # upper bound prune
@@ -271,7 +273,7 @@ def main():
     five.sort(key=lambda e: SLOTS.index(e['slot']))
     for e in five:
         f = info[e['id']]
-        e.update({'sal': S.get(e['id']), 'opp': f['opp'], 'h': f['h'], 'ko': f['kos'],
+        e.update({'sal': S.get(e['id']), 'team': team(players[e['id']]), 'nt': nt, 'opp': f['opp'], 'h': f['h'], 'ko': f['kos'],
                   'win': (P.get(e['id']) or {}).get('win'), 'why': (P.get(e['id']) or {}).get('why', [])})
     cap = pcap or max([e for e in five if not e['locked']], key=lambda e: e['v'])['id']
     total = round(sum(e['v'] for e in five) + 0.5 * next(e['v'] for e in five if e['id'] == cap), 1)
