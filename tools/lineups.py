@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));TZ=ZoneInfo('Europe/Warsaw')
 LIMIT=int(os.environ.get('LINEUP_LIMIT','40'))   # dzienny bezpiecznik (limit planu Free: 100)
-BEFORE=70;STOP=10;KEEP=185;EVERY=10             # minuty: pytamy od 70 do 10 min przed startem, co ok. 10 min
+BEFORE=70;STOP=2;KEEP=185;EVERY=10             # minuty: pytamy od 70 do 10 min przed startem, co ok. 10 min
 ESPN={'La Liga':'esp.1','Premier League':'eng.1','Bundesliga':'ger.1','Serie A':'ita.1','Ligue 1':'fra.1',
       'DFB-Pokal':'ger.dfb_pokal','Coppa Italia':'ita.coppa_italia','Champions League':'uefa.champions','UEFA Champions League':'uefa.champions'}
 ALIAS={'ACM':['ac milan','milan'],'ARS':['arsenal'],'ATH':['athletic club','athletic bilbao'],
@@ -147,7 +147,7 @@ def run(prev,now,call=api,sources=None):
             if now<g['ko']+dt.timedelta(minutes=KEEP) and old:out['matches'][k]=m
             continue
         last=dt.datetime.fromisoformat(old['last']) if old.get('last') else None
-        gap=EVERY*2 if (old.get('last') and not old.get('fid')) else EVERY   # mecz nieznany w API: rzadziej (oszczedza limit)
+        gap=EVERY*2 if (old.get('miss') or 0)>=2 else EVERY   # mecz 2x nieznany w API: rzadziej (oszczedza limit)
         if last and (now-last).total_seconds()<gap*60-90:out['matches'][k]=m;continue
         m['last']=now.isoformat(timespec='seconds')
         lineup=None;src=None
@@ -160,6 +160,7 @@ def run(prev,now,call=api,sources=None):
             out['calls']['n']+=used if s=='apif' else 0
             if lineup:src=s;break
         m['fid']=g['fid']
+        if not g['fid'] and 'apif' in sources and out['calls']['n']<LIMIT:m['miss']=(old.get('miss') or 0)+1
         if lineup:
             m['found']=True;m['src']=src;m['at']=now.astimezone(TZ).strftime('%H:%M')
             for code,ent in lineup.items():
