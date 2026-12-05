@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Zbiera MINUTY (i podstawowe statystyki) naszych zawodnikow z API-Football po zakonczonych meczach.
 Uzycie: minutes.py prev.json out.json   (klucz w env API_FOOTBALL_KEY; MINUTES_LIMIT = dzienny limit zapytan, domyslnie 45)
-Mecze bierzemy z danych dashboardu (DATA.fx, tylko rozegrane, z wynikiem). Najpierw najnowsze, potem uzupelnia historie.
+Mecze bierzemy z danych dashboardu (DATA.fx, tylko rozegrane, z wynikiem). Tylko mecze z wczoraj i dzis (plan Free nie daje starszych dat).
 Jedno zapytanie /fixtures/players daje oba zespoly; /fixtures?date= jest zapamietywane per dzien.
 Wynik: {"m": {our_id: {"YYYY-MM-DD": {"min","st","sh","kp","r"}}}, "done": {match_key: fixture_id|"nf"}, "fx": {...}, "calls": {"d","n"}}
 st = 1 gdy w wyjsciowej 11, sh = strzaly, kp = kluczowe podania, r = ocena API."""
@@ -60,7 +60,10 @@ def run(prev, now, call=api):
     except Exception as e:
         print('status API niedostepny:', e)
     stop = st['calls']['n'] + max(0, budget)
-    todo = sorted((k for k in matches(D, now) if k not in st['done']), reverse=True)
+    # plan Free API-Football: /fixtures?date= dziala tylko dla wczoraj/dzis/jutro, wiec historii nie uzupelnimy
+    oldest = (now - dt.timedelta(days=1)).strftime('%Y-%m-%d')
+    st['done'] = {k: v for k, v in st['done'].items() if v != 'nf' or k[:10] >= oldest}
+    todo = sorted((k for k in matches(D, now) if k not in st['done'] and k[:10] >= oldest), reverse=True)
     for k in todo:
         if st['calls']['n'] >= stop:
             break
@@ -83,7 +86,7 @@ def run(prev, now, call=api):
                 break
         if not fid:
             nxt = (day + dt.timedelta(days=1)).strftime('%Y-%m-%d')
-            if date in st['fx'] and nxt in st['fx']:
+            if st['fx'].get(date) and nxt in st['fx']:  # pusta lista dnia = brak dostepu, nie 'nie znaleziono'
                 st['done'][k] = 'nf'
             continue
         if st['calls']['n'] >= stop:
