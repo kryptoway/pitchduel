@@ -483,7 +483,7 @@ def main():
     res = {'round': rid, 'rname': rid.split('|')[1], 'from': win[0].strftime('%Y-%m-%d'), 'to': (win[1] - timedelta(days=1)).strftime('%Y-%m-%d'),
            'updated': now.strftime('%Y-%m-%d %H:%M'), 'five': five, 'cap': cap, 'tot': total,
            'sal': sum(e['sal'] or 0 for e in five), 'log': log[-30:], 'pred': pred, 'alts': alts, 'model': 'v2', 'mdays': len({d for m in MIN.values() for d in m})}
-    changed = json.dumps({k: res[k] for k in ('round', 'five', 'cap', 'pred')}, sort_keys=True) != json.dumps({k: (prev or {}).get(k) for k in ('round', 'five', 'cap', 'pred')}, sort_keys=True)
+    changed = json.dumps({k: res[k] for k in ('round', 'five', 'cap', 'pred', 'alts')}, sort_keys=True) != json.dumps({k: (prev or {}).get(k) for k in ('round', 'five', 'cap', 'pred', 'alts')}, sort_keys=True)
     json.dump(res, open(out_p, 'w'), ensure_ascii=False)
     print('round', rid, 'five', [(name(e['id']), e['slot'], e['v'], e['locked']) for e in five], 'cap', name(cap), 'tot', total, 'changed', changed)
     import os
