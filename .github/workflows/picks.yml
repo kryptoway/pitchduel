@@ -1,0 +1,42 @@
+name: Picks
+on:
+  workflow_run:
+    workflows: [Lineups, Odds, Salaries]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: [dashboard.html, tools/picks.py]
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: picks-data
+  cancel-in-progress: false
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Inputs
+        run: |
+          get(){ if git fetch -q origin "$1:refs/remotes/origin/$1" 2>/dev/null; then git show "origin/$1:$2" > "$3" || echo '{}' > "$3"; else echo '{}' > "$3"; fi; }
+          get odds-data odds.json odds.json
+          get lineups-data lineups.json lineups.json
+          get salaries-data salaries.json salaries.json
+          get picks-data picks.json prev.json
+      - name: Update
+        id: upd
+        run: python3 tools/picks.py dashboard.html odds.json lineups.json salaries.json prev.json picks.json
+      - name: Publish to picks-data branch
+        if: steps.upd.outputs.changed == 'true'
+        run: |
+          mkdir /tmp/pub && cp picks.json /tmp/pub/ && cd /tmp/pub
+          git init -q -b picks-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add picks.json && git commit -qm "picks data"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" picks-data
