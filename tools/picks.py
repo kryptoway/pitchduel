@@ -201,7 +201,7 @@ def main():
 
 
     # ================= model v2: form (long base + EWMA) x expected minutes =================
-    L40, SPR = (sal or {}).get('l40', {}), (sal or {}).get('spr', {})
+    L40, SPR, RB = (sal or {}).get('l40', {}), (sal or {}).get('spr', {}), (sal or {}).get('rb', {})
     MU = {'GK': 90, 'DEF': 86, 'MID': 78, 'FWD': 74}
 
     def hist(p):
@@ -304,8 +304,11 @@ def main():
             if 0.3 < p_start < 0.8 and f['ko'] >= last_ko - timedelta(hours=3):
                 p_start *= p_start
         x_min = p_start * mu + (1 - p_start) * p_sub * 18
-        p_play = p_start + (1 - p_start) * p_sub
-        p60 = p_start * (0.97 if pos == 'GK' else 0.85) + (1 - p_start) * p_sub * 0.03
+        # sport.fun: result bonus full from 45 min, half for 15-44 min; clean sheet needs 45+ min
+        p45 = p_start * (0.98 if pos == 'GK' else 0.93) + (1 - p_start) * p_sub * 0.04
+        p15 = p_start * (0.02 if pos == 'GK' else 0.06) + (1 - p_start) * p_sub * 0.55
+        p_res = p45 + 0.5 * p15
+        RBW, RBD = RB.get(pid, [20, 10])
         dr = dc = dg = dx = 0
         o = OP.get(pid)
         if o:
@@ -317,15 +320,15 @@ def main():
             home = f['h']
             lh, la = fit(lo_ if home == 0 else w, d)
             lt, lop = (la, lh) if home == 0 else (lh, la)
-            dr = (w * 20 + d * 10) - RB0
+            dr = (w * RBW + d * RBD) - (0.45 * RBW + 0.27 * RBD)  # competition-specific result bonus vs a normal fixture
             dc = (math.exp(-lop) - CS0) * CSV.get(pos, 0)
             dx = -(ec(lop) - ec(LO0)) * PEN.get(pos, 0)
             n = [s_ for _, s_ in hist(p)]
-            c = (tot(p, 'g') + tot(p, 'a')) / max(1, len(n))
-            dg = c * 25 * (lt / LT0 - 1)
+            c = (60 * tot(p, 'g') + 30 * tot(p, 'a')) / max(1, len(n))  # goal 60, assist 30
+            dg = c * (lt / LT0 - 1)
         ha = 1.04 if f['h'] == 1 else 0.96 if f['h'] == 0 else 1
         scale = x_min / mu if mu else 0
-        v = max(0, sk * ha * scale + dg * scale + p_play * (dr + dx) + p60 * dc)
+        v = max(0, sk * ha * scale + dg * scale + p_res * dr + p45 * (dx + dc))
         return {'v': round(v, 1), 'sal': S[pid], 'why': why, 'win': o['w'] if o else None, 'xmin': round(x_min), 'known': x['known']}
 
     P1 = {pid: x for pid in info if (x := proj(pid))}

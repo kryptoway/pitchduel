@@ -26,7 +26,7 @@ def main():
         if isinstance(x,list):flat+=x
         elif isinstance(x,dict):flat.append(x)
     by={str(x.get('player_id')):x for x in flat if isinstance(x,dict) and x.get('player_id')}
-    s,sp,l40,spr={},{},{},{}
+    s,sp,l40,spr,rb={},{},{},{},{}
     for our,f in fid.items():
         x=by.get(str(f))
         if not x:continue
@@ -34,10 +34,11 @@ def main():
         if x.get('projected_score') is not None:sp[our]=round(x['projected_score'])
         if x.get('avg_l40_club') is not None:l40[our]=x['avg_l40_club']
         if x.get('starter_probability') is not None:spr[our]=x['starter_probability']
+        if x.get('result_bonus_win') is not None:rb[our]=[x['result_bonus_win'],x.get('result_bonus_draw') or 0]
     if len(s)<20:
         print('too few salaries',len(s));json.dump(prev,open(out_p,'w'));out('changed','false');return
-    res={'updated':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),'src':'SDF Data','s':s,'sp':sp,'l40':l40,'spr':spr}
-    changed=(prev.get('s')!=s or prev.get('sp')!=sp or prev.get('l40')!=l40 or prev.get('spr')!=spr)
+    res={'updated':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),'src':'SDF Data','s':s,'sp':sp,'l40':l40,'spr':spr,'rb':rb}
+    changed=(prev.get('s')!=s or prev.get('sp')!=sp or prev.get('l40')!=l40 or prev.get('spr')!=spr or prev.get('rb')!=rb)
     json.dump(res if changed else prev,open(out_p,'w'),separators=(',',':'))
     print('salaries',len(s),'changed',changed);out('changed','true' if changed else 'false')
 if __name__=='__main__':main()
