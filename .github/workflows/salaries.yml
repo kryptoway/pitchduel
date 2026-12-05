@@ -1,0 +1,34 @@
+name: Salaries
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: salaries-data
+  cancel-in-progress: false
+jobs:
+  salaries:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Previous salaries.json
+        run: |
+          if git fetch -q origin salaries-data:refs/remotes/origin/salaries-data 2>/dev/null; then
+            git show origin/salaries-data:salaries.json > prev.json || echo '{}' > prev.json
+          else
+            echo '{}' > prev.json
+          fi
+      - name: Update
+        id: upd
+        run: python3 tools/salaries.py prev.json salaries.json
+      - name: Publish to salaries-data branch
+        if: steps.upd.outputs.changed == 'true'
+        run: |
+          mkdir /tmp/pub && cp salaries.json /tmp/pub/ && cd /tmp/pub
+          git init -q -b salaries-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add salaries.json && git commit -qm "salaries data"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" salaries-data
