@@ -275,6 +275,14 @@ section.tl0{border-top-left-radius:0}
 #probar .pkat{text-align:center;margin:6px 0 0;font:700 13px 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:var(--mut)}#probar .pkat b{color:#FFE08A}
 #probar .pkat .sal{width:14px;height:14px;vertical-align:-2px}
 #probar .pkc.mini .cb{width:18px;height:18px;line-height:18px;font-size:11px;top:6px;right:7px}
+
+#probar .pkwarn{color:#EE7A68;font-weight:700}
+#probar .mybs{width:100%;max-width:170px;font:600 11.5px 'Barlow',sans-serif;padding:4px 6px;border-radius:8px;border:1px solid rgba(90,60,0,.4);background:#FFF6D8;color:#2A1C02}
+#probar .mybe{justify-content:center;min-height:118px;opacity:.85}
+#probar .mybr{display:flex;gap:6px;align-items:center;width:100%;max-width:170px;margin-top:4px}
+#probar .mybr .mybs{flex:1;min-width:0;font-size:10.5px;padding:2px 4px}
+#probar .mybr button{flex:none;width:24px;height:22px;border-radius:6px;border:1px solid #111;background:transparent;color:#111;font-weight:900;font-size:12px;cursor:pointer;padding:0}
+#probar .mybr button.on{background:#111;color:#fff}
 @media (prefers-reduced-motion:reduce){#probar .pkc,#probar .pksh{animation:none!important}}
 #probar .pks{text-align:center;margin:10px 0 0;font-size:13px;color:var(--mut)}#probar .pks b{color:var(--ink)}#probar .pks button{margin-left:8px}#probar .pkx{color:#EE7A68}
 .pkb{border:0;background:transparent;padding:0 3px 0 0;cursor:pointer;opacity:.35;font-size:13px}.pkb.on{opacity:1}
@@ -889,6 +897,23 @@ function pkCard(e,i,cap,mini){const p=P(e.id);if(!p)return'<div class="pkc e"><s
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const koTxt=k=>{if(!k)return'';const d=new Date(k.replace(' ','T')+':00+01:00');if(isNaN(d))return k;return DOW[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+' · '+k.slice(11,16)};
 const dmy=x=>x?x.slice(8,10)+'.'+x.slice(5,7):'';
+
+let MYB=(()=>{try{return JSON.parse(localStorage.getItem('pd_mypicks_v1')||'null')||{}}catch(e){return{}}})();
+const mybSave=()=>{try{localStorage.setItem('pd_mypicks_v1',JSON.stringify(MYB))}catch(e){}};
+function myBuild(r){const pr=r.pred||{};if(!Object.keys(pr).length)return'';
+ if(MYB.round!==r.round)MYB={round:r.round,ids:[null,null,null,null,null],cap:null};
+ const now=Date.now(),lk=x=>x.ko&&Date.parse(x.ko.replace(' ','T')+':00+01:00')<=now;
+ const L=Object.entries(pr).map(([id,x])=>({id,...x})).filter(e=>P(e.id)).sort((a,b)=>b.v-a.v);
+ const cards=SLOT.map((sl,i)=>{const id=MYB.ids[i],x=id&&pr[id];
+  const opts=L.filter(e=>sl==='WILD'?P(e.id).pos!=='GK':P(e.id).pos===sl).filter(e=>e.id===id||!MYB.ids.includes(e.id)).map(e=>`<option value="${e.id}"${e.id===id?' selected':''}>${esc(P(e.id).name)} · ${esc(P(e.id).club)} · ${fmt(e.v)} · ${e.sal??'?'}${lk(e)?' 🔒':''}</option>`).join('');
+  const sel=`<select class="mybs" data-myb="${i}" aria-label="Choose ${sl}"><option value="">${id?'— remove —':'+ choose '+(sl==='WILD'?'WILD':sl)}</option>${opts}</select>`;
+  if(!x)return`<div class="pkc mini mybe"><span class="pkpos" style="display:block">${sl}</span>${sel}</div>`;
+  return pkCard({...x,id,slot:sl==='WILD'?'WILD':sl,locked:lk(x)},i,MYB.cap,1).replace(/<\/div>$/,`<span class="mybr"><button type="button" data-pro="mybc" data-i="${i}" class="${String(MYB.cap)===String(id)?'on':''}">C</button>${sel}</span></div>`)}).join('');
+ const sel=MYB.ids.filter(Boolean),sal=sel.reduce((a,id)=>a+((pr[id]||{}).sal||0),0),cl={};sel.forEach(id=>{const c=(P(id)||{}).club;cl[c]=(cl[c]||0)+1});
+ const cv=MYB.cap&&sel.includes(MYB.cap)?(pr[MYB.cap]||{}).v||0:0,tot=sel.reduce((a,id)=>a+((pr[id]||{}).v||0),0)+0.5*cv;
+ const warn=[sal>100?'salary over 100':'',Object.values(cl).some(v=>v>2)?'more than 2 from one club':'',sel.length&&!cv?'pick a captain (C)':''].filter(Boolean);
+ return`<h4 class="pkh4">Build your Picks</h4><div class="pkg mybg">${cards}</div><div class="pktot"><span>PROJECTED <b>${fmt(Math.round(tot*10)/10)}</b></span><span>${COIN}<b>${sal}</b>/100</span></div><p class="pks">${warn.length?`<span class="pkwarn">⚠ ${warn.join(' · ')}</span>`:'<small>Choose a player for each slot · tap C for captain</small>'}${sel.length?' <button type="button" data-pro="mybx">Clear</button>':''}</p>`}
+document.addEventListener('change',e=>{const s=e.target.closest('[data-myb]');if(!s)return;const i=+s.dataset.myb;const v=s.value||null;if(MYB.cap===MYB.ids[i])MYB.cap=null;MYB.ids[i]=v;mybSave();render()});
 function picksPanel(){
  if(!PKD)return'<p class="hint pkh">Loading this round’s picks…</p>';
  const r=PKD,locked=r.five.filter(e=>e.locked).length;
@@ -896,6 +921,7 @@ function picksPanel(){
  h+=`<div class="pkg">${r.five.map((e,i)=>pkCard(e,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Captain ×1.5 included · max 2 per club · 🔒 match started</small></p>`;
  if(r.alts&&r.alts.length){const ex=`<div class="pkx${PKX?' on':''}">${r.alts.map((a,k)=>`<div class="pkalt"><div class="pkg">${a.five.map((e,i)=>pkCard({...e,locked:e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=Date.now()},i,a.cap,1)).join('')}</div><p class="pkat"><b>#${k+2}</b> · PROJECTED <b>${fmt(a.tot)}</b> · ${COIN}<b>${a.sal}</b>/100</p></div>`).join('')}</div>`;
   h+=`<div class="pkxb"><button type="button" data-pro="pkx">${PKX?'Hide ▴':'Next best fives ▾'}</button></div>`+ex}
+ h+=myBuild(r);
  const lg=(r.log||[]).slice().reverse().slice(0,8);
  if(lg.length)h+=`<details class="pklog"><summary>Changes this round (${(r.log||[]).length})</summary><ul>${lg.map(x=>`<li><b>${esc(x.t)}</b> ${esc(x.msg)}</li>`).join('')}</ul></details>`;
  return h}
@@ -944,6 +970,8 @@ document.addEventListener('click',e=>{
  else if(a==='cmp'){MODE=MODE==='cmp'?null:'cmp';ONLY=false}
   else if(a==='picks'){MODE=MODE==='picks'?null:'picks';ONLY=false}
   else if(a==='pkx'){PKX=!PKX}
+  else if(a==='mybc'){const id=MYB.ids[+b.dataset.i];MYB.cap=MYB.cap===id?null:id;mybSave()}
+  else if(a==='mybx'){MYB.ids=[null,null,null,null,null];MYB.cap=null;mybSave()}
   else if(a==='pkm'){PKM=b.dataset.m}
   else if(a==='pkuse'){if(PKC&&PKC.r){PKS={ids:PKC.r.ids.slice(),cap:PKC.r.cap};pkSave()}}
   else if(a==='pkcap'){PKS.cap=String(b.dataset.id);pkSave()}
