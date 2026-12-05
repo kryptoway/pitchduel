@@ -412,6 +412,46 @@ def main():
     cap = pcap or max([e for e in five if not e['locked']], key=lambda e: e['v'])['id']
     total = round(sum(e['v'] for e in five) + 0.5 * next(e['v'] for e in five if e['id'] == cap), 1)
 
+    # ---- alternative full fives (rows 2-5): next best lineups from players not used yet (unlocked only)
+    def solve(cands):
+        pl = [sorted([c for c in cands if players[c]['pos'] == sl], key=lambda c: -P[c]['v'])[:10] for sl in SLOTS[:4]]
+        pl.append(sorted([c for c in cands if players[c]['pos'] != 'GK'], key=lambda c: -P[c]['v'])[:30])
+        bb = [None, -1]
+        def r2(i, ch, sal_, cl):
+            if i == 5:
+                vals = [P[c]['v'] for c in ch]
+                t = sum(vals) + 0.5 * max(vals)
+                if t > bb[1]:
+                    bb[0], bb[1] = list(ch), t
+                return
+            for c in pl[i]:
+                if c in ch or sal_ + P[c]['sal'] > 100:
+                    continue
+                cc = team(players[c])
+                if cl.get(cc, 0) >= 2:
+                    continue
+                rest = sum((pl[j][0] and P[pl[j][0]]['v']) if pl[j] else 0 for j in range(i + 1, 5))
+                if bb[0] is not None and sum(P[x]['v'] for x in ch) + P[c]['v'] + rest + 0.5 * max([P[x]['v'] for x in ch] + [P[c]['v'], rest]) < bb[1]:
+                    continue
+                cl[cc] = cl.get(cc, 0) + 1; ch.append(c)
+                r2(i + 1, ch, sal_ + P[c]['sal'], cl)
+                ch.pop(); cl[cc] -= 1
+        r2(0, [], 0, {})
+        return bb
+    alts, taken = [], {e['id'] for e in five}
+    for _ in range(4):
+        cs = [c for c in cand if c not in taken]
+        bb = solve(cs)
+        if not bb[0]:
+            break
+        row = []
+        for sl, c in zip(SLOTS, bb[0]):
+            f = info[c]
+            row.append({'id': c, 'slot': sl, 'v': P[c]['v'], 'sal': S.get(c), 'opp': f['opp'], 'h': f['h'], 'ko': f['kos']})
+            taken.add(c)
+        acap = max(row, key=lambda e: e['v'])['id']
+        alts.append({'five': row, 'cap': acap, 'tot': round(bb[1], 1), 'sal': sum(e['sal'] or 0 for e in row)})
+
     # ---- change log
     log = list(prev.get('log', [])) if prev and prev.get('round') == rid else []
     stamp = now.strftime('%d %b %H:%M')
@@ -442,7 +482,7 @@ def main():
         pred[pid] = {'v': x['v'] if x else 0, 'v1': (P1.get(pid) or {}).get('v', 0), 'sp': SP.get(pid), 'xmin': (x or {}).get('xmin'), 'ko': info[pid]['kos'], 'opp': info[pid]['opp'], 'h': info[pid]['h'], 'sal': S.get(pid)}
     res = {'round': rid, 'rname': rid.split('|')[1], 'from': win[0].strftime('%Y-%m-%d'), 'to': (win[1] - timedelta(days=1)).strftime('%Y-%m-%d'),
            'updated': now.strftime('%Y-%m-%d %H:%M'), 'five': five, 'cap': cap, 'tot': total,
-           'sal': sum(e['sal'] or 0 for e in five), 'log': log[-30:], 'pred': pred, 'model': 'v2', 'mdays': len({d for m in MIN.values() for d in m})}
+           'sal': sum(e['sal'] or 0 for e in five), 'log': log[-30:], 'pred': pred, 'alts': alts, 'model': 'v2', 'mdays': len({d for m in MIN.values() for d in m})}
     changed = json.dumps({k: res[k] for k in ('round', 'five', 'cap', 'pred')}, sort_keys=True) != json.dumps({k: (prev or {}).get(k) for k in ('round', 'five', 'cap', 'pred')}, sort_keys=True)
     json.dump(res, open(out_p, 'w'), ensure_ascii=False)
     print('round', rid, 'five', [(name(e['id']), e['slot'], e['v'], e['locked']) for e in five], 'cap', name(cap), 'tot', total, 'changed', changed)

@@ -268,7 +268,13 @@ section.tl0{border-top-left-radius:0}
 #probar .pkr.m1{gap:8px;border-bottom:0;padding-bottom:0}
 #probar .pkr2{display:inline-flex;align-items:center;gap:3px;margin-left:4px;padding-left:8px;border-left:1px solid rgba(90,60,0,.3)}
 #probar .pkr2 b{font:900 16px/1 'Barlow Condensed',sans-serif;color:#3B3FB3}
-@media(max-width:640px){#probar .pkx.on{grid-template-columns:repeat(2,1fr)}}
+
+
+#probar .pkx.on{display:block}
+#probar .pkalt{margin-top:12px}
+#probar .pkat{text-align:center;margin:6px 0 0;font:700 13px 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:var(--mut)}#probar .pkat b{color:#FFE08A}
+#probar .pkat .sal{width:14px;height:14px;vertical-align:-2px}
+#probar .pkc.mini .cb{width:18px;height:18px;line-height:18px;font-size:11px;top:6px;right:7px}
 @media (prefers-reduced-motion:reduce){#probar .pkc,#probar .pksh{animation:none!important}}
 #probar .pks{text-align:center;margin:10px 0 0;font-size:13px;color:var(--mut)}#probar .pks b{color:var(--ink)}#probar .pks button{margin-left:8px}#probar .pkx{color:#EE7A68}
 .pkb{border:0;background:transparent;padding:0 3px 0 0;cursor:pointer;opacity:.35;font-size:13px}.pkb.on{opacity:1}
@@ -888,10 +894,8 @@ function picksPanel(){
  const r=PKD,locked=r.five.filter(e=>e.locked).length;
  let h=`<h4 class="pkh4">Suggested picks <span class="pbeta">BETA</span></h4><p class="pkrd">Round ${dmy(r.from)}–${dmy(r.to)} · updated ${esc(r.updated.slice(8,10)+'.'+r.updated.slice(5,7)+' '+r.updated.slice(11))} CET${locked?` · ${locked} locked 🔒`:''}</p>`;
  h+=`<div class="pkg">${r.five.map((e,i)=>pkCard(e,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Captain ×1.5 included · max 2 per club · 🔒 match started</small></p>`;
- if(r.pred){const all=Object.entries(r.pred).map(([id,x])=>({id,...x,locked:x.ko&&Date.parse(x.ko.replace(' ','T')+':00+01:00')<=Date.now()})).filter(e=>e.v>0&&P(e.id)).sort((a,b)=>b.v-a.v);const used=new Set(r.five.map(e=>String(e.id)));
-  const cols=r.five.map(f=>{const sl=f.slot;if(sl==='WILD')return[];const L=all.filter(e=>!used.has(String(e.id))&&P(e.id).pos===sl).slice(0,4);L.forEach(e=>used.add(String(e.id)));return L});
-  if(cols.some(c=>c.length)){h=h.replace('<div class="pkg">','<div class="pkg pkcols">');const ex=`<div class="pkg pkx${PKX?' on':''}">${cols.map(c=>`<div class="pkcol">${c.map((e,i)=>pkCard({...e,slot:P(e.id).pos},i,null,1)).join('')}</div>`).join('')}</div>`;
-   h+=`<div class="pkxb"><button type="button" data-pro="pkx">${PKX?'Hide ▴':'Next 4 per position ▾'}</button></div>`+ex}}
+ if(r.alts&&r.alts.length){const ex=`<div class="pkx${PKX?' on':''}">${r.alts.map((a,k)=>`<div class="pkalt"><div class="pkg">${a.five.map((e,i)=>pkCard({...e,locked:e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=Date.now()},i,a.cap,1)).join('')}</div><p class="pkat"><b>#${k+2}</b> · PROJECTED <b>${fmt(a.tot)}</b> · ${COIN}<b>${a.sal}</b>/100</p></div>`).join('')}</div>`;
+  h+=`<div class="pkxb"><button type="button" data-pro="pkx">${PKX?'Hide ▴':'Next best fives ▾'}</button></div>`+ex}
  const lg=(r.log||[]).slice().reverse().slice(0,8);
  if(lg.length)h+=`<details class="pklog"><summary>Changes this round (${(r.log||[]).length})</summary><ul>${lg.map(x=>`<li><b>${esc(x.t)}</b> ${esc(x.msg)}</li>`).join('')}</ul></details>`;
  return h}
