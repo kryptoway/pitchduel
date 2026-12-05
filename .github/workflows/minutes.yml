@@ -1,0 +1,36 @@
+name: Minutes
+on:
+  schedule:
+    - cron: '37 3,9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: minutes-data
+  cancel-in-progress: false
+jobs:
+  minutes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Previous minutes.json
+        run: |
+          if git fetch -q origin minutes-data:refs/remotes/origin/minutes-data 2>/dev/null; then
+            git show origin/minutes-data:minutes.json > prev.json || echo '{}' > prev.json
+          else
+            echo '{}' > prev.json
+          fi
+      - name: Update
+        id: upd
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python3 tools/minutes.py prev.json minutes.json
+      - name: Publish to minutes-data branch
+        if: steps.upd.outputs.changed == 'true'
+        run: |
+          mkdir /tmp/pub && cp minutes.json /tmp/pub/ && cd /tmp/pub
+          git init -q -b minutes-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add minutes.json && git commit -qm "minutes data"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" minutes-data
