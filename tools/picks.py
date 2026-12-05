@@ -432,7 +432,7 @@ def main():
             log.append({'t': stamp, 'msg': f'Captain: {name(cap)}'})
     # ---- prediction archive for model evaluation: last value before each player's kick-off (ours + SDF)
     SP = (sal or {}).get('sp', {})
-    pred = dict(prev.get('pred', {})) if prev and prev.get('round') == rid else {}
+    pred = {k: dict(v) for k, v in prev.get('pred', {}).items()} if prev and prev.get('round') == rid else {}
     for pid in info:
         if locked(pid):
             if pid in pred:  # prediction frozen at kick-off; only fill in display fields
