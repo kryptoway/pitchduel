@@ -862,10 +862,9 @@ function picksPanel(){
  if(!PKD)return'<p class="hint pkh">Loading this round’s picks…</p>';
  const r=PKD,locked=r.five.filter(e=>e.locked).length;
  let h=`<h4 class="pkh4">Suggested picks <span class="pbeta">BETA</span></h4><p class="pkrd">Round ${dmy(r.from)}–${dmy(r.to)} · updated ${esc(r.updated.slice(8,10)+'.'+r.updated.slice(5,7)+' '+r.updated.slice(11))} CET${locked?` · ${locked} locked 🔒`:''}</p>`;
- h+=`<div class="pkg">${r.five.map((e,i)=>pkCard(e,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Best 5 from all players · total includes captain ×1.5 · max 2 per club · a player locks 🔒 at his kick-off</small></p>`;
+ h+=`<div class="pkg">${r.five.map((e,i)=>pkCard(e,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Captain ×1.5 included · max 2 per club · 🔒 match started</small></p>`;
  const lg=(r.log||[]).slice().reverse().slice(0,8);
  if(lg.length)h+=`<details class="pklog"><summary>Changes this round (${(r.log||[]).length})</summary><ul>${lg.map(x=>`<li><b>${esc(x.t)}</b> ${esc(x.msg)}</li>`).join('')}</ul></details>`;
- h+='<p class="hint pkh">Updated automatically for this round: new statuses, Polymarket odds and line-ups (about 1 h before kick-off). Projection = recent form, chance to start and this fixture. A guide, not a guarantee.</p>';
  return h}
 function pkToggle(id){id=String(id);const i=PKS.ids.indexOf(id);if(i>=0){PKS.ids.splice(i,1);if(PKS.cap===id)PKS.cap=null}else{if(PKS.ids.length>=5){try{toast('You already have 5 Picks. Remove one first.')}catch(e){}return}PKS.ids.push(id)}
  const ord={GK:0,DEF:1,MID:2,FWD:3};const used={};const L=PKS.ids.map(P).filter(Boolean);const slots=[];['GK','DEF','MID','FWD'].forEach(pos=>{const k=L.findIndex(p=>p.pos===pos&&!used[p.id]);if(k>=0){used[L[k].id]=1;slots.push(String(L[k].id))}});L.forEach(p=>{if(!used[p.id])slots.push(String(p.id))});PKS.ids=slots;pkSave();render()}

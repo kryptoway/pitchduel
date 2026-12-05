@@ -1,7 +1,7 @@
 name: Picks
 on:
   workflow_run:
-    workflows: [Lineups, Odds, Salaries]
+    workflows: [Lineups, Odds, Salaries, Minutes]
     types: [completed]
   push:
     branches: [main]
@@ -27,10 +27,11 @@ jobs:
           get odds-data odds.json odds.json
           get lineups-data lineups.json lineups.json
           get salaries-data salaries.json salaries.json
+          get minutes-data minutes.json minutes.json
           get picks-data picks.json prev.json
       - name: Update
         id: upd
-        run: python3 tools/picks.py dashboard.html odds.json lineups.json salaries.json prev.json picks.json
+        run: python3 tools/picks.py dashboard.html odds.json lineups.json salaries.json minutes.json prev.json picks.json
       - name: Publish to picks-data branch
         if: steps.upd.outputs.changed == 'true'
         run: |

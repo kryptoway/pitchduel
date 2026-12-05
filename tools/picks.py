@@ -1,6 +1,6 @@
 """Suggested Picks (best 5) for the current round, with locks.
 
-Usage: picks.py dashboard.html odds.json lineups.json salaries.json prev_picks.json out.json [now]
+Usage: picks.py dashboard.html odds.json lineups.json salaries.json minutes.json prev_picks.json out.json [now]
 - Round = latest round in the dashboard data whose window is not over (fixtures in DATA.fx["<comp>|<round>"]).
 - A player whose match has kicked off is locked: stays in (or out of) the five; a locked captain stays captain.
 - Free slots are re-optimised every run (statuses, odds, line-ups, salaries).
@@ -98,9 +98,10 @@ def round_window(comp_name, rnd):
 
 def main():
     a = sys.argv[1:]
-    html, odds, lns, sal, prev = (open(a[0], encoding='utf8').read(), ld(a[1], {}), ld(a[2], {}), ld(a[3], {}), ld(a[4], {}))
-    out_p = a[5]
-    now = datetime.fromisoformat(a[6]).astimezone(CET) if len(a) > 6 else datetime.now(CET)
+    html, odds, lns, sal, mins, prev = (open(a[0], encoding='utf8').read(), ld(a[1], {}), ld(a[2], {}), ld(a[3], {}), ld(a[4], {}), ld(a[5], {}))
+    out_p = a[6]
+    now = datetime.fromisoformat(a[7]).astimezone(CET) if len(a) > 7 else datetime.now(CET)
+    MIN = (mins or {}).get('m', {})
     D = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', html, re.S).group(1))
     S = (sal or {}).get('s', {})
 
@@ -198,7 +199,137 @@ def main():
         v = max(0, base + dr + dc + dg + dx) * sf
         return {'v': round(v, 1), 'sal': S[pid], 'why': why, 'win': o['w'] if o else None}
 
-    P = {pid: x for pid in info if (x := proj(pid))}
+
+    # ================= model v2: form (long base + EWMA) x expected minutes =================
+    L40, SPR = (sal or {}).get('l40', {}), (sal or {}).get('spr', {})
+    MU = {'GK': 90, 'DEF': 86, 'MID': 78, 'FWD': 74}
+
+    def hist(p):
+        """[(date, score)] in chronological order (date from fixtures of that round)."""
+        out = []
+        for c in D['comps']:
+            arr = p.get('pts', {}).get(c['id']) or []
+            for i, x in enumerate(arr):
+                if not isinstance(x, (int, float)) or isinstance(x, bool) or i >= len(c['rounds']):
+                    continue
+                rk = c['id'] + '|' + c['rounds'][i]
+                tm = p.get('nat') if rk.endswith('N') else p.get('club')
+                d = ((D.get('fx', {}).get(rk) or {}).get(tm) or {}).get('d')
+                out.append((d, x))
+        return out
+
+    def skill(pid):
+        p = players[pid]
+        hs = hist(p)
+        if len(hs) < 3:
+            return None
+        md = MIN.get(pid, {})
+        mu_obs = [md[d]['min'] for d, _ in hs if d in md and md[d].get('st') and md[d]['min'] >= 45]
+        mu = sum(mu_obs) / len(mu_obs) if len(mu_obs) >= 3 else MU.get(p['pos'], 80)
+        form_w = form_s = 0.0
+        known = 0
+        for k, (d, x) in enumerate(reversed(hs[-15:])):
+            w = math.exp(-0.13 * k)
+            m = md.get(d) if d else None
+            if m is not None:
+                if m['min'] < 45:
+                    continue  # short cameo: no information about a full game
+                x = x * min(1.4, max(0.85, mu / m['min']))  # scale to a typical start
+                known += 1
+            elif x < 15:
+                w *= 0.3  # probably a cameo (no minutes data for that day)
+            form_w += w
+            form_s += w * x
+        form = form_s / form_w if form_w else None
+        base = L40.get(pid)
+        if base is None:
+            v = [x for _, x in hs[-40:]]
+            base = sum(v) / len(v)
+        sk = base if form is None else 0.65 * base + 0.35 * form
+        return {'sk': sk, 'n': len(hs), 'mu': mu, 'known': known}
+
+    SK = {pid: x for pid in info if (x := skill(pid))}
+    posmean = {}
+    for pos in MU:
+        v = [SK[i]['sk'] for i in SK if players[i]['pos'] == pos]
+        posmean[pos] = sum(v) / len(v) if v else 80
+
+    def startrate(pid):
+        md = MIN.get(pid, {})
+        r = [m for d, m in sorted(md.items())[-8:]]
+        if len(r) >= 3:
+            return sum(1 for m in r if m.get('st')) / len(r), r
+        return None, r
+
+    last_ko = max((f['ko'] for f in info.values()), default=now)
+
+    def proj2(pid):
+        p, f, x = players[pid], info.get(pid), SK.get(pid)
+        if not f or not x or pid not in S:
+            return None
+        pos = p['pos']
+        K = 6
+        sk = x['n'] / (x['n'] + K) * x['sk'] + K / (x['n'] + K) * posmean[pos]
+        why = []
+        t = st.get(pid)
+        if t and t.get('next') and t['next'] != '-' and ko_dt(t['next']) and abs((ko_dt(t['next']) - f['ko']).total_seconds()) > 6 * 3600:
+            t = None
+        l = LP.get(pid)
+        if l:
+            lm = LM.get(l.get('k'), {})
+            if not lm.get('ko') or not ko_dt(lm['ko']) or abs((ko_dt(lm['ko']) - f['ko']).total_seconds()) > 3 * 3600:
+                l = None
+        mu = x['mu']
+        if l:
+            lab = l.get('l')
+            p_start, p_sub = (1.0, 0) if lab == 'xi' else (0.0, 0.55 if lab == 'bench' else 0)
+            why.append({'xi': 'in starting XI', 'bench': 'on the bench'}.get(lab, 'not in squad'))
+        else:
+            health = 0 if (t and t.get('s') in OUTS) else PSTART.get((t or {}).get('p'), 0.85)
+            rate, _ = startrate(pid)
+            sdf = SPR.get(pid)
+            if rate is not None:  # our own start history (not status-aware) x health from status
+                p_start = health * rate
+            elif sdf not in (None, 0):  # SDF starter probability already includes injuries/rotation
+                p_start = min(health, sdf) if health < 0.6 else sdf
+            else:
+                p_start = health * 0.85
+            p_start = max(0.0, min(1.0, p_start))
+            p_sub = 0.5 if health > 0 else 0
+            if health == 0:
+                why.append(t['s'])
+            elif p_start < 0.7:
+                why.append(f'{round(p_start*100)}% to start')
+            # late, uncertain player: fewer replacements left if he drops out -> extra penalty
+            if 0.3 < p_start < 0.8 and f['ko'] >= last_ko - timedelta(hours=3):
+                p_start *= p_start
+        x_min = p_start * mu + (1 - p_start) * p_sub * 18
+        p_play = p_start + (1 - p_start) * p_sub
+        p60 = p_start * (0.97 if pos == 'GK' else 0.85) + (1 - p_start) * p_sub * 0.03
+        dr = dc = dg = dx = 0
+        o = OP.get(pid)
+        if o:
+            om = OM.get(o.get('k'), {})
+            if not om.get('ko') or not ko_dt(om['ko']) or abs((ko_dt(om['ko']) - f['ko']).total_seconds()) > 3 * 3600:
+                o = None
+        if o:
+            w, d, lo_ = o['w'] / 100, o['d'] / 100, o['l'] / 100
+            home = f['h']
+            lh, la = fit(lo_ if home == 0 else w, d)
+            lt, lop = (la, lh) if home == 0 else (lh, la)
+            dr = (w * 20 + d * 10) - RB0
+            dc = (math.exp(-lop) - CS0) * CSV.get(pos, 0)
+            dx = -(ec(lop) - ec(LO0)) * PEN.get(pos, 0)
+            n = [s_ for _, s_ in hist(p)]
+            c = (tot(p, 'g') + tot(p, 'a')) / max(1, len(n))
+            dg = c * 25 * (lt / LT0 - 1)
+        ha = 1.04 if f['h'] == 1 else 0.96 if f['h'] == 0 else 1
+        scale = x_min / mu if mu else 0
+        v = max(0, sk * ha * scale + dg * scale + p_play * (dr + dx) + p60 * dc)
+        return {'v': round(v, 1), 'sal': S[pid], 'why': why, 'win': o['w'] if o else None, 'xmin': round(x_min), 'known': x['known']}
+
+    P1 = {pid: x for pid in info if (x := proj(pid))}
+    P = {pid: x for pid in info if (x := proj2(pid))}  # v2 drives the picks; v1 kept for comparison
     locked = lambda pid: info.get(pid) and info[pid]['ko'] <= now
 
     # ---- previous picks of the same round
@@ -303,10 +434,10 @@ def main():
         if locked(pid):
             continue  # frozen at kick-off (never written after it starts)
         x = P.get(pid)
-        pred[pid] = {'v': x['v'] if x else 0, 'sp': SP.get(pid), 'ko': info[pid]['kos']}
+        pred[pid] = {'v': x['v'] if x else 0, 'v1': (P1.get(pid) or {}).get('v', 0), 'sp': SP.get(pid), 'xmin': (x or {}).get('xmin'), 'ko': info[pid]['kos']}
     res = {'round': rid, 'rname': rid.split('|')[1], 'from': win[0].strftime('%Y-%m-%d'), 'to': (win[1] - timedelta(days=1)).strftime('%Y-%m-%d'),
            'updated': now.strftime('%Y-%m-%d %H:%M'), 'five': five, 'cap': cap, 'tot': total,
-           'sal': sum(e['sal'] or 0 for e in five), 'log': log[-30:], 'pred': pred}
+           'sal': sum(e['sal'] or 0 for e in five), 'log': log[-30:], 'pred': pred, 'model': 'v2', 'mdays': len({d for m in MIN.values() for d in m})}
     changed = json.dumps({k: res[k] for k in ('round', 'five', 'cap', 'pred')}, sort_keys=True) != json.dumps({k: (prev or {}).get(k) for k in ('round', 'five', 'cap', 'pred')}, sort_keys=True)
     json.dump(res, open(out_p, 'w'), ensure_ascii=False)
     print('round', rid, 'five', [(name(e['id']), e['slot'], e['v'], e['locked']) for e in five], 'cap', name(cap), 'tot', total, 'changed', changed)
