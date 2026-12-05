@@ -244,6 +244,31 @@ section.tl0{border-top-left-radius:0}
 #probar .pklog{max-width:620px;margin:10px auto 0;font-size:12.5px;color:var(--mut)}
 #probar .pklog summary{cursor:pointer;text-align:center;color:var(--ink)}
 #probar .pklog ul{margin:6px 0 0;padding-left:18px}#probar .pklog b{color:var(--gold);font-weight:700;margin-right:4px}
+
+#probar .pkmore{margin:14px auto 0;max-width:1100px}
+#probar .pkmore>summary{cursor:pointer;text-align:center;font:800 15px 'Barlow Condensed',sans-serif;letter-spacing:.08em;color:var(--gold);list-style:none;padding:6px;border:1px solid rgba(231,192,74,.4);border-radius:999px;width:max-content;margin:0 auto}
+#probar .pkmore>summary::after{content:' ▾'}#probar .pkmore[open]>summary::after{content:' ▴'}
+#probar .pkrow{display:flex;align-items:center;gap:10px;margin-top:12px}
+#probar .pkrl{flex:none;width:38px;text-align:center;font:800 14px 'Barlow Condensed',sans-serif;color:var(--gold);letter-spacing:.06em}
+#probar .pkg5{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+#probar .pkc.mini{padding:8px 8px 9px;gap:3px;border-radius:12px}
+#probar .pkc.mini .pkpos{display:none}
+#probar .pkc.mini .pkn{font-size:16px}
+#probar .pkc.mini .cpl{font-size:9px;padding:2px 6px}
+#probar .pkc.mini .pkm2{font-size:10.5px}
+#probar .pkc.mini .pkr.p1{margin-top:3px;padding-bottom:3px}
+#probar .pkc.mini .pkl{font-size:11px}#probar .pkc.mini .pkv{font-size:20px}
+#probar .pkc.mini .pkr.p2 b{font-size:16px}#probar .pkc.mini .sal{width:16px;height:16px}
+@media(max-width:640px){#probar .pkrow{flex-direction:column;align-items:stretch}#probar .pkrl{width:auto}#probar .pkg5{grid-template-columns:repeat(2,1fr)}#probar .pkg5 .pkc:last-child:nth-child(odd){grid-column:1/-1}}
+
+#probar .pkx{display:none;margin-top:10px;align-items:start}#probar .pkx.on{display:grid}
+#probar .pkcol{display:flex;flex-direction:column;gap:8px}
+#probar .pkxb{text-align:center;margin-top:12px}
+#probar .pkxb button{font:800 14px 'Barlow Condensed',sans-serif;letter-spacing:.08em;color:var(--gold);background:transparent;border:1px solid rgba(231,192,74,.45);border-radius:999px;padding:5px 16px;cursor:pointer}
+#probar .pkr.m1{gap:8px;border-bottom:0;padding-bottom:0}
+#probar .pkr2{display:inline-flex;align-items:center;gap:3px;margin-left:4px;padding-left:8px;border-left:1px solid rgba(90,60,0,.3)}
+#probar .pkr2 b{font:900 16px/1 'Barlow Condensed',sans-serif;color:#3B3FB3}
+@media(max-width:640px){#probar .pkx.on{grid-template-columns:repeat(2,1fr)}}
 @media (prefers-reduced-motion:reduce){#probar .pkc,#probar .pksh{animation:none!important}}
 #probar .pks{text-align:center;margin:10px 0 0;font-size:13px;color:var(--mut)}#probar .pks b{color:var(--ink)}#probar .pks button{margin-left:8px}#probar .pkx{color:#EE7A68}
 .pkb{border:0;background:transparent;padding:0 3px 0 0;cursor:pointer;opacity:.35;font-size:13px}.pkb.on{opacity:1}
@@ -798,7 +823,7 @@ let WEDIT=false;
 const SAL_URL='https://raw.githubusercontent.com/kryptoway/pitchduel/salaries-data/salaries.json';let SAL=null,PKM=null,PKC=null;
 let PKS=(()=>{try{return JSON.parse(localStorage.getItem('pd_picks_v1')||'null')||{ids:[],cap:null}}catch(e){return{ids:[],cap:null}}})();
 const pkSave=()=>{try{localStorage.setItem('pd_picks_v1',JSON.stringify(PKS))}catch(e){}};
-const PK_URL='https://raw.githubusercontent.com/kryptoway/pitchduel/picks-data/picks.json';let PKD=null,PKDs='';
+let PKX=false;const PK_URL='https://raw.githubusercontent.com/kryptoway/pitchduel/picks-data/picks.json';let PKD=null,PKDs='';
 function loadPk(){fetch(PK_URL+'?t='+Math.floor(Date.now()/12e4),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.five)return;const n=JSON.stringify(d);if(n===PKDs)return;PKDs=n;PKD=d;if(MODE==='picks')render()}).catch(()=>{})}
 setTimeout(loadPk,1200);setInterval(()=>{if(!document.hidden)loadPk()},180000);
 function loadSal(){fetch(SAL_URL+'?t='+Math.floor(Date.now()/9e5),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.s){SAL=d;PKC=null;if(MODE==='picks')render()}}).catch(()=>{})}
@@ -853,8 +878,8 @@ const NATC={"AR":["#74ACDF","#FFFFFF"],"BE":["#000000","#FDDA24"],"BF":["#EF2B2D
 function clubPill(c,nt){const k=(nt?NATC[c]:CLC[c])||['#2B4A3B','#18352A'],a=k[0],b=k[1]||k[0],n=esc(nt?((typeof FLN!=='undefined'&&FLN[c])||c):((typeof CLUBF!=='undefined'&&CLUBF[c])||c));
  return`<span class="cpl" style="background:linear-gradient(110deg,${a} 0 50%,${b} 50% 100%)">${n}<span style="background-image:linear-gradient(110deg,${tcol(a,b)} 0 50%,${tcol(b,a)} 50% 100%)">${n}</span></span>`}
 const COIN='<svg class="sal" viewBox="0 0 20 20" aria-hidden="true"><defs><linearGradient id="slg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6F86FF"/><stop offset="1" stop-color="#5A4BE6"/></linearGradient></defs><circle cx="10" cy="10" r="9" fill="url(#slg)"/><path d="M10 3.8C10.5 7.8 12.2 9.5 16.2 10C12.2 10.5 10.5 12.2 10 16.2C9.5 12.2 7.8 10.5 3.8 10C7.8 9.5 9.5 7.8 10 3.8Z" fill="#fff" transform="rotate(45 10 10)"/></svg>';
-function pkCard(e,i,cap){const p=P(e.id);if(!p)return'<div class="pkc e"><span class="pkpos">'+SLOT[i]+'</span><b class="pkn">–</b></div>';const isC=String(cap)===String(e.id),sl=e.slot||SLOT[i];
- return`<div class="pkc${isC?' cap':''}${e.locked?' lk':''}" style="--d:${i*90}ms"><i class="pksh"></i>${isC?'<i class="cb" title="Captain ×1.5 points">C</i>':''}${e.locked?'<i class="lkb" title="Match started: locked">🔒</i>':''}<span class="pkpos">${sl==='WILD'?'WILD · '+p.pos:sl}</span><b class="pkn">${esc(p.name)}</b>${e.nt?clubPill(e.team,1):clubPill(p.club)}<span class="pkm2"><i class="ha" title="${e.h==1?'Home':'Away'}">${e.h==1?'H':'A'}</i><b>${esc(e.opp||'?')}</b> · ${esc(koTxt(e.ko))}</span><span class="pkr p1"><span class="pkl">PREDICTED</span><span class="pkv">${fmt(e.v)}</span></span><span class="pkr p2" title="Salary">${COIN}<b>${e.sal??'?'}</b></span></div>`}
+function pkCard(e,i,cap,mini){const p=P(e.id);if(!p)return'<div class="pkc e"><span class="pkpos">'+SLOT[i]+'</span><b class="pkn">–</b></div>';const isC=String(cap)===String(e.id),sl=e.slot||SLOT[i];
+ return`<div class="pkc${mini?' mini':''}${isC?' cap':''}${e.locked?' lk':''}" style="--d:${i*(mini?50:90)}ms"><i class="pksh"></i>${isC?'<i class="cb" title="Captain ×1.5 points">C</i>':''}${e.locked?'<i class="lkb" title="Match started: locked">🔒</i>':''}<span class="pkpos">${sl==='WILD'?'WILD · '+p.pos:sl}</span><b class="pkn">${esc(p.name)}</b>${e.nt?clubPill(e.team,1):clubPill(p.club)}<span class="pkm2"><i class="ha" title="${e.h==1?'Home':'Away'}">${e.h==1?'H':'A'}</i><b>${esc(e.opp||'?')}</b> · ${esc(koTxt(e.ko))}</span>${mini?`<span class="pkr p1 m1"><span class="pkl">PREDICTED</span><span class="pkv">${fmt(e.v)}</span><span class="pkr2" title="Salary">${COIN}<b>${e.sal??'?'}</b></span></span>`:`<span class="pkr p1"><span class="pkl">PREDICTED</span><span class="pkv">${fmt(e.v)}</span></span><span class="pkr p2" title="Salary">${COIN}<b>${e.sal??'?'}</b></span>`}</div>`}
 const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const koTxt=k=>{if(!k)return'';const d=new Date(k.replace(' ','T')+':00+01:00');if(isNaN(d))return k;return DOW[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+' · '+k.slice(11,16)};
 const dmy=x=>x?x.slice(8,10)+'.'+x.slice(5,7):'';
@@ -863,6 +888,10 @@ function picksPanel(){
  const r=PKD,locked=r.five.filter(e=>e.locked).length;
  let h=`<h4 class="pkh4">Suggested picks <span class="pbeta">BETA</span></h4><p class="pkrd">Round ${dmy(r.from)}–${dmy(r.to)} · updated ${esc(r.updated.slice(8,10)+'.'+r.updated.slice(5,7)+' '+r.updated.slice(11))} CET${locked?` · ${locked} locked 🔒`:''}</p>`;
  h+=`<div class="pkg">${r.five.map((e,i)=>pkCard(e,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Captain ×1.5 included · max 2 per club · 🔒 match started</small></p>`;
+ if(r.pred){const all=Object.entries(r.pred).map(([id,x])=>({id,...x,locked:x.ko&&Date.parse(x.ko.replace(' ','T')+':00+01:00')<=Date.now()})).filter(e=>e.v>0&&P(e.id)).sort((a,b)=>b.v-a.v);const used=new Set(r.five.map(e=>String(e.id)));
+  const cols=r.five.map(f=>{const sl=f.slot;if(sl==='WILD')return[];const L=all.filter(e=>!used.has(String(e.id))&&P(e.id).pos===sl).slice(0,4);L.forEach(e=>used.add(String(e.id)));return L});
+  if(cols.some(c=>c.length)){h=h.replace('<div class="pkg">','<div class="pkg pkcols">');const ex=`<div class="pkg pkx${PKX?' on':''}">${cols.map(c=>`<div class="pkcol">${c.map((e,i)=>pkCard({...e,slot:P(e.id).pos},i,null,1)).join('')}</div>`).join('')}</div>`;
+   h+=`<div class="pkxb"><button type="button" data-pro="pkx">${PKX?'Hide ▴':'Next 4 per position ▾'}</button></div>`+ex}}
  const lg=(r.log||[]).slice().reverse().slice(0,8);
  if(lg.length)h+=`<details class="pklog"><summary>Changes this round (${(r.log||[]).length})</summary><ul>${lg.map(x=>`<li><b>${esc(x.t)}</b> ${esc(x.msg)}</li>`).join('')}</ul></details>`;
  return h}
@@ -910,6 +939,7 @@ document.addEventListener('click',e=>{
   else if(a==='squad'){MODE=MODE==='squad'?null:'squad';ONLY=MODE==='squad'}
  else if(a==='cmp'){MODE=MODE==='cmp'?null:'cmp';ONLY=false}
   else if(a==='picks'){MODE=MODE==='picks'?null:'picks';ONLY=false}
+  else if(a==='pkx'){PKX=!PKX}
   else if(a==='pkm'){PKM=b.dataset.m}
   else if(a==='pkuse'){if(PKC&&PKC.r){PKS={ids:PKC.r.ids.slice(),cap:PKC.r.cap};pkSave()}}
   else if(a==='pkcap'){PKS.cap=String(b.dataset.id);pkSave()}

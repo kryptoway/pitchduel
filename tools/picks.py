@@ -437,7 +437,7 @@ def main():
         if locked(pid):
             continue  # frozen at kick-off (never written after it starts)
         x = P.get(pid)
-        pred[pid] = {'v': x['v'] if x else 0, 'v1': (P1.get(pid) or {}).get('v', 0), 'sp': SP.get(pid), 'xmin': (x or {}).get('xmin'), 'ko': info[pid]['kos']}
+        pred[pid] = {'v': x['v'] if x else 0, 'v1': (P1.get(pid) or {}).get('v', 0), 'sp': SP.get(pid), 'xmin': (x or {}).get('xmin'), 'ko': info[pid]['kos'], 'opp': info[pid]['opp'], 'h': info[pid]['h'], 'sal': S.get(pid)}
     res = {'round': rid, 'rname': rid.split('|')[1], 'from': win[0].strftime('%Y-%m-%d'), 'to': (win[1] - timedelta(days=1)).strftime('%Y-%m-%d'),
            'updated': now.strftime('%Y-%m-%d %H:%M'), 'five': five, 'cap': cap, 'tot': total,
            'sal': sum(e['sal'] or 0 for e in five), 'log': log[-30:], 'pred': pred, 'model': 'v2', 'mdays': len({d for m in MIN.values() for d in m})}
