@@ -101,10 +101,10 @@ def run(prev, now, call=api):
                     continue
                 s = (hit[0].get('statistics') or [{}])[0]
                 g = s.get('games') or {}
-                st['m'].setdefault(str(p['id']), {})[date] = {
+                st['m'].setdefault(str(p['id']), {}).setdefault(date, {}).update({
                     'min': g.get('minutes') or 0, 'st': 0 if g.get('substitute') else 1 if (g.get('minutes') or 0) > 0 else 0,
                     'sh': (s.get('shots') or {}).get('total') or 0, 'kp': (s.get('passes') or {}).get('key') or 0,
-                    'r': float(g['rating']) if g.get('rating') else None}
+                    'r': float(g['rating']) if g.get('rating') else None})
         st['done'][k] = fid
     # porzadki: pamiec dni starszych niz 3 dni nie jest potrzebna
     keep = (now - dt.timedelta(days=3)).strftime('%Y-%m-%d')
