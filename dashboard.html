@@ -283,6 +283,10 @@ section.tl0{border-top-left-radius:0}
 #probar .mybr .mybs{flex:1;min-width:0;font-size:10.5px;padding:2px 4px}
 #probar .mybr button{flex:none;width:24px;height:22px;border-radius:6px;border:1px solid #111;background:transparent;color:#111;font-weight:900;font-size:12px;cursor:pointer;padding:0}
 #probar .mybr button.on{background:#111;color:#fff}
+
+#probar .pkq{display:flex;justify-content:center;margin-top:4px}
+#probar .pkq input{width:100%;max-width:320px;padding:8px 14px;border-radius:999px;border:1px solid rgba(231,192,74,.5);background:rgba(0,0,0,.25);color:var(--ink);font:600 14px 'Barlow',sans-serif;text-align:center}
+#probar .pklk{display:flex;justify-content:center;margin-top:10px}#probar .pklk .pkc{width:220px}
 @media (prefers-reduced-motion:reduce){#probar .pkc,#probar .pksh{animation:none!important}}
 #probar .pks{text-align:center;margin:10px 0 0;font-size:13px;color:var(--mut)}#probar .pks b{color:var(--ink)}#probar .pks button{margin-left:8px}#probar .pkx{color:#EE7A68}
 .pkb{border:0;background:transparent;padding:0 3px 0 0;cursor:pointer;opacity:.35;font-size:13px}.pkb.on{opacity:1}
@@ -914,14 +918,21 @@ function myBuild(r){const pr=r.pred||{};if(!Object.keys(pr).length)return'';
  const warn=[sal>100?'salary over 100':'',Object.values(cl).some(v=>v>2)?'more than 2 from one club':'',sel.length&&!cv?'pick a captain (C)':''].filter(Boolean);
  return`<h4 class="pkh4">Build your Picks</h4><div class="pkg mybg">${cards}</div><div class="pktot"><span>PROJECTED <b>${fmt(Math.round(tot*10)/10)}</b></span><span>${COIN}<b>${sal}</b>/100</span></div><p class="pks">${warn.length?`<span class="pkwarn">⚠ ${warn.join(' · ')}</span>`:'<small>Choose a player for each slot · tap C for captain</small>'}${sel.length?' <button type="button" data-pro="mybx">Clear</button>':''}</p>`}
 document.addEventListener('change',e=>{const s=e.target.closest('[data-myb]');if(!s)return;const i=+s.dataset.myb;const v=s.value||null;if(MYB.cap===MYB.ids[i])MYB.cap=null;MYB.ids[i]=v;mybSave();render()});
+
+let PKQ='';
+function pkLook(r){const pr=r.pred||{};const ids=Object.keys(pr).filter(id=>P(id));if(!ids.length)return'';
+ const now=Date.now(),lk=x=>x.ko&&Date.parse(x.ko.replace(' ','T')+':00+01:00')<=now;
+ const opts=ids.sort((a,b)=>P(a).name.localeCompare(P(b).name)).map(id=>`<option value="${esc(P(id).name)} (${esc(P(id).club)})"></option>`).join('');
+ const hit=PKQ&&ids.find(id=>`${P(id).name} (${P(id).club})`===PKQ);
+ const card=hit?`<div class="pklk">${pkCard({...pr[hit],id:hit,slot:P(hit).pos,locked:lk(pr[hit])},0,null,1)}</div>`:(PKQ?'<p class="hint pkh">No prediction for this player in this round.</p>':'');
+ return`<h4 class="pkh4">Check a player</h4><div class="pkq"><input id="pkq" list="pkql" placeholder="Type a player name…" value="${esc(PKQ)}" autocomplete="off"><datalist id="pkql">${opts}</datalist></div>${card}`}
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='pkq'){PKQ=e.target.value.trim();render()}});
 function picksPanel(){
  if(!PKD)return'<p class="hint pkh">Loading this round’s picks…</p>';
  const r=PKD,locked=r.five.filter(e=>e.locked).length;
  let h=`<h4 class="pkh4">Suggested picks <span class="pbeta">BETA</span></h4><p class="pkrd">Round ${dmy(r.from)}–${dmy(r.to)} · updated ${esc(r.updated.slice(8,10)+'.'+r.updated.slice(5,7)+' '+r.updated.slice(11))} CET${locked?` · ${locked} locked 🔒`:''}</p>`;
  h+=`<div class="pkg">${r.five.map((e,i)=>pkCard(e,i,r.cap)).join('')}</div><div class="pktot"><span>PROJECTED <b>${fmt(r.tot)}</b></span><span>${COIN}<b>${r.sal}</b>/100</span></div><p class="pks"><small>Captain ×1.5 included · max 2 per club · 🔒 match started</small></p>`;
- if(r.alts&&r.alts.length){const ex=`<div class="pkx${PKX?' on':''}">${r.alts.map((a,k)=>`<div class="pkalt"><div class="pkg">${a.five.map((e,i)=>pkCard({...e,locked:e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=Date.now()},i,a.cap,1)).join('')}</div><p class="pkat"><b>#${k+2}</b> · PROJECTED <b>${fmt(a.tot)}</b> · ${COIN}<b>${a.sal}</b>/100</p></div>`).join('')}</div>`;
-  h+=`<div class="pkxb"><button type="button" data-pro="pkx">${PKX?'Hide ▴':'Next best fives ▾'}</button></div>`+ex}
- h+=myBuild(r);
+ h+=pkLook(r);
  const lg=(r.log||[]).slice().reverse().slice(0,8);
  if(lg.length)h+=`<details class="pklog"><summary>Changes this round (${(r.log||[]).length})</summary><ul>${lg.map(x=>`<li><b>${esc(x.t)}</b> ${esc(x.msg)}</li>`).join('')}</ul></details>`;
  return h}
