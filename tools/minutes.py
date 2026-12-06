@@ -27,7 +27,7 @@ def matches(D, now):
         if rk.endswith('N'):
             continue  # mecze reprezentacji: pozniej (inne nazwy druzyn)
         for code, m in fx.items():
-            if code not in clubs or not m.get('d') or 's' not in m:
+            if code not in clubs or not m.get('d'):  # bez wymogu wpisanego wyniku: wystarczy ze mecz sie skonczyl (AFTER)
                 continue
             h, a = (code, m.get('o')) if m.get('h') == 1 else (m.get('o'), code)
             t = m.get('t') or '12:00'
