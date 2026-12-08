@@ -29,7 +29,7 @@ export async function handleAlerts(req,env){
   if(b.a==='save'){
     const s=b.s||u.s;
     for(const k of['sug','sq','my']){const on=!!s[k];if(on&&!u.s[k])u.last[k]=null; u.s[k]=on}   // newly enabled -> baseline silently on next run
-    if(Array.isArray(b.pool))u.pool=b.pool.slice(0,200).map(x=>({id:String(x.id),pos:String(x.pos),club:String(x.club),n:String(x.n||'').slice(0,40)}));
+    if(Array.isArray(b.pool))u.pool=b.pool.slice(0,400).map(x=>({id:String(x.id),pos:String(x.pos),club:String(x.club),n:String(x.n||'').slice(0,40),o:x.o?1:0}));
     if(b.my&&Array.isArray(b.my.ids))u.my={round:String(b.my.round||''),ids:b.my.ids.slice(0,5).map(x=>x?String(x):null),cap:b.my.cap?String(b.my.cap):null};
     await env.PD.put(key(nick),JSON.stringify(u));await env.PD.put('al:idx:'+String(nick).toLowerCase(),'1');
   }
@@ -50,7 +50,7 @@ const jget=async p=>{try{const r=await fetch(RAW+p+'?t='+Date.now());return r.ok
 // ---- pure logic (also unit-tested) ----
 export const sigFive=(five,cap)=>five&&five.length?[...five].map(String).sort().join(',')+'|'+String(cap||''):'';
 export function bestOwn(pr,pool){
-  const P=pool.filter(x=>pr[x.id]&&typeof pr[x.id].v==='number').map(x=>({id:x.id,pos:x.pos,club:x.club,v:pr[x.id].v,sal:pr[x.id].sal||0}));
+  const P=pool.filter(x=>x.o&&pr[x.id]&&typeof pr[x.id].v==='number').map(x=>({id:x.id,pos:x.pos,club:x.club,v:pr[x.id].v,sal:pr[x.id].sal||0}));
   const by=p=>P.filter(x=>x.pos===p).sort((a,b)=>b.v-a.v).slice(0,8);const G=by('GK'),D=by('DEF'),M=by('MID'),F=by('FWD');
   if(!G.length||!D.length||!M.length||!F.length)return null;
   const out=P.filter(x=>x.pos!=='GK').sort((a,b)=>b.v-a.v).slice(0,14);let best=null;
@@ -58,6 +58,20 @@ export function bestOwn(pr,pool){
     if(t.reduce((a,x)=>a+x.sal,0)>100)continue;const cl={};let bad=0;t.forEach(x=>{cl[x.club]=(cl[x.club]||0)+1;if(cl[x.club]>2)bad=1});if(bad)continue;
     const cv=Math.max(...t.map(x=>x.v)),tot=t.reduce((a,x)=>a+x.v,0)+.5*cv;if(!best||tot>best.tot)best={t,tot,cap:t.find(x=>x.v===cv).id}}
   return best?{ids:best.t.map(x=>x.id),cap:best.cap}:null}
+const SLP=['GK','DEF','MID','FWD','WILD'];
+export function suggestSwap(ids,badId,pr,pool,lu,st,now){
+  const i=ids.indexOf(badId),slot=SLP[i],cur=ids.filter(x=>x&&x!==badId),by=id=>pool.find(x=>x.id===id)||{};
+  const sal=cur.reduce((a,id)=>a+((pr[id]||{}).sal||0),0);
+  const ok=x=>{const e=pr[x.id];if(!e||typeof e.v!=='number'||cur.includes(x.id)||x.id===badId)return false;
+    if(slot==='WILD'?x.pos==='GK':x.pos!==slot)return false;
+    if(e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=now)return false;
+    const l=((lu.players||{})[x.id]||{}).l;if(l==='bench'||l==='out')return false;
+    const s=((st.players||{})[x.id]||{}).s;if(['injured','suspended','unavailable'].includes(s))return false;
+    if(sal+(e.sal||0)>100)return false;
+    if(cur.filter(id=>by(id).club===x.club).length>=2)return false;return true};
+  const c=pool.filter(ok).sort((a,b)=>(b.o-a.o)||(pr[b.id].v-pr[a.id].v));
+  const mine=c.filter(x=>x.o).sort((a,b)=>pr[b.id].v-pr[a.id].v)[0],any=c.sort((a,b)=>pr[b.id].v-pr[a.id].v)[0];
+  return {mine:mine||null,any:any||null}}
 const nm=(id,pr,pool)=>((pool.find(x=>x.id===id)||{}).n)||('#'+id);
 const fmtFive=(ids,cap,pr,pool)=>ids.map(id=>(id===cap?'© ':'• ')+nm(id,pr,pool)+(pr[id]?' ('+pr[id].v+')':'')).join('\n');
 export function myState(ids,lu,st){return Object.fromEntries(ids.filter(Boolean).map(id=>[id,((lu.players||{})[id]||{}).l||'—']).map(([id,l])=>[id,l+'|'+((st.players||{})[id]||{}).s]))}
@@ -75,7 +89,13 @@ export async function runAlerts(env){
     if(u.s.sq){const b=bestOwn(pr,u.pool||[]);const sg=b?pk.round+'#'+sigFive(b.ids,b.cap):'none';
       if(u.last.sq==null){u.last.sq=sg;dirty=true}else if(u.last.sq!==sg){u.last.sq=sg;dirty=true;if(b)out.push('★ Best five from your squad changed\n'+fmtFive(b.ids,b.cap,pr,u.pool))}}
     if(u.s.my&&u.my&&u.my.round===pk.round&&u.my.ids.some(Boolean)){const cs=myState(u.my.ids,lu,st);
-      if(u.last.my==null){u.last.my=cs;dirty=true}else{const ch=[];for(const id in cs)if(cs[id]!==u.last.my[id]){const[l,s]=cs[id].split('|');ch.push('• '+nm(id,pr,u.pool)+': '+(l==='—'?'no lineup yet':l)+(s&&s!=='undefined'?' · status '+s:''))}
+      if(u.last.my==null){u.last.my=cs;dirty=true}else{const ch=[];for(const id in cs)if(cs[id]!==u.last.my[id]){const[l,s]=cs[id].split('|');
+          const bad=l==='bench'||l==='out'||['injured','suspended','unavailable'].includes(s);
+          let line='• '+nm(id,pr,u.pool)+': '+({xi:'✅ starting XI',bench:'⚠️ on the bench',out:'❌ not in the match squad','—':'no lineup yet'}[l]||l)+(s&&s!=='undefined'&&s!=='fit'?' · status '+s:'');
+          if(bad){const w=suggestSwap(u.my.ids,id,pr,u.pool,lu,st,Date.now()),f=x=>nm(x.id,pr,u.pool)+' ('+pr[x.id].v+')';
+            if(w.mine)line+='\n   ➜ swap for '+f(w.mine)+' from your squad';
+            if(w.any&&(!w.mine||w.any.id!==w.mine.id))line+='\n   ➜ best alternative: '+f(w.any)}
+          ch.push(line)}
         u.last.my=cs;dirty=true;if(ch.length)out.push('🧩 Your own five — update\n'+ch.join('\n'))}}
     for(const t of out)await tg(env,u.chat,t);
     if(dirty)await env.PD.put(key(u.nick),JSON.stringify(u));
