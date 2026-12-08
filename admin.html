@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>SDF Admin</title>
+<style>
+:root{--bg:#0b1410;--card:#13211a;--card2:#1a2c23;--line:#2a4034;--txt:#e8f1ec;--mut:#8da597;--acc:#e7c24a;--ok:#4ade80;--bad:#f87171}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:14px 12px 90px}
+main{max-width:980px;margin:0 auto}h1{font-size:20px;margin:0 0 4px;color:var(--acc)}h2{font-size:15px;margin:18px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+input,select,textarea,button{font:inherit;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:0}
+button{cursor:pointer}button.pri{background:var(--acc);color:#1a1400;border-color:var(--acc);font-weight:700}button:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}.mut{color:var(--mut)}.small{font-size:12px}
+.tabs{display:flex;gap:6px;margin:12px 0}.tabs button.on{background:var(--acc);color:#1a1400;border-color:var(--acc);font-weight:700}
+details.m{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0}details.m>summary{padding:10px 12px;cursor:pointer;display:flex;gap:10px;align-items:center;list-style:none}
+details.m>summary::-webkit-details-marker{display:none}details.m.dirty{border-color:var(--acc)}.dot{width:8px;height:8px;border-radius:50%;background:var(--line)}.dirty .dot{background:var(--acc)}
+.sc{width:64px;text-align:center;font-weight:700}table{border-collapse:collapse;width:100%}th,td{padding:4px 5px;text-align:right;border-top:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:12px}td:first-child,th:first-child{text-align:left}
+td input{width:70px;text-align:right}td input.n{width:44px}.tag{font-size:11px;color:var(--mut)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#0d1a13ee;backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:10px 12px;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.log{white-space:pre-wrap;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;background:#08100c;border:1px solid var(--line);border-radius:8px;padding:8px;max-height:260px;overflow:auto}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.hide{display:none}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+</style></head><body><main>
+<h1>SDF Admin</h1>
+<div class="mut small">Edit results, cards and rounds. Changes are saved to GitHub and appear on the dashboard in about a minute.</div>
+<div id="app"></div>
+</main>
+<div class="bar hide" id="bar"><span id="barmsg" class="mut small"></span><button class="pri" id="save" disabled>Save changes</button></div>
+<script>
+const REPO='kryptoway/pitchduel',BR='main',TK='pd_admin_token';
+let D=null,TAB='results',KEY='',MSG='',BUSY=false,LOG='',TOK='';
+try{TOK=localStorage.getItem(TK)||''}catch(e){}
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const b64=s=>btoa(unescape(encodeURIComponent(s))),unb64=s=>decodeURIComponent(escape(atob(s.replace(/\s/g,''))));
+async function gh(path,opt={}){const r=await fetch('https://api.github.com/repos/'+REPO+path,{...opt,headers:{Authorization:'Bearer '+TOK,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})},cache:'no-store'});return r}
+async function loadData(){const r=await gh('/contents/dashboard.html?ref='+BR,{headers:{Accept:'application/vnd.github.raw+json'}});if(!r.ok)throw new Error('Could not read the dashboard ('+r.status+'). Check the token.');const t=await r.text();const m=t.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/);if(!m)throw new Error('Data block not found');D=JSON.parse(m[1]);D.cd=D.cd||{};D.gi=D.gi||{}}
+const comps=()=>D.comps.slice().reverse();
+const rkeys=()=>D.comps.slice().reverse().flatMap(c=>c.rounds.slice().reverse().map(r=>({k:c.id+'|'+r,l:c.name+' · '+r})));
+const clubsAll=()=>[...new Set([...D.players.map(p=>p.club),...Object.values(D.fx).flatMap(v=>Object.keys(v))])].sort();
+function matchesOf(key){const f=D.fx[key]||{};return Object.entries(f).filter(([c,v])=>v.h===1).map(([c,v])=>({h:c,a:v.o,d:v.d||'',t:v.t||'',s:v.s||''})).sort((x,y)=>(x.d+x.t).localeCompare(y.d+y.t))}
+const idxOf=key=>{const[c,r]=key.split('|');return D.comps.find(x=>x.id===c).rounds.indexOf(r)};
+function view(){
+ const a=$('#app');
+ if(!TOK){a.innerHTML=`<div class="card"><h2>Connect to GitHub</h2><p class="mut">Paste a personal access token (fine-grained, only for the repo <b>${REPO}</b>, permission <b>Contents: Read and write</b>). It stays only in this browser and is never sent anywhere except GitHub.</p><div class="row"><input id="tok" type="password" placeholder="github_pat_…" autocomplete="off" style="flex:1;min-width:240px"><button class="pri" id="tokok">Connect</button></div><p class="small mut">Create it at GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens. If you lose the device, delete the token there.</p><div class="bad small">${esc(MSG)}</div></div>`;$('#bar').classList.add('hide');return}
+ if(!D){a.innerHTML=`<div class="card">${BUSY?'Loading…':esc(MSG||'Loading…')} <button id="retry" class="${BUSY?'hide':''}">Retry</button> <button id="logout">Disconnect</button></div>`;$('#bar').classList.add('hide');return}
+ $('#bar').classList.remove('hide');
+ a.innerHTML=`<div class="tabs"><button class="${TAB==='results'?'on':''}" data-tab="results">Results &amp; cards</button><button class="${TAB==='round'?'on':''}" data-tab="round">New round</button><span style="flex:1"></span><button id="logout" class="small">Disconnect</button></div><div id="pane"></div>${LOG?`<h2>Last save</h2><div class="log">${esc(LOG)}</div>`:''}`;
+ TAB==='results'?paneResults():paneRound();upd()}
+function paneResults(){
+ const ks=rkeys();if(!KEY||!D.fx[KEY])KEY=ks.find(x=>D.fx[x.k])?.k||'';
+ const ms=matchesOf(KEY),i=idxOf(KEY),[cid]=KEY.split('|');
+ let h=`<div class="card"><div class="row"><label>Round <select id="rk">${ks.map(x=>`<option value="${x.k}"${x.k===KEY?' selected':''}>${esc(x.l)}</option>`).join('')}</select></label><button id="reload">Reload from GitHub</button></div><div class="small mut">Open a match, change what is wrong and press Save. Points: a number, DNP (did not play) or empty (leave as is). Goals/assists need points.</div></div>`;
+ let day='';
+ for(const m of ms){
+  if(m.d!==day){day=m.d;h+=`<h2>${esc(day)}</h2>`}
+  const pl=D.players.filter(p=>p.club===m.h||p.club===m.a).sort((x,y)=>(x.club===m.h?0:1)-(y.club===m.h?0:1)||['GK','DEF','MID','FWD'].indexOf(x.pos)-['GK','DEF','MID','FWD'].indexOf(y.pos));
+  const gi=D.gi[KEY]||{},cd=D.cd[KEY]||{};
+  h+=`<details class="m" data-m="${m.h}-${m.a}"><summary><span class="dot"></span><b>${esc(m.h)}</b><input class="sc" data-f="s" value="${esc(m.s.replace(':',' : '))}" placeholder="–"  aria-label="Score ${m.h} ${m.a}" onclick="event.preventDefault();event.stopPropagation()"><b>${esc(m.a)}</b><span class="mut small">${esc(m.t)}${pl.length?'':' · no tracked players'}</span></summary>
+  ${pl.length?`<div style="padding:0 10px 10px;overflow:auto"><table><thead><tr><th>Player</th><th>Points</th><th>G</th><th>A</th><th>🟨</th><th>🟥</th></tr></thead><tbody>${pl.map(p=>{const v=(p.pts[cid]||[])[i],g=gi[p.id]||{},c=cd[p.id]||{};return`<tr data-p="${p.id}"><td>${esc(p.name)} <span class="tag">${p.club} ${p.pos}</span></td><td><input data-f="pts" value="${v==null?'':esc(v)}" inputmode="decimal"></td><td><input class="n" data-f="g" value="${g.g||''}" inputmode="numeric"></td><td><input class="n" data-f="a" value="${g.a||''}" inputmode="numeric"></td><td><input class="n" data-f="y" value="${c.y||''}" inputmode="numeric"></td><td><input class="n" data-f="r" value="${c.r||''}" inputmode="numeric"></td></tr>`}).join('')}</tbody></table></div>`:''}</details>`}
+ $('#pane').innerHTML=h}
+function paneRound(){
+ const mx=Math.max(...D.comps.map(c=>+c.id.slice(1)));
+ $('#pane').innerHTML=`<div class="card"><h2 style="margin-top:0">New round</h2><div class="g2"><label>Month<br><select id="rc">${comps().map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}<option value="__new">+ New month…</option></select></label><label>Round name<br><input id="rn" placeholder="e.g. 11-14L" maxlength="14"><span class="small mut">end with L league, C cups, N national</span></label></div><div id="nm" class="g2 hide" style="margin-top:8px"><label>New month id<br><input id="nid" value="c${mx+1}"></label><label>New month name<br><input id="nname" placeholder="Jan 2027"></label></div>
+ <h2>Matches</h2><p class="small mut">One per line: <b>HOME AWAY DATE TIME</b> (CET), e.g. <code>NAP CLB 2026-12-08 21:00</code></p><textarea id="rm" rows="9" style="width:100%" placeholder="ARS CHE 2026-12-12 18:00"></textarea><div class="small mut">Known club codes: ${clubsAll().join(' ')}</div></div>`}
+function parseRound(){const t=$('#rm').value.split('\n').map(x=>x.trim()).filter(Boolean),out=[],err=[];t.forEach((l,n)=>{const m=l.split(/[\s,;]+/);if(m.length<4||!/^\d{4}-\d\d-\d\d$/.test(m[2])||!/^\d\d:\d\d$/.test(m[3]))err.push('Line '+(n+1)+': '+l);else out.push({home:m[0].toUpperCase(),away:m[1].toUpperCase(),date:m[2],time:m[3]})});return{out,err}}
+function collect(){
+ const ops=[];
+ if(TAB==='round'){const sel=$('#rc').value,rn=$('#rn').value.trim(),{out,err}=parseRound();if(!rn)throw new Error('Enter the round name.');if(err.length)throw new Error('Cannot read: '+err.join(' | '));if(!out.length)throw new Error('Add at least one match.');
+  const op={type:'round',round:rn,matches:out};if(sel==='__new'){op.new={id:$('#nid').value.trim(),name:$('#nname').value.trim()}}else op.comp=sel;ops.push(op);return ops}
+ const[cid,rnd]=KEY.split('|');
+ document.querySelectorAll('details.m.dirty').forEach(d=>{
+  const[h,a]=d.dataset.m.split('-'),sc=d.querySelector('[data-f=s]').value.replace(/\s/g,'').replace('-',':');
+  if(!/^\d+:\d+$/.test(sc))throw new Error(h+'-'+a+': enter the score as 2:1');
+  const pts={},goals={},assists={},yellow={},red={};
+  d.querySelectorAll('tr[data-p]').forEach(tr=>{const p=D.players.find(x=>String(x.id)===tr.dataset.p),k=p.name+'@'+p.club,f=n=>tr.querySelector('[data-f='+n+']').value.trim();
+   let v=f('pts');if(/^dnp$/i.test(v))v='DNP';else if(v!==''){const x=parseFloat(v.replace(',','.'));if(isNaN(x))throw new Error(p.name+': bad points "'+v+'"');v=x}
+   if(v!=='')pts[k]=v;const n=x=>{const y=parseInt(f(x)||'0');return isNaN(y)||y<0?0:y};
+   if(n('g')){if(v===''||v==='DNP')throw new Error(p.name+': goals need points');goals[k]=n('g')}
+   if(n('a')){if(v===''||v==='DNP')throw new Error(p.name+': assists need points');assists[k]=n('a')}
+   if(n('y'))yellow[k]=n('y');if(n('r'))red[k]=n('r')});
+  ops.push({type:'results',comp:cid,round:rnd,matches:[{home:h,away:a,score:sc,points:pts,goals,assists}]});
+  ops.push({type:'cards',comp:cid,round:rnd,clubs:[h,a],yellow,red})});
+ return ops}
+function upd(){const n=document.querySelectorAll('details.m.dirty').length;const ok=TAB==='round'||n>0;$('#save').disabled=BUSY||!ok;$('#barmsg').textContent=BUSY?'Saving…':TAB==='round'?'':(n?n+' match'+(n>1?'es':'')+' changed':'No changes yet');if(MSG&&!BUSY)$('#barmsg').textContent=MSG}
+async function save(){
+ if(BUSY)return;let ops;MSG='';try{ops=collect()}catch(e){MSG=e.message;upd();return}
+ BUSY=true;upd();const id=new Date().toISOString().replace(/[-:T]/g,'').slice(0,14)+'-'+Math.random().toString(36).slice(2,6);
+ try{
+  const body={id,ops};const r=await gh('/contents/admin/inbox/'+id+'.json',{method:'PUT',body:JSON.stringify({message:'Admin panel: '+ops.map(o=>o.type).join('+'),content:b64(JSON.stringify(body)),branch:BR})});
+  if(!r.ok)throw new Error('GitHub refused the save ('+r.status+'). '+(r.status===401||r.status===403||r.status===404?'Check the token permission (Contents: Read and write).':''));
+  $('#barmsg').textContent='Saved. Waiting for GitHub to apply it…';let done=null;
+  for(let i=0;i<60&&!done;i++){await new Promise(z=>setTimeout(z,4000));const q=await gh('/contents/admin/done/'+id+'.log?ref='+BR);if(q.ok){const j=await q.json();done=unb64(j.content)}}
+  if(!done)throw new Error('No answer yet. The change is queued; check GitHub → Actions → Admin inbox.');
+  LOG=done;const ok=done.startsWith('OK');MSG=ok?'Done. Data updated.':'Some data was not accepted. See the log below.';
+  BUSY=false;await loadData();view();if(ok){document.querySelectorAll('details.m').forEach(d=>d.classList.remove('dirty'))}
+  $('#barmsg').innerHTML='<span class="'+(ok?'ok':'bad')+'">'+MSG+'</span>';MSG='';return
+ }catch(e){MSG=e.message}
+ BUSY=false;view();$('#barmsg').innerHTML='<span class="bad">'+esc(MSG)+'</span>';MSG=''}
+document.addEventListener('click',async e=>{
+ const t=e.target;
+ if(t.id==='tokok'){const v=$('#tok').value.trim();if(!v)return;TOK=v;BUSY=true;MSG='';view();try{const r=await gh('');if(!r.ok)throw new Error('GitHub says '+r.status+'. Check the token and that it covers '+REPO+'.');try{localStorage.setItem(TK,TOK)}catch(x){}await loadData()}catch(x){MSG=x.message;TOK='';try{localStorage.removeItem(TK)}catch(y){}}BUSY=false;view()}
+ else if(t.id==='logout'){TOK='';D=null;try{localStorage.removeItem(TK)}catch(x){}view()}
+ else if(t.id==='retry'){BUSY=true;view();try{await loadData();MSG=''}catch(x){MSG=x.message}BUSY=false;view()}
+ else if(t.id==='reload'){if(document.querySelector('details.m.dirty')&&!confirm('Discard unsaved changes?'))return;BUSY=true;try{await loadData()}catch(x){MSG=x.message}BUSY=false;view()}
+ else if(t.dataset&&t.dataset.tab){TAB=t.dataset.tab;view()}
+ else if(t.id==='save')save()});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='rk'){KEY=t.value;view()}else if(t.id==='rc'){$('#nm').classList.toggle('hide',t.value!=='__new')}});
+document.addEventListener('input',e=>{const d=e.target.closest&&e.target.closest('details.m');if(d){d.classList.add('dirty');upd()}});
+(async()=>{if(TOK){BUSY=true;view();try{await loadData()}catch(e){MSG=e.message}BUSY=false}view()})();
+</script></body></html>

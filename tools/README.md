@@ -8,6 +8,7 @@ Konwencje (nie zmieniać):
 
 Narzędzia:
 - `add_results.py wyniki.json [--write] [--ledger KATALOG]` — wpisuje wyniki jednej paczki (punkty, wynik, gole, asysty), waliduje i jest bezpieczny przy ponownym uruchomieniu.
+- `add_cards.py kartki.json [--write]` — kartki zolte/czerwone per runda do `DATA.cd["comp|runda"][id]={y,r}` (kolumny 🟨🟥 w dashboardzie tylko dla Pro; Pts/min liczy sie z minutes.json z gałęzi `minutes-data`).
 - `check.py` — tylko odczyt, kontrola spójności.
 - `refresh_pairs.py [--check]`, `grade.py [--write]`, `archive_month.py` — pary i ocena.
 

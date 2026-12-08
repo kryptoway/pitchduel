@@ -1,0 +1,28 @@
+name: Admin inbox
+# Paczki z panelu admin.html (admin/inbox/*.json) -> wyniki, kartki, rundy w dashboard.html + ocena par. Log w admin/done/.
+on:
+  push:
+    branches: [main]
+    paths: ['admin/inbox/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: admin-inbox
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply inbox
+        run: python3 tools/admin_apply.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dashboard.html pairs.json pairs-*.json admin
+          if ! git diff --cached --quiet; then
+            git commit -qm "Admin panel: apply inbox (data update)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break || sleep 5; done
+          fi
