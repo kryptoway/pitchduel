@@ -27,9 +27,9 @@ def same_team(a,b):
     return bool(sa and sb and (sa<=sb or sb<=sa))
 ROOT=LN.ROOT
 GAMMA='https://gamma-api.polymarket.com'
-PAGES=int(os.environ.get('ODDS_PAGES','8'));PAGE=100
+PAGES=int(os.environ.get('ODDS_PAGES','15'));PAGE=100
 FOOT={'epl','lal','bun','fl1','sea','ucl','uel','uecl','dfb','cde','itc','fac','efl','cdr','mls','ere','por','tur'}  # kody sportow Polymarket (zapas, gdy brak tagu 'soccer')
-BAD=re.compile(r'half|both|spread|total|over|under|exact|score|goal|corner|card|handicap|btts|1h|2h',re.I)
+BAD=re.compile(r'\b(?:half|both|spreads?|totals?|over|under|exact|scores?|goals?|corners?|cards?|handicap|btts|1h|2h)\b|o/u',re.I)  # cale slowa: 'Sunderland' zawiera 'under', 'Hannover' - 'over'
 def get(path,**q):
     u=GAMMA+path+('?'+urllib.parse.urlencode(q) if q else '')
     h={'User-Agent':'Mozilla/5.0 (compatible; pitchduel-dashboard/1.0)','Accept':'application/json, text/plain, */*','Accept-Encoding':'gzip'}
@@ -106,6 +106,29 @@ def yes_price(m):
         i=outs.index('yes') if 'yes' in outs else 0
         v=float(pr[i]);return v if 0<=v<=1 else None
     except Exception:return None
+def slug_day(e):
+    m=re.search(r'(\d{4}-\d{2}-\d{2})(?:-[a-z0-9]+)?$',str(e.get('slug') or ''))
+    try:return dt.date.fromisoformat(m.group(1)) if m else None
+    except Exception:return None
+def time_ok(e,ko):
+    """mecz pasuje czasowo: czas wydarzenia w +-36h albo data w slugu +-1 dzien (startDate bywa data utworzenia rynku)."""
+    et=ev_time(e);u=ko.astimezone(dt.timezone.utc)
+    if et and abs((et-u).total_seconds())<=36*3600:return True
+    sd=slug_day(e)
+    return bool(sd and abs((sd-u.date()).days)<=1)
+def search_events(call,club,opp):
+    """zapas: wyszukiwarka Polymarket dla meczu, ktorego nie bylo w listach tagow."""
+    out=[]
+    names=(LN.ALIAS.get(club) or [club])[:1]+(LN.ALIAS.get(opp) or [])[:1]
+    for q in {' '.join(names),names[0]}:
+        try:r=call('/public-search',q=q,limit_per_type=20,events_status='active')
+        except Exception as e:print('szukaj',q,':',str(e)[:120]);continue
+        for e in (r.get('events') if isinstance(r,dict) else None) or []:
+            if not e.get('markets') and e.get('slug'):
+                try:e=call('/events/slug/'+e['slug'])
+                except Exception:continue
+            out.append(e)
+    return out
 def read_event(e,club):
     """-> (p_klubu,p_remis,p_rywala,volume) albo None. club = kod naszego klubu (np. 'FCB')."""
     th,ta=ev_teams(e)
@@ -168,11 +191,15 @@ def run(prev,now,call=get):
         k=f"{ko.strftime('%Y-%m-%d %H:%M')}|{club}"
         frozen=ko<=now;res=None;slug=None;title=None
         if not frozen:
-            for e in events:
-                et=ev_time(e)
-                if et and abs((et-ko.astimezone(dt.timezone.utc)).total_seconds())>36*3600:continue
-                res=read_event(e,club)
-                if res:slug=e.get('slug');title=e.get('title');break
+            for src in (events,None):
+                if src is None:
+                    if not events:break
+                    src=search_events(call,club,opp)
+                for e in src:
+                    if not time_ok(e,ko):continue
+                    res=read_event(e,club)
+                    if res:slug=e.get('slug');title=e.get('title');break
+                if res:break
         if res:
             w,d,l=pct(*res[:3]);m={'m':title,'ko':ko.strftime('%Y-%m-%d %H:%M'),'w':w,'d':d,'l':l,'vol':int(res[3]),'slug':slug,'at':now.astimezone(LN.TZ).strftime('%d %b %H:%M')}
         elif pm.get(k) and any(code_of(t)==club for t in re.split(r'\s+vs\.?\s+',pm[k].get('m') or '')):m=dict(pm[k])
