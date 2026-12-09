@@ -424,9 +424,11 @@ function fix(){
 fix();migrate();fix();
 const cur=()=>S.comps.find(c=>c.id===S.view);
 const SL={fit:'Fit',injured:'Injured',suspended:'Suspended',rest:'Rested',bench:'Bench option',unavailable:'Unavailable',unclear:'Unclear',played:'Already played',nomatch:'No match'},PLB={yes:'Will play',likely:'Likely to play','50-50':'50/50',unlikely:'Unlikely to play',no:'Will not play'};
-const stOf=p=>{const D=(DATA.status||{}).players,t=D?D[p.id]:null;if(!t)return null;if(t.s==='played')return null;if(t.next&&t.next!=='-'){const k=Date.parse(t.next.replace(' ','T')+':00+01:00');if(k&&Date.now()>=k)return null}return t};
+const stOf=p=>{const D=(DATA.status||{}).players,t=D?D[p.id]:null;if(!t)return null;if(t.s==='played')return null;if(t.next&&t.next!=='-'){const k=Date.parse(t.next.replace(' ','T')+':00+01:00');if(k&&Date.now()>=k)return null}
+ /* confirmed line-up beats an older injury/doubt status: in XI or on the bench = available */
+ if(/^(injured|unclear|unavailable|suspended)$/.test(t.s)&&typeof lnOf==='function'){const l=lnOf(p);if(l&&(l.l==='xi'||l.l==='bench'))return{...t,s:'fit',p:l.l==='xi'?'yes':'likely',lnfix:t.s}}return t};
 const stCls=t=>t.s==='played'||t.s==='nomatch'?'m':t.p==='yes'||t.p==='likely'?'g':t.p==='50-50'?'a':'r';
-const stLab=t=>t.s==='played'||t.s==='nomatch'?SL[t.s]:(SL[t.s]||t.s)+' · '+(PLB[t.p]||t.p);
+const stLab=t=>t.s==='played'||t.s==='nomatch'?SL[t.s]:(SL[t.s]||t.s)+' · '+(PLB[t.p]||t.p)+(t.lnfix?' (in the line-up; earlier status: '+(SL[t.lnfix]||t.lnfix)+')':'');
 const stDot=p=>{const t=stOf(p);if(!t)return'';const c=stCls(t);return c==='a'||c==='r'?`<span class="sd ${c}" title="${esc(stLab(t))}"></span>`:''};
 const LN_URL='https://raw.githubusercontent.com/kryptoway/pitchduel/lineups-data/lineups.json';let LNV=null,LNs='';
 const lnOf=p=>{const x=LNV&&LNV.players&&LNV.players[p.id];if(!x)return null;const m=(LNV.matches||{})[x.k]||{};if(m.ko){const k=Date.parse(m.ko.replace(' ','T')+':00+01:00');if(k&&Date.now()>k+185*60000)return null}return{l:x.l,at:m.at||''}};
