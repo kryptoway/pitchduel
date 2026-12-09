@@ -325,6 +325,8 @@ section.tl0{border-top-left-radius:0}
 .pw .s1{background:#5C3F07;color:#FFE39A}.pw .s2{background:#8E650C;color:#FFF0C2}.pw .s3{background:#C99A1A;color:#261A02}.pw .s4{background:#F4D468;color:#261A02}
 .pw.bad>span,.pw.none>span{filter:grayscale(.75) brightness(.72)}
 .pw.grn{box-shadow:0 0 0 1.5px #4FD18B,0 0 8px rgba(79,209,139,.7),0 0 16px rgba(79,209,139,.3)}
+.pw.ylw{box-shadow:0 0 0 1.5px #FFC83D,0 0 8px rgba(255,200,61,.75),0 0 16px rgba(255,200,61,.35)}
+.pw.red>.s3,.pw.red>.s4{background:#D9382B;color:#fff;filter:none}.pw.grn>.s3,.pw.grn>.s4{background:#1E9E5A;color:#fff;filter:none}.pw.ylw>.s3,.pw.ylw>.s4{background:#FFC83D;color:#261A02;filter:none}
 .pw.red{box-shadow:0 0 0 1.5px #FF5A4A,0 0 8px rgba(255,80,60,.75),0 0 16px rgba(255,80,60,.35)}
 th.pn,td.pn{width:1%}
 th.cc,td.cc,th.pc,td.pc{width:1%;padding-left:6px!important;padding-right:6px!important}
@@ -452,8 +454,8 @@ function pwr(p,av,mx,c){if(!isN(av))return'';
  seg.push(['s2',o?(c?'':'<small>WIN</small>')+o.w+'<small>%</small>':(c?'–':'<small>WIN</small>–'),o?`Win chance ${o.w}% · draw ${o.d}% · loss ${o.l}% (Polymarket)`:'No odds yet']);
  seg.push(['s3',t?esc((c?PSS:PSL)[t.s]||t.s):'–',t?stLab(t):'No status']);
  seg.push(['s4',l?(l.l==='xi'?'XI':l.l==='bench'?(c?'SUB':'Bench'):(c?'OUT':'Out')):off?(c?'OUT':'Out'):'–',l?LNT[l.l][2]+' (line-up published)':off?'Not expected in the squad ('+t.s+') · line-up not published yet':'Line-up not published yet']);
- const red=(t&&t.s==='injured')||(l&&l.l==='out'),grn=!red&&l&&l.l==='xi';
- return`<span class="pw${c?' c':''}${none?' none':''}${t&&stCls(t)==='r'?' bad':''}${red?' red':''}${grn?' grn':''}">${seg.map(([k,h,ti])=>`<span class="${k}" title="${esc(ti)}">${h}</span>`).join('')}</span>`}
+ const red=(t&&t.s==='injured')||(l&&l.l==='out'),grn=!red&&l&&l.l==='xi',ylw=!red&&!grn&&l&&l.l==='bench';
+ return`<span class="pw${c?' c':''}${none?' none':''}${t&&stCls(t)==='r'?' bad':''}${red?' red':''}${grn?' grn':''}${ylw?' ylw':''}">${seg.map(([k,h,ti])=>`<span class="${k}" title="${esc(ti)}">${h}</span>`).join('')}</span>`}
 function odSeg(p,x){const a=[['w','W',x.w],['d','D',x.d],['l','L',x.l]];return odHome(p,x)===0?a.reverse():a}
 const odTag=p=>{const x=odOf(p);if(!x)return'';return`<span class="od${odOut(p)?' dim':''}" title="Market-implied probabilities from Polymarket prediction markets${x.at?', updated '+x.at+' CET':''}. Not betting advice."><span class="odt">Match odds</span> ${odSeg(p,x).map(([c,k,v])=>c==='w'?`<b>Win ${v}%</b>`:(c==='d'?'Draw ':'Loss ')+v+'%').join(' · ')}<i class="odb">${odSeg(p,x).map(([c,k,v])=>`<u class="${c}" style="width:${v}%"></u>`).join('')}</i>${x.m?`<small class="odm">${esc(String(x.m).replace(/ vs\.? /,' v '))}${x.ko?' · '+new Date(x.ko.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})+' '+x.ko.slice(11,16)+' CET':''} · via Polymarket</small>`:''}</span>`};
 const odOut=p=>{const t=stOf(p),l=lnOf(p);return !!((t&&t.p==='no')||(l&&l.l==='out'))};
