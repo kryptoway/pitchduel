@@ -74,7 +74,8 @@ export function suggestSwap(ids,badId,pr,pool,lu,st,now){
   return {mine:mine||null,any:any||null}}
 const nm=(id,pr,pool)=>((pool.find(x=>x.id===id)||{}).n)||('#'+id);
 const fmtFive=(ids,cap,pr,pool)=>ids.map(id=>(id===cap?'© ':'• ')+nm(id,pr,pool)+(pr[id]?' ('+pr[id].v+')':'')).join('\n');
-export function myState(ids,lu,st){return Object.fromEntries(ids.filter(Boolean).map(id=>[id,((lu.players||{})[id]||{}).l||'—']).map(([id,l])=>[id,l+'|'+((st.players||{})[id]||{}).s]))}
+const started=(id,pr,now)=>{const e=(pr||{})[id];return !!(e&&e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=now)};
+export function myState(ids,lu,st,pr,now){return Object.fromEntries(ids.filter(Boolean).filter(id=>!started(id,pr,now)).map(id=>[id,((lu.players||{})[id]||{}).l||'—']).map(([id,l])=>[id,l+'|'+((st.players||{})[id]||{}).s]))}
 
 export async function runAlerts(env){
   const pk=await jget('picks-data/picks.json');if(!pk||!pk.five)return;
@@ -88,7 +89,7 @@ export async function runAlerts(env){
         out.push('🎯 Suggested picks changed ('+pk.rname+')\n'+fmtFive(pk.five.map(x=>x.id),pk.cap,pr,Object.entries(pk.fn||{}).map(([id,n])=>({id,n})))+'\nProjected '+pk.tot)}}
     if(u.s.sq){const b=bestOwn(pr,u.pool||[]);const sg=b?pk.round+'#'+sigFive(b.ids,b.cap):'none';
       if(u.last.sq==null){u.last.sq=sg;dirty=true}else if(u.last.sq!==sg){u.last.sq=sg;dirty=true;if(b)out.push('★ Best five from your squad changed\n'+fmtFive(b.ids,b.cap,pr,u.pool))}}
-    if(u.s.my&&u.my&&u.my.round===pk.round&&u.my.ids.some(Boolean)){const cs=myState(u.my.ids,lu,st);
+    if(u.s.my&&u.my&&u.my.round===pk.round&&u.my.ids.some(Boolean)){const cs=myState(u.my.ids,lu,st,pr,Date.now());
       if(u.last.my==null){u.last.my=cs;dirty=true}else{const ch=[];for(const id in cs)if(cs[id]!==u.last.my[id]){const[l,s]=cs[id].split('|');
           const bad=l==='bench'||l==='out'||['injured','suspended','unavailable'].includes(s);
           let line='• '+nm(id,pr,u.pool)+': '+({xi:'✅ starting XI',bench:'⚠️ on the bench',out:'❌ not in the match squad','—':'no lineup yet'}[l]||l)+(s&&s!=='undefined'&&s!=='fit'?' · status '+s:'');
