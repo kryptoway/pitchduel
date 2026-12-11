@@ -54,11 +54,12 @@ export function bestOwn(pr,pool){
   const P=pool.filter(x=>x.o&&pr[x.id]&&typeof pr[x.id].v==='number'&&(!hasH||x.h>=0.015)).map(x=>({id:x.id,pos:x.pos,club:x.club,v:pr[x.id].v,sal:pr[x.id].sal||0,h:hasH?Math.min(x.h,0.1):0}));
   const by=p=>P.filter(x=>x.pos===p).sort((a,b)=>b.v-a.v).slice(0,8);const G=by('GK'),D=by('DEF'),M=by('MID'),F=by('FWD');
   if(!G.length||!D.length||!M.length||!F.length)return null;
-  const out=P.filter(x=>x.pos!=='GK').sort((a,b)=>b.v-a.v).slice(0,14);let best=null;
+  const out=P.filter(x=>x.pos!=='GK').sort((a,b)=>b.v-a.v).slice(0,14);const cand=[];
   for(const g of G)for(const d of D)for(const m of M)for(const f of F)for(const w of out){const t=[g,d,m,f,w];if(new Set(t.map(x=>x.id)).size<5)continue;
     if(t.reduce((a,x)=>a+x.sal,0)>100)continue;const cl={};let bad=0;t.forEach(x=>{cl[x.club]=(cl[x.club]||0)+1;if(cl[x.club]>2)bad=1});if(bad)continue;
-    const cv=Math.max(...t.map(x=>x.v)),tot=t.reduce((a,x)=>a+x.v,0)+.5*cv,obj=tot*(1+Math.min(.3,t.reduce((a,x)=>a+x.h,0)));if(!best||obj>best.obj)best={t,obj,cap:t.find(x=>x.v===cv).id}}
-  return best?{ids:best.t.map(x=>x.id),cap:best.cap}:null}
+    const cv=Math.max(...t.map(x=>x.v)),tot=t.reduce((a,x)=>a+x.v,0)+.5*cv,conv=Math.min(.3,t.reduce((a,x)=>a+x.h,0));cand.push({t,tot,conv,cap:t.find(x=>x.v===cv).id})}
+  if(!cand.length)return null;const mx=Math.max(...cand.map(c=>c.tot));const best=cand.filter(c=>c.tot>=mx*.98).sort((a,b)=>(b.conv-a.conv)||(b.tot-a.tot))[0];
+  return {ids:best.t.map(x=>x.id),cap:best.cap}}
 const SLP=['GK','DEF','MID','FWD','WILD'];
 export function suggestSwap(ids,badId,pr,pool,lu,st,now){
   const i=ids.indexOf(badId),slot=SLP[i],cur=ids.filter(x=>x&&x!==badId),by=id=>pool.find(x=>x.id===id)||{};
