@@ -1007,13 +1007,8 @@ async function gateCheck(){
 
 const ALERT_API=window.PD_ALERT_API||'https://pitchduel-bot.pitchduelx.workers.dev/alerts';
 let AL={linked:false,s:{sug:false,sq:false,my:false},busy:false,msg:'',link:''};
-<<<<<<< Updated upstream
-function alCred(){try{const u=JSON.parse(localStorage.getItem('sdfbattle')||'null');return u&&u.n&&u.p?{nick:u.n,pin:u.p}:null}catch(e){return null}}
-function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1,h:(holdShare()||{})[String(id)]||0}});
-=======
 function alCred(){try{const u=JSON.parse(localStorage.getItem('sdfbattle')||sessionStorage.getItem('sdfbattle')||'null');return u&&u.n&&u.p?{nick:u.n,pin:u.p}:null}catch(e){return null}}
-function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1}});
->>>>>>> Stashed changes
+function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1,h:(holdShare()||{})[String(id)]||0}});
  return{a,...alCred(),s:AL.s,pool:own.concat(Object.keys((r&&r.pred)||{}).filter(id=>P(id)&&!own.some(o=>o.id===String(id))).map(id=>({id:String(id),pos:P(id).pos,club:P(id).club,n:P(id).name,o:0}))),my:{round:MYB.round||(r&&r.round)||'',ids:MYB.ids||[],cap:MYB.cap||null}}}
 async function alApi(a){const c=alCred();if(!ALERT_API||!c){return}AL.busy=true;AL.msg='';render();
  try{const r=await (await fetch(ALERT_API,{method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify(alBody(a))})).json();
