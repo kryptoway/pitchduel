@@ -201,6 +201,7 @@ section.tl0{border-top-left-radius:0}
 @property --pka{syntax:'<angle>';inherits:false;initial-value:0deg}
 #probar .pkg{gap:14px}
 #probar.pkdone .pkc{animation:none!important;opacity:1}
+#probar .vbad{color:#FF8A80;font-weight:700;white-space:nowrap;font-size:.92em}#probar tr.vlow td:first-child{opacity:.75}
 #probar .pkc{--pka:0deg;position:relative;overflow:hidden;border-radius:16px;padding:12px 12px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0;isolation:isolate;color:#2A1C02;
  background:linear-gradient(160deg,#FFF0B8 0%,#F1CD62 22%,#D8A632 52%,#B98317 78%,#E9C35A 100%);
  box-shadow:inset 0 0 0 1px rgba(255,248,214,.9),inset 0 0 0 4px rgba(150,104,12,.35),inset 0 0 0 5px rgba(255,240,190,.55),inset 0 2px 0 6px rgba(255,255,255,.15),0 10px 22px rgba(0,0,0,.55);
@@ -1049,7 +1050,8 @@ function vlPanel(){
  const conv=Math.min(30,pct(pkC)),f1=n=>(Math.round(n*10)/10).toFixed(1);
  const warn=[];if(f){fiveIds.forEach(id=>{const x=rows.find(r=>r.id===id),nm=P(id)?P(id).name:id;if(!x)warn.push(`<b>${esc(nm)}</b>: no shares, so nothing counts from this Pick and you do not meet the minimum holding to pick him. If none of your five Picks has shares, your reward is zero.`);else if(pct(x.v)<1.5)warn.push(`<b>${esc(nm)}</b>: below the 1.5% minimum holding needed to pick this player.`)})}
  const tr=[...rows].sort((a,b)=>b.v-a.v).map(x=>{const q=pct(x.v),c=Math.min(q,CAP*100),bar=Math.min(100,q/(CAP*100)*100);
-  return`<tr><td>${inF(x)?'★ ':''}${esc(x.name)}</td><td>${f1(q)}%</td><td><i class="vb"><u style="width:${bar}%" class="${q>CAP*100?'o':''}"></u></i></td><td>${q>CAP*100?'counts '+f1(c)+'%':'✓'}</td></tr>`}).join('');
+  const pq=q>=1&&q<2?(Math.floor(q*100)/100).toFixed(2):f1(q),low=q<MINH*100,need=low?Math.ceil((MINH*V-x.v)/(1-MINH)/(x.v/x.sh)):0;
+  return`<tr${low?' class="vlow"':''}><td>${inF(x)?'★ ':''}${esc(x.name)}</td><td>${pq}%</td><td><i class="vb"><u style="width:${bar}%" class="${q>CAP*100?'o':''}"></u></i></td><td>${q>CAP*100?'counts '+f1(c)+'%':low?`<span class="vbad" title="Below the 1.5% minimum holding: cannot be picked">✗ below 1.5% · +${need.toLocaleString('en-US')} shares</span>`:'✓'}</td></tr>`}).join('');
  return`<h4 class="pkh5">Squad value check</h4>
  <div class="vsum"><div><b>${f1(conv)}%</b><small>Conviction${conv>=30?' (max)':''}</small></div><div><b>${f1(pct(pkC))}%</b><small>of squad counts from your five</small></div><div><b>${f1(pct(wide))}%</b><small>from the wider squad</small></div><div class="${dead>0?'bad':''}"><b>${f1(pct(dead))}%</b><small>over the 10% cap (not working)</small></div></div>
  <p class="pks">${f?`Five used: <b>${f.src}</b>`:'Pick five players in Picks to see Conviction.'} · Each player counts for at most 10% of squad value. The wider squad adds 30% of its value, but no more than 2/3 of what your five count.</p>
