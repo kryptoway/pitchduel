@@ -952,7 +952,7 @@ function myBuild(r){const pr=r.pred||{};if(!Object.keys(pr).length)return'';
  const sel=MYB.ids.filter(Boolean),sal=sel.reduce((a,id)=>a+((pr[id]||{}).sal||0),0),cl={};sel.forEach(id=>{const c=(P(id)||{}).club;cl[c]=(cl[c]||0)+1});
  const cv=MYB.cap&&sel.includes(MYB.cap)?(pr[MYB.cap]||{}).v||0:0,tot=sel.reduce((a,id)=>a+((pr[id]||{}).v||0),0)+0.5*cv;
  const warn=[sal>100?'salary over 100':'',Object.values(cl).some(v=>v>2)?'more than 2 from one club':'',sel.length&&!cv?'pick a captain (C)':''].filter(Boolean);
- return`<h4 class="pkh5">Build your own five${alChip('my')}</h4><div class="pkg xs mybg">${cards}</div><p class="pkt2">Projected <b>${fmt(Math.round(tot*10)/10)}</b> · ${COIN} <b>${sal}</b>/100</p><p class="pks">${warn.length?`<span class="pkwarn">⚠ ${warn.join(' · ')}</span>`:'<small>Choose a player for each slot · tap C for captain</small>'}${sel.length?' <button type="button" data-pro="mybx">Clear</button>':''}</p>`}
+ return`<h4 class="pkh5">Build your own five${alChip('my')}</h4><div class="pkg xs mybg">${cards}</div><p class="pkt2">Projected <b>${fmt(Math.round(tot*10)/10)}</b> · ${COIN} <b>${sal}</b>/100${(()=>{const hs=holdShare();if(!hs||!sel.length)return'';const c=Math.min(.3,sel.reduce((a,id)=>a+Math.min(hs[id]||0,CAPH),0));const low=sel.filter(id=>(hs[id]||0)<MINH).map(id=>esc(P(id).name));if(low.length)warn.push('below '+(MINH*100)+'% holding: '+low.join(', '));return` · Conviction <b>+${Math.round(c*1000)/10}%</b> · reward score <b>${fmt(Math.round(tot*(1+c)*10)/10)}</b>`})()}</p><p class="pks">${warn.length?`<span class="pkwarn">⚠ ${warn.join(' · ')}</span>`:'<small>Choose a player for each slot · tap C for captain</small>'}${sel.length?' <button type="button" data-pro="mybx">Clear</button>':''}</p>`}
 document.addEventListener('change',e=>{const s=e.target.closest('[data-myb]');if(!s)return;const i=+s.dataset.myb;const v=s.value||null;if(MYB.cap===MYB.ids[i])MYB.cap=null;MYB.ids[i]=v;mybSave();render()});
 
 function pkOwn(r){const pr=r.pred||{},hs=holdShare();const pool=ownIds().filter(id=>pr[id]&&P(id)&&isN(pr[id].v)&&(!hs||(hs[id]||0)>=MINH)).map(id=>({id,pos:P(id).pos,club:P(id).club,v:pr[id].v,sal:pr[id].sal||0,h:hs?Math.min(hs[id]||0,CAPH):0}));
@@ -962,14 +962,14 @@ function pkOwn(r){const pr=r.pred||{},hs=holdShare();const pool=ownIds().filter(
  for(const g of G)for(const d of Dd)for(const m of M)for(const f of F)for(const w of out){const t=[g,d,m,f,w];if(new Set(t.map(x=>x.id)).size<5)continue;
   const sal=t.reduce((a,x)=>a+x.sal,0);if(sal>100)continue;const cl={};let bad=0;t.forEach(x=>{cl[x.club]=(cl[x.club]||0)+1;if(cl[x.club]>2)bad=1});if(bad)continue;
   const cv=Math.max(...t.map(x=>x.v)),tot=t.reduce((a,x)=>a+x.v,0)+0.5*cv,conv=Math.min(.3,t.reduce((a,x)=>a+x.h,0)),obj=tot*(1+conv);if(!best||obj>best.obj)best={t,tot,obj,conv,sal,cap:t.find(x=>x.v===cv).id}}
- return best?{five:best.t,tot:best.tot,conv:hs?best.conv:null,sal:best.sal,cap:best.cap,n:pool.length}:{salary:1,n:pool.length}}
+ return best?{five:best.t,tot:best.tot,obj:best.obj,conv:hs?best.conv:null,sal:best.sal,cap:best.cap,n:pool.length}:{salary:1,n:pool.length}}
 function pkOwnHtml(r){const o=pkOwn(r),now=Date.now(),lk=x=>x.ko&&Date.parse(x.ko.replace(' ','T')+':00+01:00')<=now;
  let h=`<h4 class="pkh5">Best five from my squad${alChip('sq')}</h4>`;
  if(!ownIds().length)return h+'<p class="hint pkh">Star players in My squad first (★), then the best five from them shows up here.</p>';
  if(o.miss)return h+`<p class="hint pkh">Your squad has ${o.n} players with a prediction. Missing: ${o.miss.join(', ')}.</p>`;
  if(o.salary)return h+'<p class="hint pkh">No valid five from your squad (salary 100 / max 2 per club).</p>';
  const SL=['GK','DEF','MID','FWD'],used={};const ord=[];SL.forEach(pos=>{const x=o.five.find(y=>y.pos===pos&&!used[y.id]);used[x.id]=1;ord.push([x,pos])});const w=o.five.find(y=>!used[y.id]);ord.push([w,'WILD']);
- return h+`<div class="pkg xs">${ord.map(([x,sl],i)=>pkCard({...pr0(r)[x.id],id:x.id,slot:sl,locked:lk(pr0(r)[x.id])},i,o.cap,2)).join('')}</div><p class="pkt2">Projected <b>${fmt(Math.round(o.tot*10)/10)}</b> · ${COIN} <b>${o.sal}</b>/100 · captain ×1.5 included${o.conv!=null?` · Conviction <b>+${Math.round(o.conv*1000)/10}%</b>`:''}</p>${o.conv!=null?'<p class="pkt2">Chosen by predicted points × (1 + Conviction). Only players you hold at least 1.5% of your squad in can be picked.</p>':''}`}
+ return h+`<div class="pkg xs">${ord.map(([x,sl],i)=>pkCard({...pr0(r)[x.id],id:x.id,slot:sl,locked:lk(pr0(r)[x.id])},i,o.cap,2)).join('')}</div><p class="pkt2">Projected <b>${fmt(Math.round(o.tot*10)/10)}</b> · ${COIN} <b>${o.sal}</b>/100 · captain ×1.5 included${o.conv!=null?` · Conviction <b>+${Math.round(o.conv*1000)/10}%</b> · reward score <b>${fmt(Math.round(o.obj*10)/10)}</b>`:''}</p>${o.conv!=null?'<p class="pkt2">Chosen by predicted points × (1 + Conviction). Only players you hold at least 1.5% of your squad in can be picked.</p>':''}`}
 const pr0=r=>r.pred||{};
 let PKQ='';
 function pkLook(r){const pr=r.pred||{};const ids=Object.keys(pr).filter(id=>P(id));if(!ids.length)return'';
