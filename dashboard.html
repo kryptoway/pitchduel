@@ -145,7 +145,7 @@ section.tl0{border-top-left-radius:0}
 #probar .pkc .lnb{display:inline-block;font:800 .8em/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;padding:2px 5px;border-radius:5px;vertical-align:middle;font-style:normal}
 #probar .lnb.xi{background:#1E9E5A;color:#fff}#probar .lnb.bench{background:#E0A21B;color:#2A1C02}#probar .lnb.out{background:#C8453B;color:#fff}
 #probar .pkc.ln-xi,#probar .pkc.cap.ln-xi{box-shadow:0 0 0 3px #1E9E5A,0 0 14px rgba(30,158,90,.6)!important}#probar .pkc.ln-bench,#probar .pkc.cap.ln-bench{box-shadow:0 0 0 3px #E0A21B!important}#probar .pkc.ln-out,#probar .pkc.cap.ln-out{box-shadow:0 0 0 3px #C8453B!important;opacity:.78}
-#probar .alchip{margin-left:8px;padding:2px 8px;border-radius:12px;border:1px solid var(--line,#2a3a33);background:transparent;color:var(--mut);font:700 11px 'Barlow',sans-serif;letter-spacing:.03em;cursor:pointer;vertical-align:middle;text-transform:none}#probar .alchip.on{background:var(--acc);color:#10201a;border-color:var(--acc)}#probar .pkh4 .alchip{font-size:11px}#probar .alw{max-width:520px;margin:8px auto}#probar .alr{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line,#2a3a33)}#probar .alr span{display:flex;flex-direction:column;gap:2px}#probar .alr small{color:var(--mut);font-size:12px}#probar .alt{min-width:54px;padding:6px 10px;border-radius:14px;border:1px solid var(--line,#2a3a33);background:transparent;color:var(--mut);font-weight:700;cursor:pointer}#probar .alt.on{background:var(--acc);color:#10201a;border-color:var(--acc)}#probar .alt:disabled{opacity:.4;cursor:not-allowed}
+#probar .alchip{margin-left:8px;padding:2px 8px;border-radius:12px;border:1px solid var(--line,#2a3a33);background:transparent;color:var(--mut);font:700 11px 'Barlow',sans-serif;letter-spacing:.03em;cursor:pointer;vertical-align:middle;text-transform:none}#probar .alchip.on{background:var(--acc);color:#10201a;border-color:var(--acc)}#probar .pkh4 .alchip{font-size:11px}#probar .vsum{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:8px 0}#probar .vsum>div{min-width:120px;text-align:center;padding:8px 10px;border:1px solid var(--line,#2a3a33);border-radius:10px}#probar .vsum b{display:block;font-size:20px;color:var(--acc)}#probar .vsum small{color:var(--mut);font-size:11px}#probar .vsum .bad b{color:#FF6B5B}#probar .vt{width:100%;max-width:560px;margin:8px auto;border-collapse:collapse;font-size:13px}#probar .vt th{color:var(--mut);font-size:11px;text-align:left;padding:4px 6px}#probar .vt td:first-child,#probar .vt th:first-child{white-space:nowrap;min-width:130px}#probar .vt td{padding:4px 6px;border-top:1px solid var(--line,#2a3a33)}#probar .vt tr.vx{opacity:.5}#probar .vb{display:block;width:80px;height:7px;border-radius:4px;background:rgba(128,128,128,.25);overflow:hidden}#probar .vb u{display:block;height:100%;background:var(--acc)}#probar .vb u.o{background:#FF6B5B}#probar .alw{max-width:520px;margin:8px auto}#probar .alr{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 4px;border-bottom:1px solid var(--line,#2a3a33)}#probar .alr span{display:flex;flex-direction:column;gap:2px}#probar .alr small{color:var(--mut);font-size:12px}#probar .alt{min-width:54px;padding:6px 10px;border-radius:14px;border:1px solid var(--line,#2a3a33);background:transparent;color:var(--mut);font-weight:700;cursor:pointer}#probar .alt.on{background:var(--acc);color:#10201a;border-color:var(--acc)}#probar .alt:disabled{opacity:.4;cursor:not-allowed}
 </style><script data-goatcounter="https://kryptoway.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 <style>.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;margin:0 0 16px}
@@ -954,21 +954,21 @@ function myBuild(r){const pr=r.pred||{};if(!Object.keys(pr).length)return'';
  return`<h4 class="pkh5">Build your own five${alChip('my')}</h4><div class="pkg xs mybg">${cards}</div><p class="pkt2">Projected <b>${fmt(Math.round(tot*10)/10)}</b> · ${COIN} <b>${sal}</b>/100</p><p class="pks">${warn.length?`<span class="pkwarn">⚠ ${warn.join(' · ')}</span>`:'<small>Choose a player for each slot · tap C for captain</small>'}${sel.length?' <button type="button" data-pro="mybx">Clear</button>':''}</p>`}
 document.addEventListener('change',e=>{const s=e.target.closest('[data-myb]');if(!s)return;const i=+s.dataset.myb;const v=s.value||null;if(MYB.cap===MYB.ids[i])MYB.cap=null;MYB.ids[i]=v;mybSave();render()});
 
-function pkOwn(r){const pr=r.pred||{};const pool=OWN.map(String).filter(id=>pr[id]&&P(id)&&isN(pr[id].v)).map(id=>({id,pos:P(id).pos,club:P(id).club,v:pr[id].v,sal:pr[id].sal||0}));
+function pkOwn(r){const pr=r.pred||{},hs=holdShare();const pool=ownIds().filter(id=>pr[id]&&P(id)&&isN(pr[id].v)&&(!hs||(hs[id]||0)>=MINH)).map(id=>({id,pos:P(id).pos,club:P(id).club,v:pr[id].v,sal:pr[id].sal||0,h:hs?Math.min(hs[id]||0,CAPH):0}));
  const by=pos=>pool.filter(x=>x.pos===pos).sort((a,b)=>b.v-a.v).slice(0,8);const G=by('GK'),Dd=by('DEF'),M=by('MID'),F=by('FWD');
  const miss=[!G.length&&'GK',!Dd.length&&'DEF',!M.length&&'MID',!F.length&&'FWD'].filter(Boolean);if(miss.length)return{miss,n:pool.length};
  const out=pool.filter(x=>x.pos!=='GK').sort((a,b)=>b.v-a.v).slice(0,14);let best=null;
  for(const g of G)for(const d of Dd)for(const m of M)for(const f of F)for(const w of out){const t=[g,d,m,f,w];if(new Set(t.map(x=>x.id)).size<5)continue;
   const sal=t.reduce((a,x)=>a+x.sal,0);if(sal>100)continue;const cl={};let bad=0;t.forEach(x=>{cl[x.club]=(cl[x.club]||0)+1;if(cl[x.club]>2)bad=1});if(bad)continue;
-  const cv=Math.max(...t.map(x=>x.v)),tot=t.reduce((a,x)=>a+x.v,0)+0.5*cv;if(!best||tot>best.tot)best={t,tot,sal,cap:t.find(x=>x.v===cv).id}}
- return best?{five:best.t,tot:best.tot,sal:best.sal,cap:best.cap,n:pool.length}:{salary:1,n:pool.length}}
+  const cv=Math.max(...t.map(x=>x.v)),tot=t.reduce((a,x)=>a+x.v,0)+0.5*cv,conv=Math.min(.3,t.reduce((a,x)=>a+x.h,0)),obj=tot*(1+conv);if(!best||obj>best.obj)best={t,tot,obj,conv,sal,cap:t.find(x=>x.v===cv).id}}
+ return best?{five:best.t,tot:best.tot,conv:hs?best.conv:null,sal:best.sal,cap:best.cap,n:pool.length}:{salary:1,n:pool.length}}
 function pkOwnHtml(r){const o=pkOwn(r),now=Date.now(),lk=x=>x.ko&&Date.parse(x.ko.replace(' ','T')+':00+01:00')<=now;
  let h=`<h4 class="pkh5">Best five from my squad${alChip('sq')}</h4>`;
- if(!OWN.length)return h+'<p class="hint pkh">Star players in My squad first (★), then the best five from them shows up here.</p>';
+ if(!ownIds().length)return h+'<p class="hint pkh">Star players in My squad first (★), then the best five from them shows up here.</p>';
  if(o.miss)return h+`<p class="hint pkh">Your squad has ${o.n} players with a prediction. Missing: ${o.miss.join(', ')}.</p>`;
  if(o.salary)return h+'<p class="hint pkh">No valid five from your squad (salary 100 / max 2 per club).</p>';
  const SL=['GK','DEF','MID','FWD'],used={};const ord=[];SL.forEach(pos=>{const x=o.five.find(y=>y.pos===pos&&!used[y.id]);used[x.id]=1;ord.push([x,pos])});const w=o.five.find(y=>!used[y.id]);ord.push([w,'WILD']);
- return h+`<div class="pkg xs">${ord.map(([x,sl],i)=>pkCard({...pr0(r)[x.id],id:x.id,slot:sl,locked:lk(pr0(r)[x.id])},i,o.cap,2)).join('')}</div><p class="pkt2">Projected <b>${fmt(Math.round(o.tot*10)/10)}</b> · ${COIN} <b>${o.sal}</b>/100 · captain ×1.5 included</p>`}
+ return h+`<div class="pkg xs">${ord.map(([x,sl],i)=>pkCard({...pr0(r)[x.id],id:x.id,slot:sl,locked:lk(pr0(r)[x.id])},i,o.cap,2)).join('')}</div><p class="pkt2">Projected <b>${fmt(Math.round(o.tot*10)/10)}</b> · ${COIN} <b>${o.sal}</b>/100 · captain ×1.5 included${o.conv!=null?` · Conviction <b>+${Math.round(o.conv*1000)/10}%</b>`:''}</p>${o.conv!=null?'<p class="pkt2">Chosen by predicted points × (1 + Conviction). Only players you hold at least 1.5% of your squad in can be picked.</p>':''}`}
 const pr0=r=>r.pred||{};
 let PKQ='';
 function pkLook(r){const pr=r.pred||{};const ids=Object.keys(pr).filter(id=>P(id));if(!ids.length)return'';
@@ -1008,7 +1008,7 @@ async function gateCheck(){
 const ALERT_API=window.PD_ALERT_API||'https://pitchduel-bot.pitchduelx.workers.dev/alerts';
 let AL={linked:false,s:{sug:false,sq:false,my:false},busy:false,msg:'',link:''};
 function alCred(){try{const u=JSON.parse(localStorage.getItem('sdfbattle')||'null');return u&&u.n&&u.p?{nick:u.n,pin:u.p}:null}catch(e){return null}}
-function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1}});
+function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1,h:(holdShare()||{})[String(id)]||0}});
  return{a,...alCred(),s:AL.s,pool:own.concat(Object.keys((r&&r.pred)||{}).filter(id=>P(id)&&!own.some(o=>o.id===String(id))).map(id=>({id:String(id),pos:P(id).pos,club:P(id).club,n:P(id).name,o:0}))),my:{round:MYB.round||(r&&r.round)||'',ids:MYB.ids||[],cap:MYB.cap||null}}}
 async function alApi(a){const c=alCred();if(!ALERT_API||!c){return}AL.busy=true;AL.msg='';render();
  try{const r=await (await fetch(ALERT_API,{method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify(alBody(a))})).json();
@@ -1029,6 +1029,32 @@ function alPanel(){
  const conn=AL.linked?`<p class="pks">✅ Telegram connected · <button type="button" data-pro="alunl">Disconnect</button></p>`
   :`<p class="pks">Get a Telegram message when your picks change.</p><p style="text-align:center"><button type="button" class="tab on" data-pro="alconn"${AL.busy?' disabled':''}>Connect Telegram</button> <button type="button" class="tab" data-pro="alref">↻ Refresh</button></p>`;
  return`<h4 class="pkh5">Telegram alerts</h4>${conn}<div class="alw">${row('sug','Suggested picks','When the suggested five or its captain changes')}${row('sq','Best five from my squad','When the best five from your ★ squad changes')}${row('my','My own five','When a player in your built five gets a lineup (XI / bench / out) or a status change')}</div>${AL.msg?`<p class="pks">${esc(AL.msg)}</p>`:''}<p class="pkt2">Alerts are sent through @Pitchduel_bot. You can switch each one off at any time.</p>`}
+
+function vlData(){const pr=SAL&&SAL.pr||{};const rows=[];
+ for(const id in (WAL.b||{})){const sh=WAL.b[id];if(!(sh>0)||!P(id))continue;const px=pr[id];if(px==null)continue;rows.push({id,name:P(id).name,sh,v:sh*px})}
+ const V=rows.reduce((a,x)=>a+x.v,0);return{rows,act:rows,V}}
+let HSH=null;
+function holdShare(){if(HSH&&HSH.w===WAL.t&&HSH.s===(SAL&&SAL.updated))return HSH.m;const{rows,V}=vlData(),m=V?Object.fromEntries(rows.map(x=>[x.id,x.v/V])):null;HSH={w:WAL.t,s:SAL&&SAL.updated,m};return m}
+const MINH=.015,CAPH=.10;
+function vlFive(){const o=MYB&&MYB.ids&&MYB.ids.filter(Boolean).length===5?{ids:MYB.ids.map(String),src:'My own five'}:null;if(o)return o;
+ try{const b=PKD&&pkOwn(PKD);if(b&&b.five)return{ids:b.five.map(x=>String(x.id)),src:'Best five from my squad'}}catch(e){}return null}
+function vlPanel(){
+ if(!WAL.a||!Object.keys(WAL.b||{}).length)return'<p class="hint pkh">Link your wallet in <b>★ My squad</b> first. The squad value check reads your shares on Base.</p>';
+ if(!SAL||!SAL.pr)return'<p class="hint pkh">Share prices are loading from SDF Data… (updates with the next salary refresh)</p>';
+ const{rows,act,V}=vlData(),CAP=.10;if(!V)return'<p class="hint pkh">No priced shares found in your wallet.</p>';
+ const f=vlFive(),fiveIds=f?f.ids:[],pct=x=>x/V*100,cnt=x=>Math.min(x.v,CAP*V);
+ const inF=x=>fiveIds.includes(x.id),pk=act.filter(inF),oth=act.filter(x=>!inF(x));
+ const pkC=pk.reduce((a,x)=>a+cnt(x),0),oC=oth.reduce((a,x)=>a+cnt(x),0),wide=Math.min(.3*oC,pkC*2/3),dead=act.reduce((a,x)=>a+Math.max(0,x.v-CAP*V),0);
+ const conv=Math.min(30,pct(pkC)),f1=n=>(Math.round(n*10)/10).toFixed(1);
+ const warn=[];if(f){fiveIds.forEach(id=>{const x=rows.find(r=>r.id===id),nm=P(id)?P(id).name:id;if(!x)warn.push(`<b>${esc(nm)}</b>: no shares. With no shares in a Pick your reward is zero.`);else if(pct(x.v)<1.5)warn.push(`<b>${esc(nm)}</b>: below the 1.5% minimum holding needed to pick this player.`)})}
+ const tr=[...rows].sort((a,b)=>b.v-a.v).map(x=>{const q=pct(x.v),c=Math.min(q,CAP*100),bar=Math.min(100,q/(CAP*100)*100);
+  return`<tr><td>${inF(x)?'★ ':''}${esc(x.name)}</td><td>${f1(q)}%</td><td><i class="vb"><u style="width:${bar}%" class="${q>CAP*100?'o':''}"></u></i></td><td>${q>CAP*100?'counts '+f1(c)+'%':'✓'}</td></tr>`}).join('');
+ return`<h4 class="pkh5">Squad value check</h4>
+ <div class="vsum"><div><b>${f1(conv)}%</b><small>Conviction${conv>=30?' (max)':''}</small></div><div><b>${f1(pct(pkC))}%</b><small>of squad counts from your five</small></div><div><b>${f1(pct(wide))}%</b><small>from the wider squad</small></div><div class="${dead>0?'bad':''}"><b>${f1(pct(dead))}%</b><small>over the 10% cap (not working)</small></div></div>
+ <p class="pks">${f?`Five used: <b>${f.src}</b>`:'Pick five players in Picks to see Conviction.'} · Each player counts for at most 10% of squad value. The wider squad adds 30% of its value, but no more than 2/3 of what your five count.</p>
+ ${warn.length?`<p class="pks"><span class="pkwarn">⚠ ${warn.join('<br>⚠ ')}</span></p>`:''}
+ <table class="vt"><thead><tr><th>Player</th><th>% of squad</th><th>10% cap</th><th></th></tr></thead><tbody>${tr}</tbody></table>
+ <p class="pkt2">Based on your Base wallet and SDF Data prices. Sport.fun records holdings at the first kick-off, so check the exact numbers in your lineup there.</p>`}
 function lockedBar(){
  const ic='<span style="font-size:15px">🔒</span>';
  const msg={check:'Checking your PitchDuel wallet…',
@@ -1057,6 +1083,7 @@ document.addEventListener('click',e=>{
   else if(a==='squad'){MODE=MODE==='squad'?null:'squad';ONLY=MODE==='squad'}
  else if(a==='cmp'){MODE=MODE==='cmp'?null:'cmp';ONLY=false}
   else if(a==='picks'){MODE=MODE==='picks'?null:'picks';ONLY=false;if(MODE&&!AL.loaded)alApi('get')}
+  else if(a==='value'){MODE=MODE==='value'?null:'value';ONLY=false}
   else if(a==='alerts'){MODE=MODE==='alerts'?null:'alerts';ONLY=false;if(MODE){alApi('get')}}
   else if(a==='alref'){alApi('get')}
   else if(a==='alconn'){alConnect()}
@@ -1128,7 +1155,7 @@ function post(){
  if(!UNL){bar.className='pro lock';bar.innerHTML=hd('<span class="plk">🔒</span>')+`<div class="prob">${lockedBar()}</div>`;return}
  bar.className='pro'+(PROOPEN?' open':'');
  if(!PROOPEN){bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="open">▾ Open</button>`);return}
- bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="close">▴ Close</button>`)+`<div class="prob"><div class="pseg"><button class="tab${MODE==='squad'?' on':''}" data-pro="squad">★ My squad (${ownIds().length})</button><button class="tab${MODE==='cmp'?' on':''}" data-pro="cmp">⚖ Compare${CMP.length?' ('+CMP.length+')':''}</button><button class="tab${MODE==='picks'?' on':''}" data-pro="picks">🎯 Picks</button><button class="tab${MODE==='alerts'?' on':''}" data-pro="alerts">🔔 Alerts</button></div>${MODE==='squad'?squad():MODE==='cmp'?cmpPanel():MODE==='picks'?picksPanel():MODE==='alerts'?alPanel():''}</div>`;
+ bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="close">▴ Close</button>`)+`<div class="prob"><div class="pseg"><button class="tab${MODE==='squad'?' on':''}" data-pro="squad">★ My squad (${ownIds().length})</button><button class="tab${MODE==='cmp'?' on':''}" data-pro="cmp">⚖ Compare${CMP.length?' ('+CMP.length+')':''}</button><button class="tab${MODE==='picks'?' on':''}" data-pro="picks">🎯 Picks</button><button class="tab${MODE==='value'?' on':''}" data-pro="value">💰 Value</button><button class="tab${MODE==='alerts'?' on':''}" data-pro="alerts">🔔 Alerts</button></div>${MODE==='squad'?squad():MODE==='cmp'?cmpPanel():MODE==='picks'?picksPanel():MODE==='alerts'?alPanel():MODE==='value'?vlPanel():''}</div>`;
  if(ONLY&&MODE==='squad')document.querySelectorAll('#secs section').forEach(s=>{if(![...s.querySelectorAll('tr.pl')].some(r=>r.style.display!=='none')){const t=s.querySelector('tbody');if(t)t.innerHTML='<tr><td colspan="30" style="color:var(--mut)">None of your players in this list.</td></tr>'}});
  const q=document.getElementById('pcs');if(q&&KEEP&&!q.disabled){q.focus()}KEEP=false;
 }
