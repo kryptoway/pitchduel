@@ -1,5 +1,8 @@
 name: Salaries
 on:
+  push:
+    branches: [main]
+    paths: [tools/salary_override.json, tools/salaries.py]
   schedule:
     - cron: '23 */3 * * *'
   workflow_dispatch:

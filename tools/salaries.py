@@ -3,6 +3,7 @@
 Uzycie: salaries.py prev.json out.json
 Mapowanie nasz id -> id zawodnika sport.fun (token na Base) jest w tools/fid_map.json.
 Wynik: {"updated","src","s":{id:salary},"sp":{id:projekcja SDF}} – sp tylko do porownania z nasza projekcja.
+Salary z tools/salary_override.json (sport.fun, biezacy turniej) ma pierwszenstwo do daty 'until'.
 Jesli SDF nie odpowiada, zostaje poprzedni plik (changed=false)."""
 import json,os,sys,urllib.request,datetime as dt
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -38,7 +39,14 @@ def main():
         if x.get('result_bonus_win') is not None:rb[our]=[x['result_bonus_win'],x.get('result_bonus_draw') or 0]
     if len(s)<20:
         print('too few salaries',len(s));json.dump(prev,open(out_p,'w'));out('changed','false');return
-    res={'updated':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),'src':'SDF Data','s':s,'sp':sp,'l40':l40,'spr':spr,'rb':rb,'pr':pr}
+    src='SDF Data'
+    try:
+        ov=json.load(open(os.path.join(ROOT,'tools','salary_override.json')))
+        if dt.datetime.now(dt.timezone.utc)<dt.datetime.fromisoformat(ov['until']):
+            s.update({k:v for k,v in ov['s'].items()});src='sport.fun ('+ov.get('round','')+') + SDF Data'
+    except FileNotFoundError:pass
+    except Exception as e:print('override ignored:',e)
+    res={'updated':dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),'src':src,'s':s,'sp':sp,'l40':l40,'spr':spr,'rb':rb,'pr':pr}
     changed=(prev.get('s')!=s or prev.get('sp')!=sp or prev.get('l40')!=l40 or prev.get('spr')!=spr or prev.get('rb')!=rb or prev.get('pr')!=pr)
     json.dump(res if changed else prev,open(out_p,'w'),separators=(',',':'))
     print('salaries',len(s),'changed',changed);out('changed','true' if changed else 'false')
