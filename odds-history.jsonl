@@ -162,3 +162,34 @@
 {"t":"2026-12-10T09:39:01Z","k":"2026-12-10 18:45|CRY","m":"Jagiellonia Białystok vs. Crystal Palace FC","ko":"2026-12-10 18:45","w":56,"d":24,"l":20,"vol":15282,"src":"polymarket"}
 {"t":"2026-12-10T09:39:01Z","k":"2026-12-10 18:45|JUV","m":"MH Hapoel Be'er Sheva vs. Juventus FC","ko":"2026-12-10 18:45","w":78,"d":14,"l":8,"vol":41436,"src":"polymarket"}
 {"t":"2026-12-10T09:39:01Z","k":"2026-12-10 18:45|OM","m":"Olympique de Marseille vs. RC Celta de Vigo","ko":"2026-12-10 18:45","w":42,"d":28,"l":30,"vol":25112,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 20:45|ACM","m":"SSC Napoli vs. AC Milan","ko":"2026-12-13 20:45","w":29,"d":29,"l":42,"vol":770,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 15:00|ARS","m":"Arsenal FC vs. AFC Bournemouth","ko":"2026-12-13 15:00","w":60,"d":23,"l":17,"vol":31349,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 16:15|ATH","m":"RC Deportivo A Coruña vs. Athletic Club","ko":"2026-12-13 16:15","w":45,"d":28,"l":27,"vol":1955,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 14:00|ATM","m":"Club Atlético de Madrid vs. Valencia CF","ko":"2026-12-13 14:00","w":73,"d":17,"l":10,"vol":1249,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 19:30|B04","m":"SV Werder Bremen vs. Bayer 04 Leverkusen","ko":"2026-12-13 19:30","w":52,"d":23,"l":25,"vol":1169,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 18:30|BAR","m":"Málaga CF vs. FC Barcelona","ko":"2026-12-12 18:30","w":88,"d":7,"l":5,"vol":226178,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 21:00|BET","m":"Real Betis Balompié vs. Real Racing Club","ko":"2026-12-12 21:00","w":68,"d":17,"l":15,"vol":1611,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 15:00|BOU","m":"Arsenal FC vs. AFC Bournemouth","ko":"2026-12-13 15:00","w":17,"d":23,"l":60,"vol":31349,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 15:30|BVB","m":"BV Borussia 09 Dortmund vs. FC Augsburg","ko":"2026-12-12 15:30","w":63,"d":20,"l":17,"vol":3063,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 18:30|CHE","m":"Manchester City FC vs. Chelsea FC","ko":"2026-12-12 18:30","w":20,"d":21,"l":59,"vol":12756,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 20:45|COM","m":"Como 1907 vs. Bologna FC 1909","ko":"2026-12-12 20:45","w":60,"d":24,"l":16,"vol":3778,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 20:00|CRY","m":"Crystal Palace FC vs. Manchester United FC","ko":"2026-12-13 20:00","w":29,"d":26,"l":45,"vol":4679,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 15:00|EVE","m":"Brighton & Hove Albion FC vs. Everton FC","ko":"2026-12-13 15:00","w":19,"d":24,"l":57,"vol":1020,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 17:30|FCB","m":"TSG 1899 Hoffenheim vs. FC Bayern München","ko":"2026-12-13 17:30","w":56,"d":22,"l":22,"vol":9618,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 15:00|INT","m":"FC Internazionale Milano vs. Torino FC","ko":"2026-12-13 15:00","w":79,"d":14,"l":7,"vol":1935,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 16:00|IPS","m":"Ipswich Town FC vs. Newcastle United FC","ko":"2026-12-12 16:00","w":27,"d":26,"l":47,"vol":8012,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-14 20:45|JUV","m":"Juventus FC vs. AC Monza","ko":"2026-12-14 20:45","w":69,"d":20,"l":11,"vol":127,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 16:00|LEE","m":"Liverpool FC vs. Leeds United FC","ko":"2026-12-12 16:00","w":22,"d":25,"l":53,"vol":6955,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 16:00|LIV","m":"Liverpool FC vs. Leeds United FC","ko":"2026-12-12 16:00","w":53,"d":25,"l":22,"vol":6955,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 18:30|MCI","m":"Manchester City FC vs. Chelsea FC","ko":"2026-12-12 18:30","w":59,"d":21,"l":20,"vol":12756,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 20:00|MUN","m":"Crystal Palace FC vs. Manchester United FC","ko":"2026-12-13 20:00","w":45,"d":26,"l":29,"vol":4679,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 20:45|NAP","m":"SSC Napoli vs. AC Milan","ko":"2026-12-13 20:45","w":42,"d":29,"l":29,"vol":770,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 16:00|NEW","m":"Ipswich Town FC vs. Newcastle United FC","ko":"2026-12-12 16:00","w":47,"d":27,"l":26,"vol":8012,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 15:00|NFO","m":"Sunderland AFC vs. Nottingham Forest FC","ko":"2026-12-13 15:00","w":45,"d":30,"l":25,"vol":12924,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 20:45|OM","m":"Olympique Lyonnais vs. Olympique de Marseille","ko":"2026-12-13 20:45","w":29,"d":28,"l":43,"vol":64,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 17:15|PSG","m":"Paris Saint-Germain FC vs. Paris FC","ko":"2026-12-12 17:15","w":68,"d":17,"l":15,"vol":4948,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 21:00|RMD","m":"Real Madrid CF vs. CA Osasuna","ko":"2026-12-13 21:00","w":87,"d":9,"l":4,"vol":6958,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-13 12:30|ROM","m":"SS Lazio vs. AS Roma","ko":"2026-12-13 12:30","w":47,"d":27,"l":26,"vol":1754,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 18:30|SGE","m":"Borussia Mönchengladbach vs. Eintracht Frankfurt","ko":"2026-12-12 18:30","w":44,"d":24,"l":32,"vol":482,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-12 15:30|STU","m":"VfB Stuttgart vs. 1. FC Union Berlin","ko":"2026-12-12 15:30","w":70,"d":18,"l":12,"vol":2343,"src":"polymarket"}
+{"t":"2026-12-11T11:28:16Z","k":"2026-12-14 21:00|TOT","m":"Hull City AFC vs. Tottenham Hotspur FC","ko":"2026-12-14 21:00","w":54,"d":25,"l":21,"vol":917,"src":"polymarket"}
