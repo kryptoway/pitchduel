@@ -49,8 +49,12 @@
       el.innerHTML = '<button type="button" class="pdc" aria-haspopup="true" aria-label="Logged in as ' + esc(u.n) + '"><span class="pds" title="Duel Stars in your wallet">' + STAR + '<b class="pdb">' + (function (b) { return b == null ? '…' : b; })(bal(u)) + '</b></span><span class="pdn">' + esc(u.n) + '</span><span class="pdd" title="Logged in"></span></button>' +
         '<div class="pdm" role="menu"><small>Logged in as <b>' + esc(u.n) + '</b></small>' +
         '<a href="./#trophies" role="menuitem">My trophy cabinet</a><a href="./" role="menuitem">My duels</a>' +
+        (game() ? '<button type="button" class="pdx" role="menuitem"></button>' : '') +
         '<button type="button" class="pdo" role="menuitem">Log out</button></div>';
-      el.querySelector('.pdc').onclick = function (e) { e.stopPropagation(); el.classList.toggle('open'); };
+      var xb = el.querySelector('.pdx');
+      function xl() { if (!xb) return; var x = window.pdGameX ? window.pdGameX() : null; xb.textContent = x ? 'X handle: @' + x : 'X handle: add'; }
+      if (xb) { xl(); xb.onclick = function () { el.classList.remove('open'); if (window.pdGameXEdit) window.pdGameXEdit(); }; }
+      el.querySelector('.pdc').onclick = function (e) { e.stopPropagation(); xl(); el.classList.toggle('open'); };
       el.querySelector('.pdo').onclick = function () {
         clear();
         if (window.pdGameLogout) window.pdGameLogout(); else location.reload();
