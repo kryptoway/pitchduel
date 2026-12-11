@@ -200,6 +200,7 @@ section.tl0{border-top-left-radius:0}
 #probar .pkg{gap:12px}
 @property --pka{syntax:'<angle>';inherits:false;initial-value:0deg}
 #probar .pkg{gap:14px}
+#probar.pkdone .pkc{animation:none!important;opacity:1}
 #probar .pkc{--pka:0deg;position:relative;overflow:hidden;border-radius:16px;padding:12px 12px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0;isolation:isolate;color:#2A1C02;
  background:linear-gradient(160deg,#FFF0B8 0%,#F1CD62 22%,#D8A632 52%,#B98317 78%,#E9C35A 100%);
  box-shadow:inset 0 0 0 1px rgba(255,248,214,.9),inset 0 0 0 4px rgba(150,104,12,.35),inset 0 0 0 5px rgba(255,240,190,.55),inset 0 2px 0 6px rgba(255,255,255,.15),0 10px 22px rgba(0,0,0,.55);
@@ -1153,7 +1154,7 @@ function post(){
  OWN=OWN.filter(id=>P(id));CMP=CMP.filter(id=>P(id));
  const hd=(r)=>`<div class="proh"><span class="pdi">◆</span><b>PRO TOOLS</b><span class="pbeta">BETA</span>${r}</div>`;
  if(!UNL){bar.className='pro lock';bar.innerHTML=hd('<span class="plk">🔒</span>')+`<div class="prob">${lockedBar()}</div>`;return}
- bar.className='pro'+(PROOPEN?' open':'');
+ bar.className='pro'+(PROOPEN?' open':'')+(window.PKSEEN?' pkdone':'');if(MODE==='picks'&&PKD)setTimeout(()=>{window.PKSEEN=true},0);
  if(!PROOPEN){bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="open">▾ Open</button>`);return}
  bar.innerHTML=hd(`<button type="button" class="pchev" data-pro="close">▴ Close</button>`)+`<div class="prob"><div class="pseg"><button class="tab${MODE==='squad'?' on':''}" data-pro="squad">★ My squad (${ownIds().length})</button><button class="tab${MODE==='cmp'?' on':''}" data-pro="cmp">⚖ Compare${CMP.length?' ('+CMP.length+')':''}</button><button class="tab${MODE==='picks'?' on':''}" data-pro="picks">🎯 Picks</button><button class="tab${MODE==='value'?' on':''}" data-pro="value">💰 Value</button><button class="tab${MODE==='alerts'?' on':''}" data-pro="alerts">🔔 Alerts</button></div>${MODE==='squad'?squad():MODE==='cmp'?cmpPanel():MODE==='picks'?picksPanel():MODE==='alerts'?alPanel():MODE==='value'?vlPanel():''}</div>`;
  if(ONLY&&MODE==='squad')document.querySelectorAll('#secs section').forEach(s=>{if(![...s.querySelectorAll('tr.pl')].some(r=>r.style.display!=='none')){const t=s.querySelector('tbody');if(t)t.innerHTML='<tr><td colspan="30" style="color:var(--mut)">None of your players in this list.</td></tr>'}});
