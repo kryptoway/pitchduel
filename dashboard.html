@@ -997,7 +997,7 @@ const PRO_API='https://script.google.com/macros/s/AKfycbyP1tl_PjaoxJd0mftwOnMRn8
 let GATE={st:'check',nick:'',bal:0};
 function gateSet(g){GATE=g;window.PROOK=g.st==='ok';window.PROST=g.st;try{if(g.st==='ok'||g.st==='zero')localStorage.setItem(GK,JSON.stringify({...g,t:Date.now()}))}catch(e){}if(g.st!=='ok'){MODE=null;ONLY=false}else wAuto();render()}
 async function gateCheck(){
- let u=null;try{u=JSON.parse(localStorage.getItem('sdfbattle')||'null')}catch(e){}
+ let u=null;try{u=JSON.parse(localStorage.getItem('sdfbattle')||sessionStorage.getItem('sdfbattle')||'null')}catch(e){}
  if(!u||!u.n||!u.p){if(PRO_PREVIEW&&GATE.st==='ok')return;gateSet({st:'guest',nick:'',bal:0});return}
  try{const c=JSON.parse(localStorage.getItem(GK)||'null');if(c&&c.nick===u.n&&Date.now()-c.t<6*3600e3){GATE={st:c.st,nick:c.nick,bal:c.bal};window.PROOK=c.st==='ok';window.PROST=c.st;render()}}catch(e){}
  try{const r=await (await fetch(PRO_API,{method:'POST',body:JSON.stringify({action:'mytrophies',nick:u.n,pin:u.p})})).json();
@@ -1007,8 +1007,13 @@ async function gateCheck(){
 
 const ALERT_API=window.PD_ALERT_API||'https://pitchduel-bot.pitchduelx.workers.dev/alerts';
 let AL={linked:false,s:{sug:false,sq:false,my:false},busy:false,msg:'',link:''};
+<<<<<<< Updated upstream
 function alCred(){try{const u=JSON.parse(localStorage.getItem('sdfbattle')||'null');return u&&u.n&&u.p?{nick:u.n,pin:u.p}:null}catch(e){return null}}
 function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1,h:(holdShare()||{})[String(id)]||0}});
+=======
+function alCred(){try{const u=JSON.parse(localStorage.getItem('sdfbattle')||sessionStorage.getItem('sdfbattle')||'null');return u&&u.n&&u.p?{nick:u.n,pin:u.p}:null}catch(e){return null}}
+function alBody(a){const r=PKD,own=ownIds().map(id=>{const p=P(id);return{id:String(id),pos:p.pos,club:p.club,n:p.name,o:1}});
+>>>>>>> Stashed changes
  return{a,...alCred(),s:AL.s,pool:own.concat(Object.keys((r&&r.pred)||{}).filter(id=>P(id)&&!own.some(o=>o.id===String(id))).map(id=>({id:String(id),pos:P(id).pos,club:P(id).club,n:P(id).name,o:0}))),my:{round:MYB.round||(r&&r.round)||'',ids:MYB.ids||[],cap:MYB.cap||null}}}
 async function alApi(a){const c=alCred();if(!ALERT_API||!c){return}AL.busy=true;AL.msg='';render();
  try{const r=await (await fetch(ALERT_API,{method:'POST',headers:{'content-type':'text/plain'},body:JSON.stringify(alBody(a))})).json();
@@ -1058,7 +1063,7 @@ function vlPanel(){
 function lockedBar(){
  const ic='<span style="font-size:15px">🔒</span>';
  const msg={check:'Checking your PitchDuel wallet…',
-  guest:'Pro Tools are open to PitchDuel players with at least 1 star in their wallet. <a href="index.html" style="color:var(--acc);font-weight:600">Log in to PitchDuel</a> (tick “Remember me”) and come back here.',
+  guest:'Pro Tools are open to PitchDuel players with at least 1 star in their wallet. <a href="index.html" style="color:var(--acc);font-weight:600">Log in to PitchDuel</a> and come back here.',
   zero:`Logged in as <b>${esc(GATE.nick)}</b>, but your wallet is empty. Make your first correct pick in <a href="index.html" style="color:var(--acc);font-weight:600">PitchDuel</a> to unlock Pro Tools.`,
   err:'Could not check your wallet right now. Please refresh the page in a moment.'}[GATE.st]||'';
  const pv=PRO_PREVIEW?`<div class="ph" style="margin-top:8px"><small style="color:var(--mut)">Test preview:</small><button class="tab${GATE.st==='guest'?' on':''}" data-pro="pv" data-v="guest">Not logged in</button><button class="tab${GATE.st==='zero'?' on':''}" data-pro="pv" data-v="zero">0 stars</button><button class="tab" data-pro="pv" data-v="ok">Has stars</button></div>`:'';
@@ -1255,4 +1260,4 @@ function compare(L){
 
 render();
 })();
-</script></body></html>
+</script><script src="pd-user.js" defer></script></body></html>
