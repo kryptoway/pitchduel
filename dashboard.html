@@ -1046,7 +1046,7 @@ function vlPanel(){
  const inF=x=>fiveIds.includes(x.id),pk=act.filter(inF),oth=act.filter(x=>!inF(x));
  const pkC=pk.reduce((a,x)=>a+cnt(x),0),oC=oth.reduce((a,x)=>a+cnt(x),0),wide=Math.min(.3*oC,pkC*2/3),dead=act.reduce((a,x)=>a+Math.max(0,x.v-CAP*V),0);
  const conv=Math.min(30,pct(pkC)),f1=n=>(Math.round(n*10)/10).toFixed(1);
- const warn=[];if(f){fiveIds.forEach(id=>{const x=rows.find(r=>r.id===id),nm=P(id)?P(id).name:id;if(!x)warn.push(`<b>${esc(nm)}</b>: no shares. With no shares in a Pick your reward is zero.`);else if(pct(x.v)<1.5)warn.push(`<b>${esc(nm)}</b>: below the 1.5% minimum holding needed to pick this player.`)})}
+ const warn=[];if(f){fiveIds.forEach(id=>{const x=rows.find(r=>r.id===id),nm=P(id)?P(id).name:id;if(!x)warn.push(`<b>${esc(nm)}</b>: no shares, so nothing counts from this Pick and you do not meet the minimum holding to pick him. If none of your five Picks has shares, your reward is zero.`);else if(pct(x.v)<1.5)warn.push(`<b>${esc(nm)}</b>: below the 1.5% minimum holding needed to pick this player.`)})}
  const tr=[...rows].sort((a,b)=>b.v-a.v).map(x=>{const q=pct(x.v),c=Math.min(q,CAP*100),bar=Math.min(100,q/(CAP*100)*100);
   return`<tr><td>${inF(x)?'★ ':''}${esc(x.name)}</td><td>${f1(q)}%</td><td><i class="vb"><u style="width:${bar}%" class="${q>CAP*100?'o':''}"></u></i></td><td>${q>CAP*100?'counts '+f1(c)+'%':'✓'}</td></tr>`}).join('');
  return`<h4 class="pkh5">Squad value check</h4>
