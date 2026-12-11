@@ -114,7 +114,16 @@ def main():
             f = D.get('fx', {}).get(k)
             if not w or not f:
                 continue
-            if w[1] > now:
+            # a round is over when every match has a result or its last kick-off was over 3 h ago
+            # (round names overlap at the edges, e.g. 7-11 and 11-15: the date window alone is not enough)
+            kos = []
+            for m in f.values():
+                try:
+                    kos.append(datetime.strptime(m['d'] + ' ' + (m.get('t') or '12:00'), '%Y-%m-%d %H:%M').replace(tzinfo=CET))
+                except Exception:
+                    pass
+            done = all(m.get('s') for m in f.values()) or (kos and max(kos) + timedelta(hours=3) < now)
+            if w[1] > now and not done:
                 rid, fx, win = k, f, w
                 break
         if rid:
