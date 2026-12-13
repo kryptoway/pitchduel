@@ -870,6 +870,7 @@ async function wLoad(addr,quiet){addr=String(addr||'').trim();
  if(!res){WST='Could not read the wallet right now. Try again in a moment.';render();return}
  const x=res.slice(2),n=parseInt(x.slice(64,128),16),b={};
  for(let k=0;k<n;k++){const v=BigInt('0x'+x.slice(128+64*k,192+64*k));if(v>0n)b[ids[k]]=Number(v/10n**16n)/100}
+ const sold=WAL.a&&WAL.a.toLowerCase()===addr.toLowerCase()?Object.keys(WAL.b||{}).filter(id=>!b[id]):[];if(sold.length){const n0=OWN.length;OWN=OWN.filter(id=>!sold.includes(String(id)));if(OWN.length!==n0)sv()}
  WAL={a:addr,b,t:Date.now()};WIN=addr;WST='';try{localStorage.setItem(WK,JSON.stringify(WAL))}catch(e){}render()}
 function wAuto(){if(WAL.a&&Date.now()-(WAL.t||0)>10*6e4)wLoad(WAL.a,true)}
 document.addEventListener('input',e=>{if(e.target&&e.target.id==='wadr')WIN=e.target.value});
