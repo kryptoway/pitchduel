@@ -1,16 +1,17 @@
 {
- "generated": "2026-12-14T12:23+01:00",
- "espn_ok": false,
+ "generated": "2026-12-14T12:25+01:00",
+ "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
  "teams": [
   "BAR",
   "BET",
   "JUV",
+  "LIV",
   "MCI",
   "TOT"
  ],
- "n_check": 30,
+ "n_check": 32,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -27,7 +28,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -43,10 +43,9 @@
     "src": "https://www.espn.co.uk/football/match/_/gameId/401878741/nottingham-forest-sunderland",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-19 16:00",
+   "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "4": {
@@ -61,10 +60,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "5": {
@@ -82,7 +80,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "6": {
@@ -100,8 +97,8 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
-   "check": false
+   "check": true,
+   "why": "back from no match / unclear"
   },
   "7": {
    "n": "Alvarez|ATM",
@@ -116,9 +113,8 @@
     "next": "2026-12-16 21:00"
    },
    "next": "2026-12-16 21:00",
-   "m": "Arosa v Atletico Madrid",
+   "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "8": {
@@ -136,7 +132,6 @@
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "fx": "prev",
    "check": false
   },
   "9": {
@@ -154,7 +149,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -171,9 +165,8 @@
     "next": "2026-12-15 19:00"
    },
    "next": "2026-12-15 19:00",
-   "m": "Zamora v Real Betis",
+   "m": "Zamora CF v Real Betis",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 31 h"
   },
@@ -190,9 +183,8 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Inter Milan",
+   "m": "Lecce v Internazionale",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "12": {
@@ -208,9 +200,8 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Inter Milan",
+   "m": "Lecce v Internazionale",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "13": {
@@ -228,7 +219,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "14": {
@@ -246,7 +236,6 @@
    "next": "2026-12-19 18:30",
    "m": "RB Leipzig v Borussia Dortmund",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "15": {
@@ -264,7 +253,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "16": {
@@ -280,9 +268,8 @@
     "next": "2026-12-19 15:30"
    },
    "next": "2026-12-19 15:30",
-   "m": "Bayer 04 Leverkusen v Eintracht Frankfurt",
+   "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "17": {
@@ -300,7 +287,6 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v Aston Villa",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "18": {
@@ -316,9 +302,8 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Inter Milan",
+   "m": "Lecce v Internazionale",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "19": {
@@ -336,7 +321,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "20": {
@@ -354,7 +338,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -370,10 +353,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "22": {
@@ -391,7 +373,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "23": {
@@ -409,7 +390,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -428,7 +408,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "25": {
@@ -446,7 +425,6 @@
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "fx": "prev",
    "check": false
   },
   "26": {
@@ -464,7 +442,6 @@
    "next": "2026-12-16 20:30",
    "m": "Crystal Palace v Sunderland",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "27": {
@@ -479,10 +456,9 @@
     "src": "https://africasoccer.com/psg-name-expanded-squad-for-intercontinental-cup-final-as-injury-concerns-persist/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "28": {
@@ -500,7 +476,6 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "29": {
@@ -518,7 +493,6 @@
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "fx": "prev",
    "check": false
   },
   "30": {
@@ -536,7 +510,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "31": {
@@ -554,7 +527,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "32": {
@@ -572,7 +544,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -591,7 +562,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -607,10 +577,9 @@
     "src": "https://iol.co.za/sport/soccer/2026-12-14-the-two-psg-stars-ruled-out-of-mamelodi-sundowns-clash/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "35": {
@@ -628,7 +597,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "36": {
@@ -646,7 +614,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "37": {
@@ -664,7 +631,6 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "38": {
@@ -682,7 +648,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "39": {
@@ -700,7 +665,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -717,9 +681,8 @@
     "next": "2026-12-19 15:30"
    },
    "next": "2026-12-19 15:30",
-   "m": "Bayer 04 Leverkusen v Eintracht Frankfurt",
+   "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "41": {
@@ -737,7 +700,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -756,7 +718,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "43": {
@@ -771,10 +732,9 @@
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-19 16:00",
+   "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "44": {
@@ -792,7 +752,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "45": {
@@ -810,7 +769,6 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "46": {
@@ -826,9 +784,8 @@
     "next": "2026-12-16 21:00"
    },
    "next": "2026-12-16 21:00",
-   "m": "Arosa v Atletico Madrid",
+   "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "47": {
@@ -846,7 +803,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -865,7 +821,6 @@
    "next": "2026-12-19 18:30",
    "m": "RB Leipzig v Borussia Dortmund",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "49": {
@@ -883,7 +838,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "50": {
@@ -901,7 +855,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -920,7 +873,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "52": {
@@ -938,7 +890,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -954,10 +905,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "54": {
@@ -973,9 +923,8 @@
     "next": "2026-12-20 14:45"
    },
    "next": "2026-12-20 14:45",
-   "m": "US Castanet v Olympique de Marseille",
+   "m": "Castanet v Marseille",
    "comp": "Coupe de France",
-   "fx": "prev",
    "check": false
   },
   "55": {
@@ -993,7 +942,6 @@
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "fx": "prev",
    "check": false
   },
   "56": {
@@ -1011,7 +959,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "57": {
@@ -1029,8 +976,8 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
-   "check": false
+   "check": true,
+   "why": "back from no match / unclear"
   },
   "58": {
    "n": "Joan García|BAR",
@@ -1047,7 +994,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1063,10 +1009,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "60": {
@@ -1084,7 +1029,6 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v Aston Villa",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "61": {
@@ -1100,9 +1044,8 @@
     "next": "2026-12-16 21:00"
    },
    "next": "2026-12-16 21:00",
-   "m": "Arosa v Atletico Madrid",
+   "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "62": {
@@ -1120,7 +1063,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "63": {
@@ -1138,7 +1080,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "64": {
@@ -1156,7 +1097,6 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "65": {
@@ -1174,7 +1114,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "66": {
@@ -1192,7 +1131,6 @@
    "next": "2026-12-19 18:30",
    "m": "RB Leipzig v Borussia Dortmund",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "67": {
@@ -1210,7 +1148,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "68": {
@@ -1228,7 +1165,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1245,8 +1181,8 @@
     "next": "2026-12-14 21:00"
    },
    "next": "2026-12-14 21:00",
-   "m": "HUL v Tottenham",
-   "comp": "-",
+   "m": "Hull City v Tottenham Hotspur",
+   "comp": "Premier League",
    "check": true,
    "why": "plays in 9 h"
   },
@@ -1262,10 +1198,9 @@
     "src": "https://iol.co.za/sport/soccer/2026-12-14-the-two-psg-stars-ruled-out-of-mamelodi-sundowns-clash/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "71": {
@@ -1283,7 +1218,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1300,9 +1234,8 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Inter Milan",
+   "m": "Lecce v Internazionale",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "73": {
@@ -1318,9 +1251,8 @@
     "next": "2026-12-16 21:00"
    },
    "next": "2026-12-16 21:00",
-   "m": "Arosa v Atletico Madrid",
+   "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "74": {
@@ -1336,8 +1268,8 @@
     "next": "2026-12-14 20:45"
    },
    "next": "2026-12-14 20:45",
-   "m": "Juventus v MNZ",
-   "comp": "-",
+   "m": "Juventus v Monza",
+   "comp": "Serie A",
    "check": true,
    "why": "plays in 8 h"
   },
@@ -1356,7 +1288,6 @@
    "next": "2026-12-19 18:00",
    "m": "AC Milan v Como",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "76": {
@@ -1374,7 +1305,6 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v Aston Villa",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "77": {
@@ -1392,7 +1322,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "78": {
@@ -1410,7 +1339,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "79": {
@@ -1428,7 +1356,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "80": {
@@ -1446,7 +1373,6 @@
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "fx": "prev",
    "check": false
   },
   "81": {
@@ -1464,7 +1390,6 @@
    "next": "2026-12-20 15:30",
    "m": "SC Freiburg v VfB Stuttgart",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "82": {
@@ -1482,7 +1407,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "83": {
@@ -1500,7 +1424,6 @@
    "next": "2026-12-19 18:30",
    "m": "RB Leipzig v Borussia Dortmund",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "84": {
@@ -1515,10 +1438,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "85": {
@@ -1534,9 +1456,8 @@
     "next": "2026-12-16 21:00"
    },
    "next": "2026-12-16 21:00",
-   "m": "Arosa v Atletico Madrid",
+   "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "86": {
@@ -1554,7 +1475,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "87": {
@@ -1572,7 +1492,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "88": {
@@ -1590,7 +1509,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1607,8 +1525,8 @@
     "next": "2026-12-14 21:00"
    },
    "next": "2026-12-14 21:00",
-   "m": "HUL v Tottenham",
-   "comp": "-",
+   "m": "Hull City v Tottenham Hotspur",
+   "comp": "Premier League",
    "check": true,
    "why": "plays in 9 h"
   },
@@ -1627,7 +1545,6 @@
    "next": "2026-12-20 15:00",
    "m": "Brighton & Hove Albion v Ipswich Town",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "91": {
@@ -1645,7 +1562,6 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v Aston Villa",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "92": {
@@ -1663,7 +1579,6 @@
    "next": "2026-12-19 18:00",
    "m": "AC Milan v Como",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "93": {
@@ -1681,7 +1596,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1700,7 +1614,6 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v Aston Villa",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "95": {
@@ -1718,7 +1631,6 @@
    "next": "2026-12-17 21:00",
    "m": "Fleetwood Town v Everton",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "96": {
@@ -1736,7 +1648,6 @@
    "next": "2026-12-19 13:30",
    "m": "Brentford v Newcastle United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "97": {
@@ -1752,8 +1663,8 @@
     "next": "2026-12-14 21:00"
    },
    "next": "2026-12-14 21:00",
-   "m": "HUL v Tottenham",
-   "comp": "-",
+   "m": "Hull City v Tottenham Hotspur",
+   "comp": "Premier League",
    "check": true,
    "why": "plays in 9 h"
   },
@@ -1772,7 +1683,6 @@
    "next": "2026-12-19 18:00",
    "m": "AC Milan v Como",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "99": {
@@ -1788,9 +1698,8 @@
     "next": "2026-12-19 15:30"
    },
    "next": "2026-12-19 15:30",
-   "m": "Bayer 04 Leverkusen v Eintracht Frankfurt",
+   "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "100": {
@@ -1808,7 +1717,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1827,7 +1735,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "102": {
@@ -1845,7 +1752,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "103": {
@@ -1863,7 +1769,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "104": {
@@ -1881,7 +1786,6 @@
    "next": "2026-12-19 16:00",
    "m": "Leeds United v Fulham",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "105": {
@@ -1899,7 +1803,6 @@
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1916,9 +1819,8 @@
     "next": "2026-12-16 21:00"
    },
    "next": "2026-12-16 21:00",
-   "m": "Arosa v Atletico Madrid",
+   "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "107": {
@@ -1936,7 +1838,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1952,10 +1853,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "109": {
@@ -1973,7 +1873,6 @@
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": true,
    "why": "plays in 33 h"
   },
@@ -1992,7 +1891,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "111": {
@@ -2010,7 +1908,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "112": {
@@ -2028,7 +1925,6 @@
    "next": "2026-12-19 18:00",
    "m": "AC Milan v Como",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "113": {
@@ -2046,7 +1942,6 @@
    "next": "2026-12-19 18:30",
    "m": "RB Leipzig v Borussia Dortmund",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "114": {
@@ -2061,10 +1956,9 @@
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-19 16:00",
+   "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "115": {
@@ -2080,8 +1974,8 @@
     "next": "2026-12-14 21:00"
    },
    "next": "2026-12-14 21:00",
-   "m": "HUL v Tottenham",
-   "comp": "-",
+   "m": "Hull City v Tottenham Hotspur",
+   "comp": "Premier League",
    "check": true,
    "why": "plays in 9 h"
   },
@@ -2100,7 +1994,6 @@
    "next": "2026-12-17 21:00",
    "m": "Granada v Athletic Club",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "117": {
@@ -2118,7 +2011,6 @@
    "next": "2026-12-19 20:45",
    "m": "AS Roma v Juventus",
    "comp": "Serie A",
-   "fx": "prev",
    "check": false
   },
   "118": {
@@ -2136,7 +2028,6 @@
    "next": "2026-12-20 15:30",
    "m": "SC Freiburg v VfB Stuttgart",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "119": {
@@ -2154,7 +2045,6 @@
    "next": "2026-12-19 18:30",
    "m": "RB Leipzig v Borussia Dortmund",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "120": {
@@ -2172,7 +2062,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "121": {
@@ -2188,9 +2077,8 @@
     "next": "2026-12-19 15:30"
    },
    "next": "2026-12-19 15:30",
-   "m": "Bayer 04 Leverkusen v Eintracht Frankfurt",
+   "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "122": {
@@ -2206,9 +2094,8 @@
     "next": "2026-12-19 15:30"
    },
    "next": "2026-12-19 15:30",
-   "m": "Bayer 04 Leverkusen v Eintracht Frankfurt",
+   "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "123": {
@@ -2224,8 +2111,8 @@
     "next": "2026-12-14 21:00"
    },
    "next": "2026-12-14 21:00",
-   "m": "HUL v Tottenham",
-   "comp": "-",
+   "m": "Hull City v Tottenham Hotspur",
+   "comp": "Premier League",
    "check": true,
    "why": "plays in 9 h"
   },
@@ -2244,7 +2131,6 @@
    "next": "2026-12-19 16:00",
    "m": "Leeds United v Fulham",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   },
   "125": {
@@ -2262,7 +2148,6 @@
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v Werder Bremen",
    "comp": "Bundesliga",
-   "fx": "prev",
    "check": false
   },
   "126": {
@@ -2280,7 +2165,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "127": {
@@ -2298,7 +2182,6 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "128": {
@@ -2314,8 +2197,8 @@
     "next": "2026-12-14 20:45"
    },
    "next": "2026-12-14 20:45",
-   "m": "Juventus v MNZ",
-   "comp": "-",
+   "m": "Juventus v Monza",
+   "comp": "Serie A",
    "check": true,
    "why": "plays in 8 h"
   },
@@ -2334,7 +2217,6 @@
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
    "comp": "Copa del Rey",
-   "fx": "prev",
    "check": false
   },
   "130": {
@@ -2349,10 +2231,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-16 17:00",
-   "m": "Paris Saint-Germain v Mamelodi Sundowns",
-   "comp": "FIFA Intercontinental Cup",
-   "fx": "prev",
+   "next": "2026-12-19 21:00",
+   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
+   "comp": "Coupe de France",
    "check": false
   },
   "131": {
@@ -2370,7 +2251,6 @@
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "fx": "prev",
    "check": false
   },
   "132": {
@@ -2386,8 +2266,8 @@
     "next": "2026-12-14 20:45"
    },
    "next": "2026-12-14 20:45",
-   "m": "Juventus v MNZ",
-   "comp": "-",
+   "m": "Juventus v Monza",
+   "comp": "Serie A",
    "check": true,
    "why": "plays in 8 h"
   },
@@ -2404,8 +2284,8 @@
     "next": "2026-12-14 20:45"
    },
    "next": "2026-12-14 20:45",
-   "m": "Juventus v MNZ",
-   "comp": "-",
+   "m": "Juventus v Monza",
+   "comp": "Serie A",
    "check": true,
    "why": "plays in 8 h"
   },
@@ -2424,7 +2304,6 @@
    "next": "2026-12-20 17:30",
    "m": "Arsenal v Manchester United",
    "comp": "Premier League",
-   "fx": "prev",
    "check": false
   }
  }
