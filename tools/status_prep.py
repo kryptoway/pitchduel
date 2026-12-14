@@ -42,15 +42,18 @@ def name_of(code, fallback):
 def espn_fixtures(now, get=None):
     """club code -> list of (ko_local, home_name, away_name, comp)"""
     get = get or (lambda p: LN.espn(p))
-    end = now + dt.timedelta(days=HORIZON)
-    rng = now.astimezone(dt.timezone.utc).strftime('%Y%m%d') + '-' + end.astimezone(dt.timezone.utc).strftime('%Y%m%d')
-    out = {}
+    days = [(now + dt.timedelta(days=i)).astimezone(dt.timezone.utc).strftime('%Y%m%d') for i in range(HORIZON + 1)]
+    out, seen = {}, set()
     for slug, comp in ESPN_LEAGUES.items():
+      for day in days:
         try:
-            sb = get(f'{slug}/scoreboard?dates={rng}&limit=500')
+            sb = get(f'{slug}/scoreboard?dates={day}')
         except Exception as e:
-            print('espn', slug, 'error:', str(e)[:80]); continue
+            print('espn', slug, day, 'error:', str(e)[:80]); break
         for e in sb.get('events') or []:
+            if e.get('id') in seen:
+                continue
+            seen.add(e.get('id'))
             try:
                 c = e['competitions'][0]
                 ko = dt.datetime.fromisoformat(e['date'].replace('Z', '+00:00')).astimezone(TZ)
