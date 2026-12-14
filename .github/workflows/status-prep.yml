@@ -1,0 +1,39 @@
+name: Status prep
+# Daily, before the AI status check (11:30 Warsaw): next match of every player + which clubs to check.
+# Also archives every published status.json to the status-data branch (history/).
+on:
+  schedule:
+    - cron: '41 9 * * *'
+  push:
+    branches: [main]
+    paths: [status.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: status-data
+  cancel-in-progress: false
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Work list (dashboard fixtures + ESPN public scoreboard, no key)
+        run: python3 tools/status_prep.py work.json
+      - name: Publish to status-data branch (work.json + history of status.json)
+        run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          if git ls-remote --exit-code --heads origin status-data >/dev/null 2>&1; then
+            git clone -q --branch status-data --single-branch "$URL" /tmp/sd
+          else
+            mkdir /tmp/sd && git -C /tmp/sd init -q -b status-data
+          fi
+          cp work.json /tmp/sd/work.json
+          mkdir -p /tmp/sd/history
+          U=$(python3 -c "import json;print(json.load(open('status.json'))['updated'][:16].replace(':','').replace('T','-'))")
+          [ -f "/tmp/sd/history/$U.json" ] || cp status.json "/tmp/sd/history/$U.json"
+          cd /tmp/sd
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && (git diff --cached --quiet || git commit -qm "status prep $(date -u +%F-%H%M)")
+          git push -q "$URL" status-data
