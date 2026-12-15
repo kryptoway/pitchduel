@@ -19,7 +19,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo('Europe/Warsaw')
 HORIZON = 10          # days of fixtures we look at
 CHECK_H = 48          # clubs playing within this many hours get a fresh AI check
-REOPEN_D = 5          # players coming back from "nomatch"/"played"/"unclear" get checked if they play within this many days
+REOPEN_D = 2          # players coming back from "nomatch"/"played"/"unclear" get checked if they play within this many days
+RECHECK_H = 30        # a player checked less than this many hours ago is not checked again (one check per match)
 ESPN_LEAGUES = {
     'eng.1': 'Premier League', 'esp.1': 'La Liga', 'ger.1': 'Bundesliga', 'ita.1': 'Serie A', 'fra.1': 'Ligue 1',
     'uefa.champions': 'Champions League', 'uefa.europa': 'Europa League', 'uefa.europa.conf': 'Conference League',
@@ -97,6 +98,8 @@ def dash_fixtures(D, now):
 
 def run(D, now, espn_get=None):
     fx = dash_fixtures(D, now)
+    dfx = {k: list(v) for k, v in fx.items()}
+    have_round = any(x for v in dfx.values() for x in v)   # a future sport.fun round is in the dashboard
     try:
         ef = espn_fixtures(now, espn_get)
     except Exception as e:
@@ -114,7 +117,10 @@ def run(D, now, espn_get=None):
     end = now + dt.timedelta(days=HORIZON)
     for p in D['players']:
         pid, club = str(p['id']), p['club']
-        nxt = sorted([x for x in fx.get(club, []) if now < x[0] <= end], key=lambda x: x[0])
+        # sport.fun only scores tournament matches (the rounds in the dashboard): those come first,
+        # cup games from ESPN only count when no tournament match is known for the club
+        tour = sorted([x for x in dfx.get(club, []) if now < x[0] <= end], key=lambda x: x[0])
+        nxt = tour or sorted([x for x in fx.get(club, []) if now < x[0] <= end], key=lambda x: x[0])
         prev = {k: v for k, v in (st.get(pid) or {}).items() if k in ('s', 'p', 'ret', 'c', 'src', 'next')}
         e = {'n': f"{p['name']}|{club}", 'club': club, 'pos': p['pos'], 'prev': prev}
         why = ''
@@ -122,7 +128,17 @@ def run(D, now, espn_get=None):
             ko, h, a, comp = nxt[0]
             e.update(next=ko.strftime('%Y-%m-%d %H:%M'), m=f'{h} v {a}', comp=comp or CLUB_LEAGUE.get(club) or '-')
             hrs = (ko - now).total_seconds() / 3600
-            if hrs <= CHECK_H:
+            chk = (st.get(pid) or {}).get('chk')
+            fresh = False
+            try:
+                fresh = bool(chk) and (now - dt.datetime.fromisoformat(chk)).total_seconds() < RECHECK_H * 3600
+            except Exception:
+                pass
+            if have_round and not tour:
+                pass        # club has no match in the current sport.fun round: no AI check (saves credits)
+            elif fresh:
+                pass        # already checked for this match in the last RECHECK_H hours
+            elif hrs <= CHECK_H:
                 why = f'plays in {round(hrs)} h'
             elif prev.get('s') in (None, 'nomatch', 'played', 'unclear') and hrs <= REOPEN_D * 24:
                 why = 'back from no match / unclear'
@@ -131,7 +147,7 @@ def run(D, now, espn_get=None):
             ps = st.get(pid) or {}
             e.update(next=prev['next'], m=ps.get('m', '-'), comp=ps.get('comp', '-'), fx='prev')
             hrs = (dt.datetime.strptime(prev['next'], '%Y-%m-%d %H:%M').replace(tzinfo=TZ) - now).total_seconds() / 3600
-            if hrs <= CHECK_H:
+            if hrs <= CHECK_H and not have_round:
                 why = f'plays in {round(hrs)} h'
         else:
             e.update(next='-', m='-', comp='-')

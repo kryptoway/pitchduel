@@ -37,15 +37,16 @@ def main():
         prev = old.get(pid) or {}
         if pid in dp:
             e = {k: dp[pid].get(k) for k in ('s', 'p', 'ret', 'c', 'src')}
+            e['chk'] = delta.get('updated')
             if e['s'] not in S or e['p'] not in P: err.append(f'{w["n"]}: bad s/p {e["s"]}/{e["p"]}')
             for k in ('ret', 'c', 'src'):
                 if not e.get(k): err.append(f'{w["n"]}: missing {k}')
             if prev.get('s') in BAD and e['s'] == 'fit': flips.append(w['n'])
         else:
-            e = {k: prev.get(k) for k in ('s', 'p', 'ret', 'c', 'src')}
+            e = {k: prev.get(k) for k in ('s', 'p', 'ret', 'c', 'src', 'chk')}
             if not e.get('s'): e.update(s='unclear', p='50-50', ret='-', c='not checked yet', src='-')
-        if w['next'] == '-' and not work.get('espn_ok', True) and prev.get('s') not in (None, 'nomatch'):
-            err.append('fixture source (ESPN) failed and a player lost his match: run status_prep again')
+        if w['next'] == '-' and not work.get('espn_ok', True) and prev.get('next') not in (None, '-'):
+            w = dict(w, next=prev['next'], m=prev.get('m', '-'), comp=prev.get('comp', '-'))   # fixture source down: keep what we had
         if w['next'] == '-':
             if e['s'] not in BAD:
                 e.update(s='nomatch', p='no', ret='-', c='no match in the next 10 days', src='-')
