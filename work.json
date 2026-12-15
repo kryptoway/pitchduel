@@ -1,19 +1,10 @@
 {
- "generated": "2026-12-15T15:32+01:00",
+ "generated": "2026-12-15T18:53+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "ATM",
-  "BAR",
-  "BET",
-  "BOU",
-  "CRY",
-  "LIV",
-  "MCI",
-  "NAP"
- ],
- "n_check": 41,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -27,11 +18,10 @@
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "3": {
    "n": "Aina|NFO",
@@ -79,9 +69,9 @@
     "src": "https://www.livescore.com/en/news/football/team/real-madrid/daily/monday-real-madrid-daily-news-20261214/",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "6": {
@@ -96,11 +86,10 @@
     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "7": {
    "n": "Alvarez|ATM",
@@ -114,11 +103,10 @@
     "src": "https://www.futbolfantasy.com/laliga/equipos/atletico",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Arosa v Atlético Madrid",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 16:15",
+   "m": "CEV v Atletico Madrid",
+   "comp": "La Liga",
+   "check": false
   },
   "8": {
    "n": "Amir Rrahmani|NAP",
@@ -132,11 +120,10 @@
     "src": "https://www.mondonapoli.it/squadra/infortunati/2026/12/14/beukema-infortunio-napoli-milan-badiashile-2/",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Napoli v Fiorentina",
-   "comp": "Coppa Italia",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 20:45",
+   "m": "ATA v Napoli",
+   "comp": "Serie A",
+   "check": false
   },
   "9": {
    "n": "Anderson|MCI",
@@ -150,11 +137,10 @@
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "10": {
    "n": "Antony|BET",
@@ -168,11 +154,10 @@
     "src": "https://www.eldesmarque.com/futbol/copa-del-rey/20261214/bajas-confirmadas-zamora-betis-copa-rey-lesionados-dudas_18_020956980.html",
     "next": "2026-12-21 21:00"
    },
-   "next": "2026-12-15 19:00",
-   "m": "Zamora CF v Real Betis",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 3 h"
+   "next": "2026-12-21 21:00",
+   "m": "Athletic Club v Real Betis",
+   "comp": "La Liga",
+   "check": false
   },
   "11": {
    "n": "Barella|INT",
@@ -187,7 +172,7 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Internazionale",
+   "m": "LEC v Inter",
    "comp": "Serie A",
    "check": false
   },
@@ -204,7 +189,7 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Internazionale",
+   "m": "LEC v Inter",
    "comp": "Serie A",
    "check": false
   },
@@ -220,9 +205,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "14": {
@@ -238,7 +223,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "RB Leipzig v Borussia Dortmund",
+   "m": "RBL v Borussia Dortmund",
    "comp": "Bundesliga",
    "check": false
   },
@@ -289,7 +274,7 @@
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
-   "m": "Chelsea v Aston Villa",
+   "m": "Chelsea v AVL",
    "comp": "Premier League",
    "check": false
   },
@@ -306,7 +291,7 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Internazionale",
+   "m": "LEC v Inter",
    "comp": "Serie A",
    "check": false
   },
@@ -322,9 +307,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "20": {
@@ -339,11 +324,10 @@
     "src": "https://britbrief.co.uk/sports/football/maresca-confirms-foden-will-play-vs-bradford-in-carabao-cup.html",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "21": {
    "n": "Chevalier|PSG",
@@ -374,9 +358,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "23": {
@@ -391,11 +375,10 @@
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "24": {
    "n": "Cucurella|RMD",
@@ -409,9 +392,9 @@
     "src": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-real-avila_611121.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "25": {
@@ -426,11 +409,10 @@
     "src": "https://www.sportintvoggi.it/calcio/de-bruyne-infortunio-napoli-milan-caviglia-rabbia-arbitro-dubbio-coppa-italia/13/12/2026/",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Napoli v Fiorentina",
-   "comp": "Coppa Italia",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 20:45",
+   "m": "ATA v Napoli",
+   "comp": "Serie A",
+   "check": false
   },
   "26": {
    "n": "Dean Henderson|CRY",
@@ -444,11 +426,10 @@
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-16 20:30",
-   "m": "Crystal Palace v Sunderland",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 15:00",
+   "m": "SUN v Crystal Palace",
+   "comp": "Premier League",
+   "check": false
   },
   "27": {
    "n": "Dembélé|PSG",
@@ -479,11 +460,10 @@
     "src": "https://footyaccumulators.com/predictions/english-league-cup/liverpool-vs-bournemouth-preview-prediction-and-betting-tips",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 16:00",
+   "m": "Bournemouth v COV",
+   "comp": "Premier League",
+   "check": false
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -497,11 +477,10 @@
     "src": "https://www.mondonapoli.it/squadra/infortunati/2026/12/14/beukema-infortunio-napoli-milan-badiashile-2/",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Napoli v Fiorentina",
-   "comp": "Coppa Italia",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 20:45",
+   "m": "ATA v Napoli",
+   "comp": "Serie A",
+   "check": false
   },
   "30": {
    "n": "Diallo|MUN",
@@ -533,7 +512,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -549,11 +528,10 @@
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "33": {
    "n": "Donnarumma|MCI",
@@ -567,11 +545,10 @@
     "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "34": {
    "n": "Doué|PSG",
@@ -602,9 +579,9 @@
     "src": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-real-avila_611121.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "36": {
@@ -619,9 +596,9 @@
     "src": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-real-avila_611121.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "37": {
@@ -636,11 +613,10 @@
     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "38": {
    "n": "Eze|ARS",
@@ -671,11 +647,10 @@
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "40": {
    "n": "Flekken|B04",
@@ -706,11 +681,10 @@
     "src": "https://britbrief.co.uk/sports/football/maresca-confirms-foden-will-play-vs-bradford-in-carabao-cup.html",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "42": {
    "n": "Gabriel Magalhães|ARS",
@@ -759,7 +733,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -775,11 +749,10 @@
     "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "46": {
    "n": "Grimaldo|ATM",
@@ -793,11 +766,10 @@
     "src": "https://www.futbolfantasy.com/laliga/noticias/157332-grimaldo-acaba-el-partido-ante-el-valencia-con-dudas-sobre-su-estado-fisico",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Arosa v Atlético Madrid",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 16:15",
+   "m": "CEV v Atletico Madrid",
+   "comp": "La Liga",
+   "check": false
   },
   "47": {
    "n": "Guéhi|MCI",
@@ -811,11 +783,10 @@
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "48": {
    "n": "Guirassy|BVB",
@@ -830,7 +801,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "RB Leipzig v Borussia Dortmund",
+   "m": "RBL v Borussia Dortmund",
    "comp": "Bundesliga",
    "check": false
   },
@@ -846,9 +817,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "50": {
@@ -863,11 +834,10 @@
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "51": {
    "n": "Gyökeres|ARS",
@@ -898,11 +868,10 @@
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "53": {
    "n": "Hakimi|PSG",
@@ -950,11 +919,10 @@
     "src": "https://news.fantapazz.com/napoli-allegri-de-bruyne-richiamo-hojlund/",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Napoli v Fiorentina",
-   "comp": "Coppa Italia",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 20:45",
+   "m": "ATA v Napoli",
+   "comp": "Serie A",
+   "check": false
   },
   "56": {
    "n": "Huijsen|RMD",
@@ -968,9 +936,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "57": {
@@ -985,11 +953,10 @@
     "src": "https://sports.yahoo.com/soccer/articles/andoni-iraola-haven-t-made-102744754.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "58": {
    "n": "Joan García|BAR",
@@ -1003,11 +970,10 @@
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "59": {
    "n": "João Neves|PSG",
@@ -1039,7 +1005,7 @@
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
-   "m": "Chelsea v Aston Villa",
+   "m": "Chelsea v AVL",
    "comp": "Premier League",
    "check": false
   },
@@ -1055,11 +1021,10 @@
     "src": "https://www.elgoldigital.com/futbol/atletico-de-madrid/declaraciones-simeone-atletico-valencia-calma-ocho-goles",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Arosa v Atlético Madrid",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 16:15",
+   "m": "CEV v Atletico Madrid",
+   "comp": "La Liga",
+   "check": false
   },
   "62": {
    "n": "Jurriën Timber|ARS",
@@ -1091,7 +1056,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1107,11 +1072,10 @@
     "src": "https://www.nbcsports.com/soccer/live/liverpool-vs-leeds-live-updates-score-goals-highlights-stats-2026-december-12",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "65": {
    "n": "Kimmich|FCB",
@@ -1126,7 +1090,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1143,7 +1107,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "RB Leipzig v Borussia Dortmund",
+   "m": "RBL v Borussia Dortmund",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1176,11 +1140,10 @@
     "src": "https://www.madrid-barcelona.com/articulo/fc-barcelona/alineacion-probable-fc-barcelona-zaragoza-copa-rey/20261214090000038747.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "69": {
    "n": "Kudus|TOT",
@@ -1195,7 +1158,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham Hotspur",
+   "m": "Liverpool v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1228,11 +1191,10 @@
     "src": "https://www.beinsports.com/en-us/soccer/la-liga/articles/lamine-yamal-and-pedri-edge-closer-to-return-2026-12-13",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "72": {
    "n": "Lautaro Martínez|INT",
@@ -1247,7 +1209,7 @@
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
-   "m": "Lecce v Internazionale",
+   "m": "LEC v Inter",
    "comp": "Serie A",
    "check": false
   },
@@ -1263,11 +1225,10 @@
     "src": "https://www.elgoldigital.com/futbol/atletico-de-madrid/declaraciones-simeone-atletico-valencia-calma-ocho-goles",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Arosa v Atlético Madrid",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 16:15",
+   "m": "CEV v Atletico Madrid",
+   "comp": "La Liga",
+   "check": false
   },
   "74": {
    "n": "Locatelli|JUV",
@@ -1282,7 +1243,7 @@
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
-   "m": "AS Roma v Juventus",
+   "m": "As Roma v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -1299,7 +1260,7 @@
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
-   "m": "AC Milan v Como",
+   "m": "Ac Milan v Como",
    "comp": "Serie A",
    "check": false
   },
@@ -1316,7 +1277,7 @@
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
-   "m": "Chelsea v Aston Villa",
+   "m": "Chelsea v AVL",
    "comp": "Premier League",
    "check": false
   },
@@ -1349,9 +1310,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "79": {
@@ -1383,11 +1344,10 @@
     "src": "https://www.mondonapoli.it/squadra/infortunati/2026/12/14/beukema-infortunio-napoli-milan-badiashile-2/",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Napoli v Fiorentina",
-   "comp": "Coppa Italia",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 20:45",
+   "m": "ATA v Napoli",
+   "comp": "Serie A",
+   "check": false
   },
   "81": {
    "n": "Mittelstädt|STU",
@@ -1402,7 +1362,7 @@
     "next": "2026-12-20 15:30"
    },
    "next": "2026-12-20 15:30",
-   "m": "SC Freiburg v VfB Stuttgart",
+   "m": "SCF v Vfb Stuttgart",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1419,7 +1379,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1436,7 +1396,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "RB Leipzig v Borussia Dortmund",
+   "m": "RBL v Borussia Dortmund",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1469,11 +1429,10 @@
     "src": "https://www.elgoldigital.com/futbol/atletico-de-madrid/declaraciones-simeone-atletico-valencia-calma-ocho-goles",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Arosa v Atlético Madrid",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 16:15",
+   "m": "CEV v Atletico Madrid",
+   "comp": "La Liga",
+   "check": false
   },
   "86": {
    "n": "Ødegaard|ARS",
@@ -1505,7 +1464,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1521,11 +1480,10 @@
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "89": {
    "n": "Omar Marmoush|TOT",
@@ -1540,7 +1498,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham Hotspur",
+   "m": "Liverpool v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1557,7 +1515,7 @@
     "next": "2026-12-20 15:00"
    },
    "next": "2026-12-20 15:00",
-   "m": "Brighton & Hove Albion v Ipswich Town",
+   "m": "BHA v Ipswich",
    "comp": "Premier League",
    "check": false
   },
@@ -1574,7 +1532,7 @@
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
-   "m": "Chelsea v Aston Villa",
+   "m": "Chelsea v AVL",
    "comp": "Premier League",
    "check": false
   },
@@ -1591,7 +1549,7 @@
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
-   "m": "AC Milan v Como",
+   "m": "Ac Milan v Como",
    "comp": "Serie A",
    "check": false
   },
@@ -1607,11 +1565,10 @@
     "src": "https://www.beinsports.com/en-us/soccer/la-liga/articles/lamine-yamal-and-pedri-edge-closer-to-return-2026-12-13",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "94": {
    "n": "Pedro Neto|CHE",
@@ -1626,7 +1583,7 @@
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
-   "m": "Chelsea v Aston Villa",
+   "m": "Chelsea v AVL",
    "comp": "Premier League",
    "check": false
   },
@@ -1642,9 +1599,9 @@
     "src": "https://footyaccumulators.com/predictions/english-league-cup/fleetwood-town-vs-everton-preview-prediction-and-betting-tips",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Fleetwood Town v Everton",
-   "comp": "EFL Cup",
+   "next": "2026-12-20 15:00",
+   "m": "Nottingham Forest v Everton",
+   "comp": "Premier League",
    "check": false
   },
   "96": {
@@ -1660,7 +1617,7 @@
     "next": "2026-12-19 13:30"
    },
    "next": "2026-12-19 13:30",
-   "m": "Brentford v Newcastle United",
+   "m": "BRE v Newcastle",
    "comp": "Premier League",
    "check": false
   },
@@ -1677,7 +1634,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham Hotspur",
+   "m": "Liverpool v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1694,7 +1651,7 @@
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
-   "m": "AC Milan v Como",
+   "m": "Ac Milan v Como",
    "comp": "Serie A",
    "check": false
   },
@@ -1727,11 +1684,10 @@
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "101": {
    "n": "Rashford|MUN",
@@ -1797,7 +1753,7 @@
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
-   "m": "Leeds United v Fulham",
+   "m": "Leeds v FUL",
    "comp": "Premier League",
    "check": false
   },
@@ -1813,11 +1769,10 @@
     "src": "https://www.madrid-barcelona.com/articulo/fc-barcelona/alineacion-probable-fc-barcelona-zaragoza-copa-rey/20261214090000038747.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Real Zaragoza v Barcelona",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 21:00",
+   "m": "Barcelona v RSO",
+   "comp": "La Liga",
+   "check": false
   },
   "106": {
    "n": "Romero|ATM",
@@ -1831,11 +1786,10 @@
     "src": "https://www.starnewskorea.com/en/sports/2026/12/14/2026121322205040176",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Arosa v Atlético Madrid",
-   "comp": "Copa del Rey",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-20 16:15",
+   "m": "CEV v Atletico Madrid",
+   "comp": "La Liga",
+   "check": false
   },
   "107": {
    "n": "Rúben Dias|MCI",
@@ -1849,11 +1803,10 @@
     "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "108": {
    "n": "Ruiz|PSG",
@@ -1884,11 +1837,10 @@
     "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
     "next": "2026-12-19 16:00"
    },
-   "next": "2026-12-15 21:00",
-   "m": "Manchester City v Bradford City",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 5 h"
+   "next": "2026-12-19 16:00",
+   "m": "Manchester City v HUL",
+   "comp": "Premier League",
+   "check": false
   },
   "110": {
    "n": "Saka|ARS",
@@ -1937,7 +1889,7 @@
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
-   "m": "AC Milan v Como",
+   "m": "Ac Milan v Como",
    "comp": "Serie A",
    "check": false
   },
@@ -1954,7 +1906,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "RB Leipzig v Borussia Dortmund",
+   "m": "RBL v Borussia Dortmund",
    "comp": "Bundesliga",
    "check": false
   },
@@ -1988,7 +1940,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham Hotspur",
+   "m": "Liverpool v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -2004,9 +1956,9 @@
     "src": "https://www.infobae.com/america/agencias/2026/12/13/1-1-un-gol-en-propia-puerta-de-villares-da-un-punto-al-athletic-en-riazor/",
     "next": "2026-12-21 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Granada v Athletic Club",
-   "comp": "Copa del Rey",
+   "next": "2026-12-21 21:00",
+   "m": "Athletic Club v Real Betis",
+   "comp": "La Liga",
    "check": false
   },
   "117": {
@@ -2022,7 +1974,7 @@
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
-   "m": "AS Roma v Juventus",
+   "m": "As Roma v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -2039,7 +1991,7 @@
     "next": "2026-12-20 15:30"
    },
    "next": "2026-12-20 15:30",
-   "m": "SC Freiburg v VfB Stuttgart",
+   "m": "SCF v Vfb Stuttgart",
    "comp": "Bundesliga",
    "check": false
   },
@@ -2056,7 +2008,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "RB Leipzig v Borussia Dortmund",
+   "m": "RBL v Borussia Dortmund",
    "comp": "Bundesliga",
    "check": false
   },
@@ -2073,7 +2025,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -2124,7 +2076,7 @@
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham Hotspur",
+   "m": "Liverpool v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -2141,7 +2093,7 @@
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
-   "m": "Leeds United v Fulham",
+   "m": "Leeds v FUL",
    "comp": "Premier League",
    "check": false
   },
@@ -2158,7 +2110,7 @@
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
-   "m": "Bayern Munich v Werder Bremen",
+   "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
    "check": false
   },
@@ -2174,9 +2126,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "127": {
@@ -2191,11 +2143,10 @@
     "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "128": {
    "n": "Vicario|JUV",
@@ -2210,7 +2161,7 @@
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
-   "m": "AS Roma v Juventus",
+   "m": "As Roma v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -2226,9 +2177,9 @@
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-17 21:00",
-   "m": "Real Ávila v Real Madrid",
-   "comp": "Copa del Rey",
+   "next": "2026-12-20 21:00",
+   "m": "DEP v Real Madrid",
+   "comp": "La Liga",
    "check": false
   },
   "130": {
@@ -2260,11 +2211,10 @@
     "src": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-16 21:00",
-   "m": "Liverpool v AFC Bournemouth",
-   "comp": "EFL Cup",
-   "check": true,
-   "why": "plays in 29 h"
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham",
+   "comp": "Premier League",
+   "check": false
   },
   "132": {
    "n": "Woltemade|JUV",
@@ -2279,7 +2229,7 @@
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
-   "m": "AS Roma v Juventus",
+   "m": "As Roma v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -2296,7 +2246,7 @@
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
-   "m": "AS Roma v Juventus",
+   "m": "As Roma v Juventus",
    "comp": "Serie A",
    "check": false
   },
