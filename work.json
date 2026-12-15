@@ -1,17 +1,19 @@
 {
- "generated": "2026-12-14T12:25+01:00",
+ "generated": "2026-12-15T11:39+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
  "teams": [
+  "ATM",
   "BAR",
   "BET",
-  "JUV",
+  "BOU",
+  "CRY",
   "LIV",
   "MCI",
-  "TOT"
+  "NAP"
  ],
- "n_check": 32,
+ "n_check": 41,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -23,13 +25,13 @@
     "ret": "-",
     "c": "No injury reported and in the predicted cup XIs.",
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "3": {
    "n": "Aina|NFO",
@@ -41,7 +43,7 @@
     "ret": "-",
     "c": "Unused substitute at Sunderland; no injury reported.",
     "src": "https://www.espn.co.uk/football/match/_/gameId/401878741/nottingham-forest-sunderland",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-20 15:00"
    },
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
@@ -75,7 +77,7 @@
     "ret": "-",
     "c": "Unused v Osasuna and behind others in La Liga; cup rotation may give him minutes. Squad not out.",
     "src": "https://www.livescore.com/en/news/football/team/real-madrid/daily/monday-real-madrid-daily-news-20261214/",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -90,15 +92,15 @@
     "s": "unclear",
     "p": "50-50",
     "ret": "-",
-    "c": "Fit; cup goalkeeper not confirmed, Mamardashvili started the previous EFL Cup tie.",
+    "c": "Fit; cup goalkeeper not confirmed, Mamardashvili started the previous EFL Cup tie; sources unreachable today",
     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
    "check": true,
-   "why": "back from no match / unclear"
+   "why": "plays in 33 h"
   },
   "7": {
    "n": "Alvarez|ATM",
@@ -110,12 +112,13 @@
     "ret": "no date",
     "c": "Foot knock kept him out against Valencia; doubtful, with no return date.",
     "src": "https://www.futbolfantasy.com/laliga/equipos/atletico",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 16:15"
    },
    "next": "2026-12-16 21:00",
    "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "8": {
    "n": "Amir Rrahmani|NAP",
@@ -127,12 +130,13 @@
     "ret": "-",
     "c": "Played v Milan and no injury reported; a likely starter with Beukema doubtful.",
     "src": "https://www.mondonapoli.it/squadra/infortunati/2026/12/14/beukema-infortunio-napoli-milan-badiashile-2/",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 20:45"
    },
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "9": {
    "n": "Anderson|MCI",
@@ -144,13 +148,13 @@
     "ret": "-",
     "c": "No injury reported; previews expect him to be rested for the cup tie.",
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "10": {
    "n": "Antony|BET",
@@ -162,13 +166,13 @@
     "ret": "January 2027 (no exact date)",
     "c": "Right hamstring injury; out for the rest of 2026.",
     "src": "https://www.eldesmarque.com/futbol/copa-del-rey/20261214/bajas-confirmadas-zamora-betis-copa-rey-lesionados-dudas_18_020956980.html",
-    "next": "2026-12-15 19:00"
+    "next": "2026-12-21 21:00"
    },
    "next": "2026-12-15 19:00",
    "m": "Zamora CF v Real Betis",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 31 h"
+   "why": "plays in 7 h"
   },
   "11": {
    "n": "Barella|INT",
@@ -214,7 +218,7 @@
     "ret": "-",
     "c": "Healthy, but started v Osasuna and cup rotation is expected; squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -316,7 +320,7 @@
     "ret": "-",
     "c": "Started v Osasuna; cup line-up not known and Cucurella is fresh after resting.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -333,13 +337,13 @@
     "ret": "-",
     "c": "Maresca calls the tie a chance for him; in all predicted XIs checked.",
     "src": "https://britbrief.co.uk/sports/football/maresca-confirms-foden-will-play-vs-bradford-in-carabao-cup.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "21": {
    "n": "Chevalier|PSG",
@@ -368,7 +372,7 @@
     "ret": "-",
     "c": "Healthy, but cup rotation could hand Lunin the gloves; squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -385,13 +389,13 @@
     "ret": "-",
     "c": "May be rested for workload, though some predicted line-ups start him; sources conflict.",
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "24": {
    "n": "Cucurella|RMD",
@@ -403,7 +407,7 @@
     "ret": "-",
     "c": "Rested v Osasuna and no injury reported; squad not yet named.",
     "src": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-real-avila_611121.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -420,12 +424,13 @@
     "ret": "no date",
     "c": "Ankle knock v Milan, no diagnosis yet; in serious doubt for the Fiorentina cup tie.",
     "src": "https://www.sportintvoggi.it/calcio/de-bruyne-infortunio-napoli-milan-caviglia-rabbia-arbitro-dubbio-coppa-italia/13/12/2026/",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 20:45"
    },
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "26": {
    "n": "Dean Henderson|CRY",
@@ -437,12 +442,13 @@
     "ret": "-",
     "c": "Fit and starred v United; expected in goal, though cup rotation is possible.",
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
-    "next": "2026-12-16 20:30"
+    "next": "2026-12-20 15:00"
    },
    "next": "2026-12-16 20:30",
    "m": "Crystal Palace v Sunderland",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "27": {
    "n": "Dembélé|PSG",
@@ -471,12 +477,13 @@
     "ret": "-",
     "c": "Cup/Europe keeper: started v Plzen and predicted to start at Anfield.",
     "src": "https://footyaccumulators.com/predictions/english-league-cup/liverpool-vs-bournemouth-preview-prediction-and-betting-tips",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -488,12 +495,13 @@
     "ret": "-",
     "c": "Played v Milan and no injury reported; minor midweek cup rotation risk.",
     "src": "https://www.mondonapoli.it/squadra/infortunati/2026/12/14/beukema-infortunio-napoli-milan-badiashile-2/",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 20:45"
    },
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "30": {
    "n": "Diallo|MUN",
@@ -539,13 +547,13 @@
     "ret": "-",
     "c": "No injury reported; predicted among the substitutes.",
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "33": {
    "n": "Donnarumma|MCI",
@@ -557,13 +565,13 @@
     "ret": "-",
     "c": "Previews expect Rulli to start in goal in the cup.",
     "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "34": {
    "n": "Doué|PSG",
@@ -573,8 +581,8 @@
     "s": "injured",
     "p": "no",
     "ret": "no date",
-    "c": "ACL rehab; travelled to Doha for treatment only. Sources conflict.",
-    "src": "https://iol.co.za/sport/soccer/2026-12-14-the-two-psg-stars-ruled-out-of-mamelodi-sundowns-clash/",
+    "c": "Long-term knee injury; travelled to Doha for care only, not expected to play.",
+    "src": "https://africasoccer.com/psg-sundowns-final-squad/",
     "next": "2026-12-16 17:00"
    },
    "next": "2026-12-19 21:00",
@@ -592,7 +600,7 @@
     "ret": "-",
     "c": "Did not start v Osasuna; no injury or suspension reported. Squad not yet named.",
     "src": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-real-avila_611121.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -609,7 +617,7 @@
     "ret": "-",
     "c": "Did not start v Osasuna; no injury reported and cup rotation may suit him. Squad not yet named.",
     "src": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-real-avila_611121.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -626,12 +634,13 @@
     "ret": "Crystal Palace 16 Jan 2027",
     "c": "Achilles rehab; January return expected.",
     "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "38": {
    "n": "Eze|ARS",
@@ -660,13 +669,13 @@
     "ret": "-",
     "c": "No injury reported; likely rested, predicted among the substitutes.",
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "40": {
    "n": "Flekken|B04",
@@ -695,13 +704,13 @@
     "ret": "-",
     "c": "Maresca confirmed he will play against Bradford.",
     "src": "https://britbrief.co.uk/sports/football/maresca-confirms-foden-will-play-vs-bradford-in-carabao-cup.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "42": {
    "n": "Gabriel Magalhães|ARS",
@@ -730,7 +739,7 @@
     "ret": "-",
     "c": "Started at Sunderland; no injury reported.",
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-20 15:00"
    },
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
@@ -764,12 +773,13 @@
     "ret": "no date",
     "c": "Heel injury not improving and training stopped; one source sees 26 Dec (sources conflict).",
     "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "46": {
    "n": "Grimaldo|ATM",
@@ -781,12 +791,13 @@
     "ret": "-",
     "c": "Finished the Valencia game with muscle fatigue and is expected to be rested.",
     "src": "https://www.futbolfantasy.com/laliga/noticias/157332-grimaldo-acaba-el-partido-ante-el-valencia-con-dudas-sobre-su-estado-fisico",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 16:15"
    },
    "next": "2026-12-16 21:00",
    "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "47": {
    "n": "Guéhi|MCI",
@@ -798,13 +809,13 @@
     "ret": "-",
     "c": "No injury reported, but left out of the predicted XIs; rotation expected.",
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "48": {
    "n": "Guirassy|BVB",
@@ -833,7 +844,7 @@
     "ret": "-",
     "c": "Healthy, but started v Osasuna and cup rotation is expected; squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -848,15 +859,15 @@
     "s": "unclear",
     "p": "50-50",
     "ret": "-",
-    "c": "No injury reported; previews split between starting him and the bench.",
+    "c": "No injury reported; previews split between starting him and the bench; sources unreachable today",
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "51": {
    "n": "Gyökeres|ARS",
@@ -885,13 +896,13 @@
     "ret": "-",
     "c": "Likely rested; predicted XIs put Samba up front.",
     "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "53": {
    "n": "Hakimi|PSG",
@@ -937,12 +948,13 @@
     "ret": "-",
     "c": "Played v Milan and no injury reported; minor midweek cup rotation risk.",
     "src": "https://news.fantapazz.com/napoli-allegri-de-bruyne-richiamo-hojlund/",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 20:45"
    },
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "56": {
    "n": "Huijsen|RMD",
@@ -954,7 +966,7 @@
     "ret": "-",
     "c": "Healthy, but started v Osasuna and cup rotation is possible; squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -969,15 +981,15 @@
     "s": "unclear",
     "p": "50-50",
     "ret": "-",
-    "c": "No injury, but Iraola says he cannot be fresh playing every three days; rest possible.",
+    "c": "No injury, but Iraola says he cannot be fresh playing every three days; rest possible; sources unreachable today",
     "src": "https://sports.yahoo.com/soccer/articles/andoni-iraola-haven-t-made-102744754.html",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
    "check": true,
-   "why": "back from no match / unclear"
+   "why": "plays in 33 h"
   },
   "58": {
    "n": "Joan García|BAR",
@@ -989,13 +1001,13 @@
     "ret": "-",
     "c": "Predicted line-ups rest him, with Szczesny or Livakovic in goal; not yet confirmed.",
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "59": {
    "n": "João Neves|PSG",
@@ -1041,12 +1053,13 @@
     "ret": "-",
     "c": "No injury reported; some cup rotation possible.",
     "src": "https://www.elgoldigital.com/futbol/atletico-de-madrid/declaraciones-simeone-atletico-valencia-calma-ocho-goles",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 16:15"
    },
    "next": "2026-12-16 21:00",
    "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "62": {
    "n": "Jurriën Timber|ARS",
@@ -1092,12 +1105,13 @@
     "ret": "-",
     "c": "Started against Leeds with no reported problem; cup rotation is possible.",
     "src": "https://www.nbcsports.com/soccer/live/liverpool-vs-leeds-live-updates-score-goals-highlights-stats-2026-december-12",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "65": {
    "n": "Kimmich|FCB",
@@ -1160,13 +1174,13 @@
     "ret": "-",
     "c": "Fit, but left out of most predicted cup XIs; squad not yet announced.",
     "src": "https://www.madrid-barcelona.com/articulo/fc-barcelona/alineacion-probable-fc-barcelona-zaragoza-copa-rey/20261214090000038747.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "69": {
    "n": "Kudus|TOT",
@@ -1178,13 +1192,12 @@
     "ret": "-",
     "c": "In predicted XIs for tonight; no injury flag.",
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
-    "next": "2026-12-14 21:00"
+    "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-14 21:00",
-   "m": "Hull City v Tottenham Hotspur",
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham Hotspur",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 9 h"
+   "check": false
   },
   "70": {
    "n": "Kvaratskhelia|PSG",
@@ -1194,8 +1207,8 @@
     "s": "injured",
     "p": "no",
     "ret": "no date",
-    "c": "ACL rehab; travelled to Doha for treatment only. Sources conflict.",
-    "src": "https://iol.co.za/sport/soccer/2026-12-14-the-two-psg-stars-ruled-out-of-mamelodi-sundowns-clash/",
+    "c": "Long-term knee injury; travelled to Doha for care only, not expected to play.",
+    "src": "https://africasoccer.com/psg-sundowns-final-squad/",
     "next": "2026-12-16 17:00"
    },
    "next": "2026-12-19 21:00",
@@ -1213,13 +1226,13 @@
     "ret": "Espanyol 2 Jan 2027",
     "c": "Right hamstring injury; only doing individual training.",
     "src": "https://www.beinsports.com/en-us/soccer/la-liga/articles/lamine-yamal-and-pedri-edge-closer-to-return-2026-12-13",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "72": {
    "n": "Lautaro Martínez|INT",
@@ -1248,12 +1261,13 @@
     "ret": "-",
     "c": "Came off the bench against Valencia; Simeone wants minutes for less-used players.",
     "src": "https://www.elgoldigital.com/futbol/atletico-de-madrid/declaraciones-simeone-atletico-valencia-calma-ocho-goles",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 16:15"
    },
    "next": "2026-12-16 21:00",
    "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "74": {
    "n": "Locatelli|JUV",
@@ -1265,13 +1279,12 @@
     "ret": "March-April 2027 (estimate)",
     "c": "Right knee meniscus injury; out v Monza.",
     "src": "https://www.fantamaster.it/infortunati-16-giornata-serie-a-le-novita-su-beukema-raspadori-davis-diouf-neres-wesley-mancini-mina-e-goncalves/",
-    "next": "2026-12-14 20:45"
+    "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-14 20:45",
-   "m": "Juventus v Monza",
+   "next": "2026-12-19 20:45",
+   "m": "AS Roma v Juventus",
    "comp": "Serie A",
-   "check": true,
-   "why": "plays in 8 h"
+   "check": false
   },
   "75": {
    "n": "Maignan|ACM",
@@ -1334,7 +1347,7 @@
     "ret": "-",
     "c": "Healthy, but started v Osasuna and cup rotation is expected; squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -1368,12 +1381,13 @@
     "ret": "-",
     "c": "Scored v Milan and no injury reported; minor midweek cup rotation risk.",
     "src": "https://www.mondonapoli.it/squadra/infortunati/2026/12/14/beukema-infortunio-napoli-milan-badiashile-2/",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 20:45"
    },
    "next": "2026-12-16 21:00",
    "m": "Napoli v Fiorentina",
    "comp": "Coppa Italia",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "81": {
    "n": "Mittelstädt|STU",
@@ -1453,12 +1467,13 @@
     "ret": "-",
     "c": "Cup rotation possible in goal; no goalkeeper announced yet.",
     "src": "https://www.elgoldigital.com/futbol/atletico-de-madrid/declaraciones-simeone-atletico-valencia-calma-ocho-goles",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 16:15"
    },
    "next": "2026-12-16 21:00",
    "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "86": {
    "n": "Ødegaard|ARS",
@@ -1504,13 +1519,13 @@
     "ret": "-",
     "c": "Predicted to start on the bench as Flick rotates.",
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "89": {
    "n": "Omar Marmoush|TOT",
@@ -1522,13 +1537,12 @@
     "ret": "-",
     "c": "Fit; predicted XIs for tonight start Solanke up front instead.",
     "src": "https://lastwordonsports.com/football/2026/12/14/hull-vs-tottenham-predicted-lineups/",
-    "next": "2026-12-14 21:00"
+    "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-14 21:00",
-   "m": "Hull City v Tottenham Hotspur",
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham Hotspur",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 9 h"
+   "check": false
   },
   "90": {
    "n": "Palacios|IPS",
@@ -1591,13 +1605,13 @@
     "ret": "Real Sociedad 19 Dec (unconfirmed)",
     "c": "Adductor injury; only individual training so far, misses the cup tie.",
     "src": "https://www.beinsports.com/en-us/soccer/la-liga/articles/lamine-yamal-and-pedri-edge-closer-to-return-2026-12-13",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "94": {
    "n": "Pedro Neto|CHE",
@@ -1626,7 +1640,7 @@
     "ret": "-",
     "c": "Started at Brighton; predicted to keep goal at Fleetwood, cup rotation possible.",
     "src": "https://footyaccumulators.com/predictions/english-league-cup/fleetwood-town-vs-everton-preview-prediction-and-betting-tips",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 15:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Fleetwood Town v Everton",
@@ -1660,13 +1674,12 @@
     "ret": "-",
     "c": "In predicted XIs for tonight; no injury flag.",
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
-    "next": "2026-12-14 21:00"
+    "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-14 21:00",
-   "m": "Hull City v Tottenham Hotspur",
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham Hotspur",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 9 h"
+   "check": false
   },
   "98": {
    "n": "Pulisic|ACM",
@@ -1712,13 +1725,13 @@
     "ret": "-",
     "c": "Most likely forward to be rested; could still come off the bench.",
     "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "101": {
    "n": "Rashford|MUN",
@@ -1798,13 +1811,13 @@
     "ret": "-",
     "c": "Load being managed; expected to start on the bench or be rested.",
     "src": "https://www.madrid-barcelona.com/articulo/fc-barcelona/alineacion-probable-fc-barcelona-zaragoza-copa-rey/20261214090000038747.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 21:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Real Zaragoza v Barcelona",
    "comp": "Copa del Rey",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "106": {
    "n": "Romero|ATM",
@@ -1816,12 +1829,13 @@
     "ret": "-",
     "c": "Just back from a two-month layoff and subbed on 55 minutes; may be managed.",
     "src": "https://www.starnewskorea.com/en/sports/2026/12/14/2026121322205040176",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-20 16:15"
    },
    "next": "2026-12-16 21:00",
    "m": "Arosa v Atlético Madrid",
    "comp": "Copa del Rey",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "107": {
    "n": "Rúben Dias|MCI",
@@ -1833,13 +1847,13 @@
     "ret": "-",
     "c": "In all predicted XIs checked; no injury reported.",
     "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "108": {
    "n": "Ruiz|PSG",
@@ -1868,13 +1882,13 @@
     "ret": "-",
     "c": "Predicted to start in goal by the previews checked.",
     "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
-    "next": "2026-12-15 21:00"
+    "next": "2026-12-19 16:00"
    },
    "next": "2026-12-15 21:00",
    "m": "Manchester City v Bradford City",
    "comp": "EFL Cup",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 9 h"
   },
   "110": {
    "n": "Saka|ARS",
@@ -1954,7 +1968,7 @@
     "ret": "-",
     "c": "Started at Sunderland; no injury reported.",
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-20 15:00"
    },
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
@@ -1971,13 +1985,12 @@
     "ret": "no date (hoped Feb-Mar 2027)",
     "c": "Knee (ACL) rehab; not yet close to a return.",
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
-    "next": "2026-12-14 21:00"
+    "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-14 21:00",
-   "m": "Hull City v Tottenham Hotspur",
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham Hotspur",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 9 h"
+   "check": false
   },
   "116": {
    "n": "Simón|ATH",
@@ -1989,7 +2002,7 @@
     "ret": "-",
     "c": "Healthy, but cup goalkeeper not announced; Padilla may get the start.",
     "src": "https://www.infobae.com/america/agencias/2026/12/13/1-1-un-gol-en-propia-puerta-de-villares-da-un-punto-al-athletic-en-riazor/",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-21 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Granada v Athletic Club",
@@ -2108,13 +2121,12 @@
     "ret": "-",
     "c": "Missed Thursday training but listed as available; in predicted XIs.",
     "src": "https://lastwordonsports.com/football/2026/12/14/hull-vs-tottenham-predicted-lineups/",
-    "next": "2026-12-14 21:00"
+    "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-14 21:00",
-   "m": "Hull City v Tottenham Hotspur",
+   "next": "2026-12-19 18:30",
+   "m": "Liverpool v Tottenham Hotspur",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 9 h"
+   "check": false
   },
   "124": {
    "n": "Trafford|LEE",
@@ -2160,7 +2172,7 @@
     "ret": "-",
     "c": "Started v Osasuna after recent Achilles pain; cup rotation possible, squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -2177,12 +2189,13 @@
     "ret": "19 Dec v Tottenham (sources conflict)",
     "c": "Swollen knee; assessed day to day, Tottenham cited as potential return (sources conflict).",
     "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "128": {
    "n": "Vicario|JUV",
@@ -2194,13 +2207,12 @@
     "ret": "-",
     "c": "No concerns; starts in goal in today's probable line-ups.",
     "src": "https://www.dazn.com/it-IT/news/calcio/juventus-monza-2026-dove-vedere-diretta-streaming-stasera-formazioni/1wbozbctk74uxzzhkd88pbq5i",
-    "next": "2026-12-14 20:45"
+    "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-14 20:45",
-   "m": "Juventus v Monza",
+   "next": "2026-12-19 20:45",
+   "m": "AS Roma v Juventus",
    "comp": "Serie A",
-   "check": true,
-   "why": "plays in 8 h"
+   "check": false
   },
   "129": {
    "n": "Vinícius Júnior|RMD",
@@ -2212,7 +2224,7 @@
     "ret": "-",
     "c": "Healthy, but started v Osasuna and cup rotation is expected; squad not yet named.",
     "src": "https://www.vavel.com/es/futbol/2026/12/14/real-madrid/1283738-mourinho-exhibe-todo-su-arsenal.html",
-    "next": "2026-12-17 21:00"
+    "next": "2026-12-20 21:00"
    },
    "next": "2026-12-17 21:00",
    "m": "Real Ávila v Real Madrid",
@@ -2246,12 +2258,13 @@
     "ret": "-",
     "c": "No injury reported after Leeds; some cup rotation is possible.",
     "src": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
-    "next": "2026-12-16 21:00"
+    "next": "2026-12-19 18:30"
    },
    "next": "2026-12-16 21:00",
    "m": "Liverpool v AFC Bournemouth",
    "comp": "EFL Cup",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "132": {
    "n": "Woltemade|JUV",
@@ -2263,13 +2276,12 @@
     "ret": "-",
     "c": "No concerns; leads the attack in today's probable line-ups, Kolo Muani suspended.",
     "src": "https://www.dazn.com/it-IT/news/calcio/juventus-monza-2026-dove-vedere-diretta-streaming-stasera-formazioni/1wbozbctk74uxzzhkd88pbq5i",
-    "next": "2026-12-14 20:45"
+    "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-14 20:45",
-   "m": "Juventus v Monza",
+   "next": "2026-12-19 20:45",
+   "m": "AS Roma v Juventus",
    "comp": "Serie A",
-   "check": true,
-   "why": "plays in 8 h"
+   "check": false
   },
   "133": {
    "n": "Yildiz|JUV",
@@ -2281,13 +2293,12 @@
     "ret": "-",
     "c": "Back in training and reported in the squad; bench only, coming on not guaranteed; sources conflict.",
     "src": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153290838/juve_yildiz_convocato_finito_lincubo",
-    "next": "2026-12-14 20:45"
+    "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-14 20:45",
-   "m": "Juventus v Monza",
+   "next": "2026-12-19 20:45",
+   "m": "AS Roma v Juventus",
    "comp": "Serie A",
-   "check": true,
-   "why": "plays in 8 h"
+   "check": false
   },
   "134": {
    "n": "Yoro|MUN",
