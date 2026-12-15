@@ -26,7 +26,9 @@ ESPN_LEAGUES = {
     'eng.fa': 'FA Cup', 'eng.league_cup': 'EFL Cup', 'esp.copa_del_rey': 'Copa del Rey',
     'ger.dfb_pokal': 'DFB-Pokal', 'ita.coppa_italia': 'Coppa Italia', 'fra.coupe_de_france': 'Coupe de France'}
 COMP_FROM_FX = {'L': None}   # league rounds: competition is taken from the club's league below
-CLUB_LEAGUE = {}             # filled from ESPN results (club -> league name) for nicer labels
+LEAGUE_OF = {'Premier League': 'ARS BOU CHE CRY EVE IPS LEE LIV MCI MUN NEW NFO TOT', 'La Liga': 'ATH ATM BAR BET RMD',
+             'Bundesliga': 'B04 BVB FCB SGE STU', 'Serie A': 'ACM COM INT JUV NAP ROM', 'Ligue 1': 'OM PSG'}
+CLUB_LEAGUE = {c: lg for lg, cs in LEAGUE_OF.items() for c in cs.split()}   # ESPN results can refine it
 
 
 def load_dash():
@@ -88,7 +90,7 @@ def dash_fixtures(D, now):
                 continue
             h = m.get('h')
             me, opp = name_of(club, club), name_of(m.get('o'), m.get('o'))
-            comp = 'Champions League' if rnd.endswith('C') else None
+            comp = 'Champions League' if rnd.endswith('C') else (CLUB_LEAGUE.get(club) if rnd.endswith('L') else None)
             out.setdefault(club, []).append((ko, me if h else opp, opp if h else me, comp))
     return out
 
