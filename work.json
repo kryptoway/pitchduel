@@ -1,10 +1,17 @@
 {
- "generated": "2026-12-17T11:35+01:00",
+ "generated": "2026-12-17T17:03+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [],
- "n_check": 0,
+ "teams": [
+  "B04",
+  "BOU",
+  "LEE",
+  "MCI",
+  "NEW",
+  "SGE"
+ ],
+ "n_check": 20,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -140,7 +147,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "10": {
    "n": "Antony|BET",
@@ -259,7 +267,8 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "17": {
    "n": "Caicedo|CHE",
@@ -327,7 +336,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "21": {
    "n": "Chevalier|PSG",
@@ -463,7 +473,8 @@
    "next": "2026-12-19 16:00",
    "m": "Bournemouth v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -531,7 +542,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "33": {
    "n": "Donnarumma|MCI",
@@ -548,7 +560,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "34": {
    "n": "Doué|PSG",
@@ -650,7 +663,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "40": {
    "n": "Flekken|B04",
@@ -667,7 +681,8 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "41": {
    "n": "Foden|MCI",
@@ -684,7 +699,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "42": {
    "n": "Gabriel Magalhães|ARS",
@@ -786,7 +802,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "48": {
    "n": "Guirassy|BVB",
@@ -837,7 +854,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "51": {
    "n": "Gyökeres|ARS",
@@ -871,7 +889,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "53": {
    "n": "Hakimi|PSG",
@@ -1619,7 +1638,8 @@
    "next": "2026-12-19 13:30",
    "m": "BRE v Newcastle",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 44 h"
   },
   "97": {
    "n": "Porro|TOT",
@@ -1670,7 +1690,8 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "100": {
    "n": "Raphinha|BAR",
@@ -1755,7 +1776,8 @@
    "next": "2026-12-19 16:00",
    "m": "Leeds v FUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1806,7 +1828,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "108": {
    "n": "Ruiz|PSG",
@@ -1840,7 +1863,8 @@
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "110": {
    "n": "Saka|ARS",
@@ -2044,7 +2068,8 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "122": {
    "n": "Tillman|B04",
@@ -2061,7 +2086,8 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "123": {
    "n": "Tonali|TOT",
@@ -2095,7 +2121,8 @@
    "next": "2026-12-19 16:00",
    "m": "Leeds v FUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "125": {
    "n": "Upamecano|FCB",
