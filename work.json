@@ -1,12 +1,10 @@
 {
- "generated": "2026-12-16T20:38+01:00",
+ "generated": "2026-12-17T11:35+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "FCB"
- ],
- "n_check": 8,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -169,8 +167,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started v Torino with no booking or injury reported.",
-    "src": "https://www.calciomercato.it/2026/12/13/pagelle-e-tabellino-inter-torino-3-3-lautaro-salva-chivu-san-siro-non-gradisce/",
+    "c": "No injury or ban listed; in both predicted XIs for Lecce.",
+    "src": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/17-153358099/lecce-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a",
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
@@ -186,8 +184,8 @@
     "s": "injured",
     "p": "unlikely",
     "ret": "Lecce 18 Dec (possible bench)",
-    "c": "Thigh injury; due back in training, bench possible at Lecce, one list has him out; sources conflict.",
-    "src": "https://www.internews24.com/bastoni-rientro-lecce-lazio/",
+    "c": "Trained with group, expected on the bench at Lecce; unconfirmed return, sources conflict.",
+    "src": "https://www.napolimagazine.com/calcio/articolo/inter-thuram-e-bastoni-pronti-per-la-trasferta-di-lecce-17-12-2026",
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
@@ -288,8 +286,8 @@
     "s": "injured",
     "p": "no",
     "ret": "early January 2027 (estimate)",
-    "c": "Hamstring strain; misses Lecce and is doubtful even for the 22 Dec Supercoppa.",
-    "src": "https://www.fantamaster.it/infortunati-16-giornata-serie-a-le-novita-su-beukema-raspadori-davis-diouf-neres-wesley-mancini-mina-e-goncalves/",
+    "c": "Hamstring strain; training apart and not expected to travel to Lecce.",
+    "src": "https://www.365scores.com/it/news/serie-a/lecce-inter-chivu-recupera-thuram-e-bastoni-tre-big-restano-fuori/",
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
@@ -510,14 +508,13 @@
     "p": "yes",
     "ret": "-",
     "c": "no concerns",
-    "src": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hoffenheim-fc-bayern-3-1-123355001.html",
+    "src": "https://www.sportsgambler.com/football/injuries-suspensions/germany-bundesliga",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "32": {
    "n": "Doku|MCI",
@@ -731,15 +728,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Back from a stomach bug, came off the bench at Hoffenheim; starting place not certain.",
-    "src": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hoffenheim-fc-bayern-3-1-123355001.html",
+    "c": "Back in action last weekend and expected to start v Werder.",
+    "src": "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-werder-bremen-prediction-team-news-lineups_611321.html",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "45": {
    "n": "Gravenberch|LIV",
@@ -1055,15 +1051,14 @@
     "s": "injured",
     "p": "no",
     "ret": "March 2027 (est.)",
-    "c": "Out with an ankle syndesmosis injury.",
-    "src": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-eberl-gibt-update-zu-michael-olise-und-jonas-urbig",
+    "c": "Out with an ankle injury.",
+    "src": "https://www.90min.de/vor-jahres-endspiel-gegen-werder-kompany-deutet-neue-bayern-sorgen-an",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "64": {
    "n": "Kerkez|LIV",
@@ -1090,15 +1085,14 @@
     "s": "suspended",
     "p": "no",
     "ret": "Gladbach 9 Jan 2027",
-    "c": "Red-card ban; also misses the Werder Bremen match.",
-    "src": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-eberl-gibt-update-zu-michael-olise-und-jonas-urbig",
+    "c": "Red-card ban; misses Werder Bremen.",
+    "src": "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-werder-bremen-prediction-team-news-lineups_611321.html",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "66": {
    "n": "Kobel|BVB",
@@ -1210,8 +1204,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Played and scored twice v Torino; no injury reported.",
-    "src": "https://www.calciomercato.it/2026/12/13/pagelle-e-tabellino-inter-torino-3-3-lautaro-salva-chivu-san-siro-non-gradisce/",
+    "c": "No injury or ban listed; in both predicted XIs for Lecce.",
+    "src": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/17-153358099/lecce-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a",
     "next": "2026-12-18 20:45"
    },
    "next": "2026-12-18 20:45",
@@ -1380,15 +1374,14 @@
     "s": "injured",
     "p": "no",
     "ret": "January 2027 (est.)",
-    "c": "Foot tendon injury; will not play again this year.",
-    "src": "https://www.goal.com/en/news/michael-olise-and-jonas-urbig-back-against-werder-bremen-max-eberl-offers-little-hope-of-a-comeback/blte06ea1c7c9c69a65",
+    "c": "Foot injury; certain to miss the Werder match.",
+    "src": "https://www.90min.de/vor-jahres-endspiel-gegen-werder-kompany-deutet-neue-bayern-sorgen-an",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "83": {
    "n": "Nmecha|BVB",
@@ -1466,15 +1459,14 @@
     "s": "injured",
     "p": "unlikely",
     "ret": "no date",
-    "c": "Foot pain, no structural damage; Eberl gives little hope for Friday.",
-    "src": "https://www.goal.com/en/news/michael-olise-and-jonas-urbig-back-against-werder-bremen-max-eberl-offers-little-hope-of-a-comeback/blte06ea1c7c9c69a65",
+    "c": "Foot problem; still doubtful, Kompany says there are question marks.",
+    "src": "https://www.rotowire.com/soccer/headlines/michael-olise-injury-still-uncertain-for-bremen-554038",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "88": {
    "n": "Olmo|BAR",
@@ -2029,14 +2021,13 @@
     "p": "yes",
     "ret": "-",
     "c": "no concerns",
-    "src": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hoffenheim-fc-bayern-3-1-123355001.html",
+    "src": "https://www.sportsgambler.com/football/injuries-suspensions/germany-bundesliga",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "121": {
    "n": "Tapsoba|B04",
@@ -2115,14 +2106,13 @@
     "p": "yes",
     "ret": "-",
     "c": "no concerns",
-    "src": "https://www.fussballnationalmannschaft.net/fussball-heute-ergebnisse-hoffenheim-fc-bayern-3-1-123355001.html",
+    "src": "https://www.sportsgambler.com/football/injuries-suspensions/germany-bundesliga",
     "next": "2026-12-18 20:30"
    },
    "next": "2026-12-18 20:30",
    "m": "Bayern Munich v SVW",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "126": {
    "n": "Valverde|RMD",
