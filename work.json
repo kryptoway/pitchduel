@@ -1,10 +1,17 @@
 {
- "generated": "2026-12-18T11:40+01:00",
+ "generated": "2026-12-18T16:57+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [],
- "n_check": 0,
+ "teams": [
+  "ATM",
+  "CRY",
+  "EVE",
+  "IPS",
+  "NFO",
+  "STU"
+ ],
+ "n_check": 14,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -38,7 +45,8 @@
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "4": {
    "n": "Akliouche|PSG",
@@ -106,7 +114,8 @@
    "next": "2026-12-20 16:15",
    "m": "CEV v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "8": {
    "n": "Amir Rrahmani|NAP",
@@ -429,7 +438,8 @@
    "next": "2026-12-20 15:00",
    "m": "SUN v Crystal Palace",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "27": {
    "n": "Dembélé|PSG",
@@ -718,7 +728,8 @@
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "44": {
    "n": "Gnabry|FCB",
@@ -769,7 +780,8 @@
    "next": "2026-12-20 16:15",
    "m": "CEV v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "47": {
    "n": "Guéhi|MCI",
@@ -1024,7 +1036,8 @@
    "next": "2026-12-20 16:15",
    "m": "CEV v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "62": {
    "n": "Jurriën Timber|ARS",
@@ -1228,7 +1241,8 @@
    "next": "2026-12-20 16:15",
    "m": "CEV v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "74": {
    "n": "Locatelli|JUV",
@@ -1364,7 +1378,8 @@
    "next": "2026-12-20 15:30",
    "m": "SCF v Vfb Stuttgart",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "82": {
    "n": "Neuer|FCB",
@@ -1432,7 +1447,8 @@
    "next": "2026-12-20 16:15",
    "m": "CEV v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "86": {
    "n": "Ødegaard|ARS",
@@ -1517,7 +1533,8 @@
    "next": "2026-12-20 15:00",
    "m": "BHA v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "91": {
    "n": "Palmer|CHE",
@@ -1602,7 +1619,8 @@
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "96": {
    "n": "Pope|NEW",
@@ -1789,7 +1807,8 @@
    "next": "2026-12-20 16:15",
    "m": "CEV v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "107": {
    "n": "Rúben Dias|MCI",
@@ -1925,7 +1944,8 @@
    "next": "2026-12-20 15:00",
    "m": "Nottingham Forest v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "115": {
    "n": "Simons|TOT",
@@ -1993,7 +2013,8 @@
    "next": "2026-12-20 15:30",
    "m": "SCF v Vfb Stuttgart",
    "comp": "Bundesliga",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "119": {
    "n": "Svensson|BVB",
