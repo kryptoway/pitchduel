@@ -1,17 +1,10 @@
 {
- "generated": "2026-12-17T17:03+01:00",
+ "generated": "2026-12-18T11:40+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "B04",
-  "BOU",
-  "LEE",
-  "MCI",
-  "NEW",
-  "SGE"
- ],
- "n_check": 20,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -21,8 +14,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported and in the predicted cup XIs.",
-    "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -86,11 +79,11 @@
    "club": "LIV",
    "pos": "GK",
    "prev": {
-    "s": "unclear",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Fit; cup goalkeeper not confirmed, Mamardashvili started the previous EFL Cup tie; sources unreachable today",
-    "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
+    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -137,18 +130,17 @@
    "club": "MCI",
    "pos": "MID",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "No injury reported; previews expect him to be rested for the cup tie.",
-    "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "10": {
    "n": "Antony|BET",
@@ -267,8 +259,7 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "17": {
    "n": "Caicedo|CHE",
@@ -326,18 +317,17 @@
    "club": "MCI",
    "pos": "MID",
    "prev": {
-    "s": "fit",
-    "p": "likely",
+    "s": "bench",
+    "p": "50-50",
     "ret": "-",
-    "c": "Maresca calls the tie a chance for him; in all predicted XIs checked.",
-    "src": "https://britbrief.co.uk/sports/football/maresca-confirms-foden-will-play-vs-bradford-in-carabao-cup.html",
+    "c": "Fit, but not in predicted XI vs Hull (Squawka 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "21": {
    "n": "Chevalier|PSG",
@@ -378,11 +368,11 @@
    "club": "BAR",
    "pos": "DEF",
    "prev": {
-    "s": "rest",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "May be rested for workload, though some predicted line-ups start him; sources conflict.",
-    "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -473,8 +463,7 @@
    "next": "2026-12-19 16:00",
    "m": "Bournemouth v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -532,36 +521,34 @@
    "club": "MCI",
    "pos": "FWD",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "No injury reported; predicted among the substitutes.",
-    "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "33": {
    "n": "Donnarumma|MCI",
    "club": "MCI",
    "pos": "GK",
    "prev": {
-    "s": "rest",
-    "p": "unlikely",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Previews expect Rulli to start in goal in the cup.",
-    "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
+    "c": "Predicted to start in goal vs Hull; no injury reported (Squawka 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "34": {
    "n": "Doué|PSG",
@@ -623,7 +610,7 @@
     "p": "no",
     "ret": "Crystal Palace 16 Jan 2027",
     "c": "Achilles rehab; January return expected.",
-    "src": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -653,18 +640,17 @@
    "club": "MCI",
    "pos": "MID",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "No injury reported; likely rested, predicted among the substitutes.",
-    "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "40": {
    "n": "Flekken|B04",
@@ -681,8 +667,7 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "41": {
    "n": "Foden|MCI",
@@ -692,15 +677,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Maresca confirmed he will play against Bradford.",
-    "src": "https://britbrief.co.uk/sports/football/maresca-confirms-foden-will-play-vs-bradford-in-carabao-cup.html",
+    "c": "No injury reported; City preview: no fresh team-news concerns.",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "42": {
    "n": "Gabriel Magalhães|ARS",
@@ -792,18 +776,17 @@
    "club": "MCI",
    "pos": "DEF",
    "prev": {
-    "s": "rest",
-    "p": "unlikely",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "No injury reported, but left out of the predicted XIs; rotation expected.",
-    "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "48": {
    "n": "Guirassy|BVB",
@@ -844,18 +827,17 @@
    "club": "MCI",
    "pos": "DEF",
    "prev": {
-    "s": "unclear",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "No injury reported; previews split between starting him and the bench; sources unreachable today",
-    "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "51": {
    "n": "Gyökeres|ARS",
@@ -879,18 +861,17 @@
    "club": "MCI",
    "pos": "FWD",
    "prev": {
-    "s": "rest",
-    "p": "unlikely",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Likely rested; predicted XIs put Samba up front.",
-    "src": "https://cityxtra.co.uk/match-coverage/predicted-starting-xi-manchester-city-vs-bradford-city-carabao-cup-quarter-final",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "53": {
    "n": "Hakimi|PSG",
@@ -965,11 +946,11 @@
    "club": "LIV",
    "pos": "FWD",
    "prev": {
-    "s": "unclear",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "No injury, but Iraola says he cannot be fresh playing every three days; rest possible; sources unreachable today",
-    "src": "https://sports.yahoo.com/soccer/articles/andoni-iraola-haven-t-made-102744754.html",
+    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -982,11 +963,11 @@
    "club": "BAR",
    "pos": "GK",
    "prev": {
-    "s": "rest",
-    "p": "unlikely",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Predicted line-ups rest him, with Szczesny or Livakovic in goal; not yet confirmed.",
-    "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1087,8 +1068,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Started against Leeds with no reported problem; cup rotation is possible.",
-    "src": "https://www.nbcsports.com/soccer/live/liverpool-vs-leeds-live-updates-score-goals-highlights-stats-2026-december-12",
+    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -1152,11 +1133,11 @@
    "club": "BAR",
    "pos": "DEF",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Fit, but left out of most predicted cup XIs; squad not yet announced.",
-    "src": "https://www.madrid-barcelona.com/articulo/fc-barcelona/alineacion-probable-fc-barcelona-zaragoza-copa-rey/20261214090000038747.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1206,8 +1187,8 @@
     "s": "injured",
     "p": "no",
     "ret": "Espanyol 2 Jan 2027",
-    "c": "Right hamstring injury; only doing individual training.",
-    "src": "https://www.beinsports.com/en-us/soccer/la-liga/articles/lamine-yamal-and-pedri-edge-closer-to-return-2026-12-13",
+    "c": "Hamstring injury; on sidelines per 14 Dec report, individual training only.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1274,8 +1255,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started v Napoli; no injury or suspension reported.",
-    "src": "https://www.milannews.it/i-tabellini/serie-a-napoli-milan-1-1-tabellino-match-639438",
+    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
@@ -1492,11 +1473,11 @@
    "club": "BAR",
    "pos": "MID",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Predicted to start on the bench as Flick rotates.",
-    "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1563,8 +1544,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started v Napoli; no injury or suspension reported.",
-    "src": "https://www.milannews.it/i-tabellini/serie-a-napoli-milan-1-1-tabellino-match-639438",
+    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
@@ -1580,8 +1561,8 @@
     "s": "injured",
     "p": "no",
     "ret": "Real Sociedad 19 Dec (unconfirmed)",
-    "c": "Adductor injury; only individual training so far, misses the cup tie.",
-    "src": "https://www.beinsports.com/en-us/soccer/la-liga/articles/lamine-yamal-and-pedri-edge-closer-to-return-2026-12-13",
+    "c": "Flick hopes to have him Sat (14 Dec); not confirmed, unconfirmed return.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1638,8 +1619,7 @@
    "next": "2026-12-19 13:30",
    "m": "BRE v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 44 h"
+   "check": false
   },
   "97": {
    "n": "Porro|TOT",
@@ -1666,8 +1646,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started and scored v Napoli; no injury reported.",
-    "src": "https://www.milannews.it/i-tabellini/serie-a-napoli-milan-1-1-tabellino-match-639438",
+    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
@@ -1690,19 +1670,18 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "100": {
    "n": "Raphinha|BAR",
    "club": "BAR",
    "pos": "FWD",
    "prev": {
-    "s": "rest",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Most likely forward to be rested; could still come off the bench.",
-    "src": "https://www.sportaragon.com/futbol-aragon/real-zaragoza/flick-prepara-revolucion-zaragoza-es-once-que-puede-sacar-barca-ibercaja-estadio/20261214091424164547.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1776,19 +1755,18 @@
    "next": "2026-12-19 16:00",
    "m": "Leeds v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "105": {
    "n": "Rodri|BAR",
    "club": "BAR",
    "pos": "MID",
    "prev": {
-    "s": "rest",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Load being managed; expected to start on the bench or be rested.",
-    "src": "https://www.madrid-barcelona.com/articulo/fc-barcelona/alineacion-probable-fc-barcelona-zaragoza-copa-rey/20261214090000038747.html",
+    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
+    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
    "next": "2026-12-19 21:00",
@@ -1821,15 +1799,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "In all predicted XIs checked; no injury reported.",
-    "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
+    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "108": {
    "n": "Ruiz|PSG",
@@ -1853,18 +1830,17 @@
    "club": "MCI",
    "pos": "GK",
    "prev": {
-    "s": "fit",
-    "p": "likely",
+    "s": "bench",
+    "p": "unlikely",
     "ret": "-",
-    "c": "Predicted to start in goal by the previews checked.",
-    "src": "https://www.sportsmole.co.uk/football/man-city/league-cup/predicted-lineups/foden-samba-cherki-decisions-predicted-man-city-xi-vs-bradford_611120.html",
+    "c": "Backup keeper; Donnarumma in predicted XI vs Hull (Squawka 16 Dec).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
     "next": "2026-12-19 16:00"
    },
    "next": "2026-12-19 16:00",
    "m": "Manchester City v HUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "110": {
    "n": "Saka|ARS",
@@ -1906,10 +1882,10 @@
    "pos": "GK",
    "prev": {
     "s": "bench",
-    "p": "unlikely",
+    "p": "50-50",
     "ret": "-",
-    "c": "Butez started in goal v Bologna; Sanchez is the alternative keeper.",
-    "src": "https://www.calciobologna.it/2026/12/12/como-bologna-formazioni-ufficiali-serie-a-2026-27/",
+    "c": "Probable XI lists Butez/Sanchez as a toss-up in goal (FantaMaster 16 Dec).",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
    "next": "2026-12-19 18:00",
@@ -1958,9 +1934,9 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "no date (hoped Feb-Mar 2027)",
-    "c": "Knee (ACL) rehab; not yet close to a return.",
-    "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
+    "ret": "10 Apr 2027 (possible)",
+    "c": "Long-term knee injury; return around start of April possible (Sports Mole 16 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -1993,8 +1969,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Played the full derby without a booking; no injury reported.",
-    "src": "https://www.tuttomercatoweb.com/altre-notizie/lazio-roma-2-1-tabellino-gara-2303339",
+    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
@@ -2068,8 +2044,7 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "122": {
    "n": "Tillman|B04",
@@ -2086,8 +2061,7 @@
    "next": "2026-12-19 15:30",
    "m": "Bayer Leverkusen v Eintracht Frankfurt",
    "comp": "Bundesliga",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "123": {
    "n": "Tonali|TOT",
@@ -2095,10 +2069,10 @@
    "pos": "MID",
    "prev": {
     "s": "fit",
-    "p": "yes",
+    "p": "likely",
     "ret": "-",
-    "c": "Missed Thursday training but listed as available; in predicted XIs.",
-    "src": "https://lastwordonsports.com/football/2026/12/14/hull-vs-tottenham-predicted-lineups/",
+    "c": "Groin doubt, missed Hull; expected back in squad for Anfield (Sports Mole 16 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -2121,8 +2095,7 @@
    "next": "2026-12-19 16:00",
    "m": "Leeds v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "125": {
    "n": "Upamecano|FCB",
@@ -2166,8 +2139,8 @@
     "s": "injured",
     "p": "unlikely",
     "ret": "19 Dec v Tottenham (sources conflict)",
-    "c": "Swollen knee; assessed day to day, Tottenham cited as potential return (sources conflict).",
-    "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
+    "c": "Knee doubt; day to day, Tottenham cited as possible return (sources conflict).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -2183,8 +2156,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; starts in goal in today's probable line-ups.",
-    "src": "https://www.dazn.com/it-IT/news/calcio/juventus-monza-2026-dove-vedere-diretta-streaming-stasera-formazioni/1wbozbctk74uxzzhkd88pbq5i",
+    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
@@ -2234,8 +2207,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported after Leeds; some cup rotation is possible.",
-    "src": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
+    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
    "next": "2026-12-19 18:30",
@@ -2251,8 +2224,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; leads the attack in today's probable line-ups, Kolo Muani suspended.",
-    "src": "https://www.dazn.com/it-IT/news/calcio/juventus-monza-2026-dove-vedere-diretta-streaming-stasera-formazioni/1wbozbctk74uxzzhkd88pbq5i",
+    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
+    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
    "next": "2026-12-19 20:45",
