@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:11+01:00",
+ "generated": "2026-12-20T11:35+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
@@ -18,9 +18,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "3": {
@@ -52,9 +52,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "5": {
@@ -86,8 +86,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -149,9 +149,9 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "January 2027 (no exact date)",
-    "c": "Right hamstring injury; out for the rest of 2026.",
-    "src": "https://www.eldesmarque.com/futbol/copa-del-rey/20261214/bajas-confirmadas-zamora-betis-copa-rey-lesionados-dudas_18_020956980.html",
+    "ret": "early January 2027",
+    "c": "Hamstring injury; ruled out for Athletic match (FotMob, Comuniate); return date unconfirmed.",
+    "src": "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -222,9 +222,9 @@
     "src": "https://www.kicker.de/dortmund-gegen-augsburg-2026-bundesliga-5226917/ticker",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "RBL v Borussia Dortmund",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "15": {
@@ -266,11 +266,11 @@
    "club": "CHE",
    "pos": "MID",
    "prev": {
-    "s": "unclear",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Suspected hamstring problem and hip pain after City draw; being assessed for Villa.",
-    "src": "https://www.newsbreak.com/the-standard-2033851/5068493929301-chelsea-injury-update-moises-caicedo-joao-pedro-emmanuel-emegha-latest-news-and-return-dates",
+    "c": "Knock at Man City; club says Moises is fine for Villa. Sports Mole mentions hip issue.",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -341,9 +341,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "22": {
@@ -375,9 +375,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "24": {
@@ -443,9 +443,9 @@
     "src": "https://africasoccer.com/psg-name-expanded-squad-for-intercontinental-cup-final-as-injury-concerns-persist/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "28": {
@@ -562,9 +562,9 @@
     "src": "https://africasoccer.com/psg-sundowns-final-squad/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "35": {
@@ -613,8 +613,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -749,8 +749,8 @@
     "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -800,9 +800,9 @@
     "src": "https://www.kicker.de/dortmund-gegen-augsburg-2026-bundesliga-5226917/ticker",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "RBL v Borussia Dortmund",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "49": {
@@ -885,9 +885,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "54": {
@@ -953,8 +953,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -970,9 +970,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "59": {
@@ -987,9 +987,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "60": {
@@ -999,9 +999,9 @@
    "prev": {
     "s": "injured",
     "p": "unlikely",
-    "ret": "Aston Villa 21 Dec (hoped)",
-    "c": "Thigh injury; still to step up training, Alonso expects more news next week.",
-    "src": "https://www.newsbreak.com/the-standard-2033851/5068493929301-chelsea-injury-update-moises-caicedo-joao-pedro-emmanuel-emegha-latest-news-and-return-dates",
+    "ret": "Aston Villa 21 Dec (doubtful)",
+    "c": "Thigh; 3 good training days, Alonso optimistic, to be assessed before game. Unconfirmed return.",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -1072,8 +1072,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -1106,9 +1106,9 @@
     "src": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/10/BVB-im-Jahresendspurt-ohne-Kobel.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "RBL v Borussia Dortmund",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "67": {
@@ -1140,9 +1140,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "69": {
@@ -1157,8 +1157,8 @@
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 16:00",
+   "m": "Tottenham Hotspur v AFC Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1174,9 +1174,9 @@
     "src": "https://africasoccer.com/psg-sundowns-final-squad/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "71": {
@@ -1191,9 +1191,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "72": {
@@ -1242,9 +1242,9 @@
     "src": "https://www.fantamaster.it/infortunati-16-giornata-serie-a-le-novita-su-beukema-raspadori-davis-diouf-neres-wesley-mancini-mina-e-goncalves/",
     "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-19 20:45",
-   "m": "As Roma v Juventus",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "75": {
@@ -1259,9 +1259,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
-   "next": "2026-12-19 18:00",
-   "m": "Ac Milan v Como",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "76": {
@@ -1272,8 +1272,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No injury news since starting at Manchester City.",
-    "src": "https://thefalse9.com/2026/12/man-city-vs-chelsea-player-ratings-12-december.html",
+    "c": "No concerns; absent from Chelsea injury list.",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -1395,9 +1395,9 @@
     "src": "https://www.kicker.de/dortmund-gegen-augsburg-2026-bundesliga-5226917/ticker",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "RBL v Borussia Dortmund",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "84": {
@@ -1412,9 +1412,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "85": {
@@ -1480,9 +1480,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "89": {
@@ -1497,8 +1497,8 @@
     "src": "https://lastwordonsports.com/football/2026/12/14/hull-vs-tottenham-predicted-lineups/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 16:00",
+   "m": "Tottenham Hotspur v AFC Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1527,8 +1527,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No injury reported after the draw at Manchester City.",
-    "src": "https://dave.sport/daily-talking-points/chelsea-talking-points-14-december-2026/",
+    "c": "No concerns; absent from Chelsea injury list.",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -1548,9 +1548,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
-   "next": "2026-12-19 18:00",
-   "m": "Ac Milan v Como",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "93": {
@@ -1565,9 +1565,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "94": {
@@ -1578,8 +1578,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No injury reported after the draw at Manchester City.",
-    "src": "https://dave.sport/daily-talking-points/chelsea-talking-points-14-december-2026/",
+    "c": "No concerns; absent from Chelsea injury list.",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -1633,8 +1633,8 @@
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 16:00",
+   "m": "Tottenham Hotspur v AFC Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1650,9 +1650,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
-   "next": "2026-12-19 18:00",
-   "m": "Ac Milan v Como",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "99": {
@@ -1684,9 +1684,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "101": {
@@ -1769,9 +1769,9 @@
     "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
     "next": "2026-12-19 21:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Barcelona v RSO",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "106": {
@@ -1820,9 +1820,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "109": {
@@ -1888,9 +1888,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 18:00"
    },
-   "next": "2026-12-19 18:00",
-   "m": "Ac Milan v Como",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "113": {
@@ -1905,9 +1905,9 @@
     "src": "https://www.kicker.de/dortmund-gegen-augsburg-2026-bundesliga-5226917/ticker",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "RBL v Borussia Dortmund",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "114": {
@@ -1939,8 +1939,8 @@
     "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 16:00",
+   "m": "Tottenham Hotspur v AFC Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1949,11 +1949,11 @@
    "club": "ATH",
    "pos": "GK",
    "prev": {
-    "s": "rest",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Healthy, but cup goalkeeper not announced; Padilla may get the start.",
-    "src": "https://www.infobae.com/america/agencias/2026/12/13/1-1-un-gol-en-propia-puerta-de-villares-da-un-punto-al-athletic-en-riazor/",
+    "c": "League match: Simon in predicted XI in all previews; no sign of rotation. Lineup unconfirmed.",
+    "src": "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-21 21:00"
    },
    "next": "2026-12-21 21:00",
@@ -1973,9 +1973,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-19 20:45",
-   "m": "As Roma v Juventus",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "118": {
@@ -2007,9 +2007,9 @@
     "src": "https://www.rotowire.com/soccer/player/daniel-svensson-45075",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "RBL v Borussia Dortmund",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "120": {
@@ -2075,8 +2075,8 @@
     "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 16:00",
+   "m": "Tottenham Hotspur v AFC Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -2143,8 +2143,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -2160,9 +2160,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-19 20:45",
-   "m": "As Roma v Juventus",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "129": {
@@ -2194,9 +2194,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "2026-12-19 21:00",
-   "m": "Saint-Pierre Milizac v Paris Saint-Germain",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "131": {
@@ -2211,8 +2211,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
     "next": "2026-12-19 18:30"
    },
-   "next": "2026-12-19 18:30",
-   "m": "Liverpool v Tottenham",
+   "next": "2026-12-26 18:30",
+   "m": "Hull City v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -2228,9 +2228,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-19 20:45",
-   "m": "As Roma v Juventus",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "133": {
@@ -2245,9 +2245,9 @@
     "src": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153290838/juve_yildiz_convocato_finito_lincubo",
     "next": "2026-12-19 20:45"
    },
-   "next": "2026-12-19 20:45",
-   "m": "As Roma v Juventus",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "134": {
