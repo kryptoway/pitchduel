@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:35+01:00",
+ "generated": "2026-12-20T16:26+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
@@ -35,8 +35,8 @@
     "src": "https://www.espn.co.uk/football/match/_/gameId/401878741/nottingham-forest-sunderland",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-20 15:00",
-   "m": "Nottingham Forest v Everton",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -103,9 +103,9 @@
     "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-20 16:15",
-   "m": "CEV v Atletico Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "8": {
@@ -426,8 +426,8 @@
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-20 15:00",
-   "m": "SUN v Crystal Palace",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -715,8 +715,8 @@
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-20 15:00",
-   "m": "Nottingham Forest v Everton",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -766,9 +766,9 @@
     "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-20 16:15",
-   "m": "CEV v Atletico Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "47": {
@@ -902,9 +902,9 @@
     "src": "https://www.maxifoot.fr/football/article-66857.htm",
     "next": "2026-12-20 14:45"
    },
-   "next": "2026-12-20 14:45",
-   "m": "Castanet v Marseille",
-   "comp": "Coupe de France",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "55": {
@@ -1021,9 +1021,9 @@
     "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-20 16:15",
-   "m": "CEV v Atletico Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "62": {
@@ -1225,9 +1225,9 @@
     "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-20 16:15",
-   "m": "CEV v Atletico Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "74": {
@@ -1361,9 +1361,9 @@
     "src": "https://www.vfb.de/de/vfb/profis/saison/bundesliga/2627/13-vfb-stuttgart----union-berlin-/",
     "next": "2026-12-20 15:30"
    },
-   "next": "2026-12-20 15:30",
-   "m": "SCF v Vfb Stuttgart",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "82": {
@@ -1429,9 +1429,9 @@
     "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-20 16:15",
-   "m": "CEV v Atletico Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "86": {
@@ -1514,8 +1514,8 @@
     "src": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-20 15:00",
-   "m": "BHA v Ipswich",
+   "next": "2026-12-26 16:00",
+   "m": "Ipswich Town v Brentford",
    "comp": "Premier League",
    "check": false
   },
@@ -1599,8 +1599,8 @@
     "src": "https://footyaccumulators.com/predictions/english-league-cup/fleetwood-town-vs-everton-preview-prediction-and-betting-tips",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-20 15:00",
-   "m": "Nottingham Forest v Everton",
+   "next": "2026-12-26 16:00",
+   "m": "Everton v Sunderland",
    "comp": "Premier League",
    "check": false
   },
@@ -1786,9 +1786,9 @@
     "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-20 16:15"
    },
-   "next": "2026-12-20 16:15",
-   "m": "CEV v Atletico Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "107": {
@@ -1922,8 +1922,8 @@
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
     "next": "2026-12-20 15:00"
    },
-   "next": "2026-12-20 15:00",
-   "m": "Nottingham Forest v Everton",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -1990,9 +1990,9 @@
     "src": "https://www.vfb.de/de/vfb/profis/saison/bundesliga/2627/13-vfb-stuttgart----union-berlin-/",
     "next": "2026-12-20 15:30"
    },
-   "next": "2026-12-20 15:30",
-   "m": "SCF v Vfb Stuttgart",
-   "comp": "Bundesliga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "119": {
