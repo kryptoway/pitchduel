@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:26+01:00",
+ "generated": "2026-12-21T11:34+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
@@ -69,9 +69,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "6": {
@@ -120,9 +120,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-20 20:45",
-   "m": "ATA v Napoli",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "9": {
@@ -205,9 +205,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "14": {
@@ -239,8 +239,8 @@
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -307,9 +307,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "20": {
@@ -358,9 +358,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "23": {
@@ -392,9 +392,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "25": {
@@ -409,9 +409,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-20 20:45",
-   "m": "ATA v Napoli",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "26": {
@@ -477,9 +477,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-20 20:45",
-   "m": "ATA v Napoli",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "30": {
@@ -494,8 +494,8 @@
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -579,9 +579,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "36": {
@@ -596,9 +596,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "37": {
@@ -630,8 +630,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -698,8 +698,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -817,9 +817,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "50": {
@@ -851,8 +851,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -919,9 +919,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-20 20:45",
-   "m": "ATA v Napoli",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "56": {
@@ -936,9 +936,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "57": {
@@ -1038,8 +1038,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1123,8 +1123,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1293,8 +1293,8 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -1310,9 +1310,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "79": {
@@ -1327,8 +1327,8 @@
     "src": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -1344,9 +1344,9 @@
     "src": "https://www.pazzidifanta.com/news/mctominay-viery-espulsi-coppa-italia-squalifica-fantacalcio-16-giornata-461499",
     "next": "2026-12-20 20:45"
    },
-   "next": "2026-12-20 20:45",
-   "m": "ATA v Napoli",
-   "comp": "Serie A",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "81": {
@@ -1446,8 +1446,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1701,8 +1701,8 @@
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -1718,8 +1718,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1735,8 +1735,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1854,8 +1854,8 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/zubimendi-chances-saka-latest-arsenal-injury-suspension-list-vs-man-utd_611330.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1871,8 +1871,8 @@
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 20:00",
+   "m": "Crystal Palace v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -2126,9 +2126,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "127": {
@@ -2177,9 +2177,9 @@
     "src": "https://www.comuniate.com/partido/4/17/deportivo-real-madrid",
     "next": "2026-12-20 21:00"
    },
-   "next": "2026-12-20 21:00",
-   "m": "DEP v Real Madrid",
-   "comp": "La Liga",
+   "next": "-",
+   "m": "-",
+   "comp": "-",
    "check": false
   },
   "130": {
@@ -2262,8 +2262,8 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html",
     "next": "2026-12-20 17:30"
    },
-   "next": "2026-12-20 17:30",
-   "m": "Arsenal v Manchester United",
+   "next": "2026-12-27 17:30",
+   "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   }
