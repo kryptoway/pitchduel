@@ -1,10 +1,14 @@
 {
- "generated": "2026-12-21T11:34+01:00",
+ "generated": "2026-12-21T20:27+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [],
- "n_check": 0,
+ "teams": [
+  "ATH",
+  "BET",
+  "CHE"
+ ],
+ "n_check": 7,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -157,7 +161,8 @@
    "next": "2026-12-21 21:00",
    "m": "Athletic Club v Real Betis",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "11": {
    "n": "Barella|INT",
@@ -276,7 +281,8 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v AVL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "18": {
    "n": "Çalhanoglu|INT",
@@ -1007,7 +1013,8 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v AVL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "61": {
    "n": "Jonathan David|ATM",
@@ -1279,7 +1286,8 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v AVL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "77": {
    "n": "Matheus Cunha|MUN",
@@ -1534,7 +1542,8 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v AVL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "92": {
    "n": "Pavlovic|ACM",
@@ -1585,7 +1594,8 @@
    "next": "2026-12-21 21:00",
    "m": "Chelsea v AVL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "95": {
    "n": "Pickford|EVE",
@@ -1959,7 +1969,8 @@
    "next": "2026-12-21 21:00",
    "m": "Athletic Club v Real Betis",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 1 h"
   },
   "117": {
    "n": "Soulé|ROM",
