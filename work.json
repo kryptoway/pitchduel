@@ -1,14 +1,10 @@
 {
- "generated": "2026-12-21T20:27+01:00",
+ "generated": "2026-12-22T11:34+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "ATH",
-  "BET",
-  "CHE"
- ],
- "n_check": 7,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -37,7 +33,7 @@
     "ret": "-",
     "c": "Unused substitute at Sunderland; no injury reported.",
     "src": "https://www.espn.co.uk/football/match/_/gameId/401878741/nottingham-forest-sunderland",
-    "next": "2026-12-20 15:00"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -88,10 +84,10 @@
     "ret": "-",
     "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -139,10 +135,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -158,11 +154,10 @@
     "src": "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20",
     "next": "2026-12-21 21:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Athletic Club v Real Betis",
-   "comp": "La Liga",
-   "check": true,
-   "why": "plays in 1 h"
+   "next": "-",
+   "m": "-",
+   "comp": "-",
+   "check": false
   },
   "11": {
    "n": "Barella|INT",
@@ -242,7 +237,7 @@
     "ret": "-",
     "c": "No concerns; played and no injury reported after the 13 Dec game at Palace.",
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -276,13 +271,12 @@
     "ret": "-",
     "c": "Knock at Man City; club says Moises is fine for Villa. Sports Mole mentions hip issue.",
     "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "next": "2026-12-21 21:00"
+    "next": "2026-12-27 15:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Chelsea v AVL",
+   "next": "2026-12-27 15:00",
+   "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 1 h"
+   "check": false
   },
   "18": {
    "n": "Çalhanoglu|INT",
@@ -328,10 +322,10 @@
     "ret": "-",
     "c": "Fit, but not in predicted XI vs Hull (Squawka 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -430,7 +424,7 @@
     "ret": "-",
     "c": "Fit and starred v United; expected in goal, though cup rotation is possible.",
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
-    "next": "2026-12-20 15:00"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -464,10 +458,10 @@
     "ret": "-",
     "c": "Cup/Europe keeper: started v Plzen and predicted to start at Anfield.",
     "src": "https://footyaccumulators.com/predictions/english-league-cup/liverpool-vs-bournemouth-preview-prediction-and-betting-tips",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Tottenham Hotspur v AFC Bournemouth",
+   "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -498,7 +492,7 @@
     "ret": "-",
     "c": "Not injured; only came on in the 87th minute at Palace.",
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -532,10 +526,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -549,10 +543,10 @@
     "ret": "-",
     "c": "Predicted to start in goal vs Hull; no injury reported (Squawka 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -617,10 +611,10 @@
     "ret": "Crystal Palace 16 Jan 2027",
     "c": "Achilles rehab; January return expected.",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -634,7 +628,7 @@
     "ret": "-",
     "c": "No injury; dropped to the bench v Bournemouth and came on late.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -651,10 +645,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -685,10 +679,10 @@
     "ret": "-",
     "c": "No injury reported; City preview: no fresh team-news concerns.",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -702,7 +696,7 @@
     "ret": "-",
     "c": "Started v Bournemouth; no injury reported.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -719,7 +713,7 @@
     "ret": "-",
     "c": "Started at Sunderland; no injury reported.",
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
-    "next": "2026-12-20 15:00"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -753,10 +747,10 @@
     "ret": "no date",
     "c": "Heel injury not improving and training stopped; one source sees 26 Dec (sources conflict).",
     "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -787,10 +781,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -838,10 +832,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -855,7 +849,7 @@
     "ret": "-",
     "c": "No injury; came on late v Bournemouth while Havertz started up front.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -872,10 +866,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -957,10 +951,10 @@
     "ret": "-",
     "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -1008,13 +1002,12 @@
     "ret": "Aston Villa 21 Dec (doubtful)",
     "c": "Thigh; 3 good training days, Alonso optimistic, to be assessed before game. Unconfirmed return.",
     "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "next": "2026-12-21 21:00"
+    "next": "2026-12-27 15:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Chelsea v AVL",
+   "next": "2026-12-27 15:00",
+   "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 1 h"
+   "check": false
   },
   "61": {
    "n": "Jonathan David|ATM",
@@ -1043,7 +1036,7 @@
     "ret": "-",
     "c": "No injury reported; unused v Bournemouth as White started at right-back.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1077,10 +1070,10 @@
     "ret": "-",
     "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -1128,7 +1121,7 @@
     "ret": "-",
     "c": "No injury reported; unused v Bournemouth with Saliba starting.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1162,10 +1155,10 @@
     "ret": "-",
     "c": "In predicted XIs for tonight; no injury flag.",
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Tottenham Hotspur v AFC Bournemouth",
+   "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1281,13 +1274,12 @@
     "ret": "-",
     "c": "No concerns; absent from Chelsea injury list.",
     "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "next": "2026-12-21 21:00"
+    "next": "2026-12-27 15:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Chelsea v AVL",
+   "next": "2026-12-27 15:00",
+   "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 1 h"
+   "check": false
   },
   "77": {
    "n": "Matheus Cunha|MUN",
@@ -1299,7 +1291,7 @@
     "ret": "20 Dec v Arsenal (hoped)",
     "c": "Minor doubt; expected back v Arsenal per Sports Mole 17 Dec, unconfirmed.",
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -1333,7 +1325,7 @@
     "ret": "-",
     "c": "No concerns; played and scored at Palace.",
     "src": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -1452,7 +1444,7 @@
     "ret": "-",
     "c": "Started and scored twice v Bournemouth; no injury reported.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1503,10 +1495,10 @@
     "ret": "-",
     "c": "Fit; predicted XIs for tonight start Solanke up front instead.",
     "src": "https://lastwordonsports.com/football/2026/12/14/hull-vs-tottenham-predicted-lineups/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Tottenham Hotspur v AFC Bournemouth",
+   "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1520,10 +1512,10 @@
     "ret": "no date",
     "c": "Listed as injured in Squawka preview (18 Dec); no return date.",
     "src": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/",
-    "next": "2026-12-20 15:00"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Ipswich Town v Brentford",
+   "m": "Ipswich v BRE",
    "comp": "Premier League",
    "check": false
   },
@@ -1537,13 +1529,12 @@
     "ret": "-",
     "c": "No concerns; absent from Chelsea injury list.",
     "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "next": "2026-12-21 21:00"
+    "next": "2026-12-27 15:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Chelsea v AVL",
+   "next": "2026-12-27 15:00",
+   "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 1 h"
+   "check": false
   },
   "92": {
    "n": "Pavlovic|ACM",
@@ -1589,13 +1580,12 @@
     "ret": "-",
     "c": "No concerns; absent from Chelsea injury list.",
     "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "next": "2026-12-21 21:00"
+    "next": "2026-12-27 15:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Chelsea v AVL",
+   "next": "2026-12-27 15:00",
+   "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 1 h"
+   "check": false
   },
   "95": {
    "n": "Pickford|EVE",
@@ -1607,10 +1597,10 @@
     "ret": "-",
     "c": "Started at Brighton; predicted to keep goal at Fleetwood, cup rotation possible.",
     "src": "https://footyaccumulators.com/predictions/english-league-cup/fleetwood-town-vs-everton-preview-prediction-and-betting-tips",
-    "next": "2026-12-20 15:00"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Everton v Sunderland",
+   "m": "Everton v SUN",
    "comp": "Premier League",
    "check": false
   },
@@ -1624,10 +1614,10 @@
     "ret": "-",
     "c": "Lost his place to Hornicek; dropped to U21s on 13 Dec for match practice.",
     "src": "https://www.shieldsgazette.com/sport/football/newcastle-united/newcastle-united-nick-pope-arsenal-9502379",
-    "next": "2026-12-19 13:30"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -1641,10 +1631,10 @@
     "ret": "-",
     "c": "In predicted XIs for tonight; no injury flag.",
     "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Tottenham Hotspur v AFC Bournemouth",
+   "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1709,7 +1699,7 @@
     "ret": "-",
     "c": "Back from hip injury: came on at half-time at Palace and assisted.",
     "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -1726,7 +1716,7 @@
     "ret": "-",
     "c": "Started v Bournemouth; no injury reported.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1743,7 +1733,7 @@
     "ret": "-",
     "c": "Started v Bournemouth; no injury reported.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1760,10 +1750,10 @@
     "ret": "-",
     "c": "Fit, but benched at Liverpool; no new injury news.",
     "src": "https://www.whoscored.com/news/m4uaGpwHfUyBfOAbZalj5w/show/cng112-20261212-liverpool-vs-leeds-confirmed-lineup-1797083765",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 13:30"
    },
    "next": "2026-12-26 13:30",
-   "m": "Aston Villa v Leeds United",
+   "m": "AVL v Leeds",
    "comp": "Premier League",
    "check": false
   },
@@ -1811,10 +1801,10 @@
     "ret": "-",
     "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -1845,10 +1835,10 @@
     "ret": "-",
     "c": "Backup keeper; Donnarumma in predicted XI vs Hull (Squawka 16 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
-   "m": "Newcastle United v Manchester City",
+   "m": "Newcastle v Manchester City",
    "comp": "Premier League",
    "check": false
   },
@@ -1862,7 +1852,7 @@
     "ret": "27 Dec v Palace (target)",
     "c": "Quad injury; Sports Mole (17 Dec) says Sunday comes too soon.",
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/zubimendi-chances-saka-latest-arsenal-injury-suspension-list-vs-man-utd_611330.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1879,7 +1869,7 @@
     "ret": "-",
     "c": "Started v Bournemouth; load still managed after back injury.",
     "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
    "m": "Crystal Palace v Arsenal",
@@ -1930,7 +1920,7 @@
     "ret": "-",
     "c": "Started at Sunderland; no injury reported.",
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
-    "next": "2026-12-20 15:00"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
@@ -1947,10 +1937,10 @@
     "ret": "10 Apr 2027 (possible)",
     "c": "Long-term knee injury; return around start of April possible (Sports Mole 16 Dec).",
     "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Tottenham Hotspur v AFC Bournemouth",
+   "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -1966,11 +1956,10 @@
     "src": "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-21 21:00"
    },
-   "next": "2026-12-21 21:00",
-   "m": "Athletic Club v Real Betis",
-   "comp": "La Liga",
-   "check": true,
-   "why": "plays in 1 h"
+   "next": "-",
+   "m": "-",
+   "comp": "-",
+   "check": false
   },
   "117": {
    "n": "Soulé|ROM",
@@ -2084,10 +2073,10 @@
     "ret": "-",
     "c": "Groin doubt, missed Hull; expected back in squad for Anfield (Sports Mole 16 Dec).",
     "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
-   "m": "Tottenham Hotspur v AFC Bournemouth",
+   "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -2101,10 +2090,10 @@
     "ret": "-",
     "c": "Played full 90 with a clean sheet at Liverpool; no injury reported.",
     "src": "https://thefalse9.com/2026/12/leeds-news-today-14-december-2026.html",
-    "next": "2026-12-19 16:00"
+    "next": "2026-12-26 13:30"
    },
    "next": "2026-12-26 13:30",
-   "m": "Aston Villa v Leeds United",
+   "m": "AVL v Leeds",
    "comp": "Premier League",
    "check": false
   },
@@ -2152,10 +2141,10 @@
     "ret": "19 Dec v Tottenham (sources conflict)",
     "c": "Knee doubt; day to day, Tottenham cited as possible return (sources conflict).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -2220,10 +2209,10 @@
     "ret": "-",
     "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "next": "2026-12-19 18:30"
+    "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
-   "m": "Hull City v Liverpool",
+   "m": "HUL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -2271,7 +2260,7 @@
     "ret": "mid-Jan 2027 (approx.)",
     "c": "Hamstring injury; out with no confirmed return date.",
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html",
-    "next": "2026-12-20 17:30"
+    "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
