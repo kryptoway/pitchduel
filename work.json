@@ -1,10 +1,14 @@
 {
- "generated": "2026-12-25T11:41+01:00",
+ "generated": "2026-12-25T17:51+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [],
- "n_check": 0,
+ "teams": [
+  "CHE",
+  "MUN",
+  "NFO"
+ ],
+ "n_check": 14,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -38,7 +42,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "4": {
    "n": "Akliouche|PSG",
@@ -242,7 +247,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "16": {
    "n": "Burkardt|SGE",
@@ -276,7 +282,8 @@
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "18": {
    "n": "Çalhanoglu|INT",
@@ -497,7 +504,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "31": {
    "n": "Díaz|FCB",
@@ -718,7 +726,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "44": {
    "n": "Gnabry|FCB",
@@ -1007,7 +1016,8 @@
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "61": {
    "n": "Jonathan David|ATM",
@@ -1279,7 +1289,8 @@
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "77": {
    "n": "Matheus Cunha|MUN",
@@ -1296,7 +1307,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "78": {
    "n": "Mbappé|RMD",
@@ -1330,7 +1342,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "80": {
    "n": "McTominay|NAP",
@@ -1534,7 +1547,8 @@
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "92": {
    "n": "Pavlovic|ACM",
@@ -1585,7 +1599,8 @@
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "95": {
    "n": "Pickford|EVE",
@@ -1704,7 +1719,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "102": {
    "n": "Raya|ARS",
@@ -1925,7 +1941,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "115": {
    "n": "Simons|TOT",
@@ -2265,7 +2282,8 @@
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   }
  }
 }
