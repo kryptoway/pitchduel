@@ -1,16 +1,10 @@
 {
- "generated": "2026-12-24T17:51+01:00",
+ "generated": "2026-12-25T11:41+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "BOU",
-  "EVE",
-  "IPS",
-  "LEE",
-  "TOT"
- ],
- "n_check": 10,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -58,9 +52,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "5": {
@@ -86,10 +80,10 @@
    "pos": "GK",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+    "c": "Not on Liverpool injury/suspension list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -126,9 +120,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 18:00",
+   "m": "Parma v Napoli",
+   "comp": "Serie A",
    "check": false
   },
   "9": {
@@ -139,8 +133,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -323,11 +317,11 @@
    "club": "MCI",
    "pos": "MID",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Fit, but not in predicted XI vs Hull (Squawka 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on injury list; back as predicted No10 (22 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -347,9 +341,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "22": {
@@ -415,9 +409,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 18:00",
+   "m": "Parma v Napoli",
+   "comp": "Serie A",
    "check": false
   },
   "26": {
@@ -449,9 +443,9 @@
     "src": "https://africasoccer.com/psg-name-expanded-squad-for-intercontinental-cup-final-as-injury-concerns-persist/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "28": {
@@ -459,18 +453,17 @@
    "club": "BOU",
    "pos": "GK",
    "prev": {
-    "s": "fit",
-    "p": "likely",
+    "s": "unclear",
+    "p": "50-50",
     "ret": "-",
-    "c": "Cup/Europe keeper: started v Plzen and predicted to start at Anfield.",
-    "src": "https://footyaccumulators.com/predictions/english-league-cup/liverpool-vs-bournemouth-preview-prediction-and-betting-tips",
+    "c": "No reliable data found.",
+    "src": "https://www.premierleague.com/",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -484,9 +477,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 18:00",
+   "m": "Parma v Napoli",
+   "comp": "Serie A",
    "check": false
   },
   "30": {
@@ -531,8 +524,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -548,8 +541,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted to start in goal vs Hull; no injury reported (Squawka 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -569,9 +562,9 @@
     "src": "https://africasoccer.com/psg-sundowns-final-squad/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "35": {
@@ -615,9 +608,9 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "Crystal Palace 16 Jan 2027",
-    "c": "Achilles rehab; January return expected.",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+    "ret": "16 Jan 2027 v Crystal Palace (possible)",
+    "c": "Achilles rehab; return possible mid/late January.",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -650,8 +643,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -684,8 +677,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No injury reported; City preview: no fresh team-news concerns.",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "No concerns; not on City injury list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/man-city/injury-news/injuries-and-suspensions/kovacic-latest-man-city-injury-suspension-list-vs-newcastle_611676.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -752,8 +745,8 @@
     "s": "injured",
     "p": "no",
     "ret": "no date",
-    "c": "Heel injury not improving and training stopped; one source sees 26 Dec (sources conflict).",
-    "src": "https://www.aol.co.uk/articles/liverpool-injury-virgil-van-dijk-064544000.html",
+    "c": "Heel injury, pain with boots; unlikely to feature, no return date.",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -786,8 +779,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -837,8 +830,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -871,8 +864,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -892,9 +885,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "54": {
@@ -926,9 +919,9 @@
     "src": "https://www.pazzidifanta.com/news/atalanta-napoli-probabili-formazioni-16a-giornata-seriea-2026-2027-461544",
     "next": "2026-12-20 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 18:00",
+   "m": "Parma v Napoli",
+   "comp": "Serie A",
    "check": false
   },
   "56": {
@@ -954,10 +947,10 @@
    "pos": "FWD",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+    "c": "Not on Liverpool injury/suspension list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -994,9 +987,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "60": {
@@ -1073,10 +1066,10 @@
    "pos": "DEF",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+    "c": "Not on Liverpool injury/suspension list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -1158,17 +1151,16 @@
    "pos": "MID",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "In predicted XIs for tonight; no injury flag.",
-    "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
+    "c": "No concerns; not on Spurs injury list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/simons-savio-updates-spurs-injury-suspension-list-vs-bournemouth_611673.html",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "70": {
    "n": "Kvaratskhelia|PSG",
@@ -1182,9 +1174,9 @@
     "src": "https://africasoccer.com/psg-sundowns-final-squad/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "71": {
@@ -1250,9 +1242,9 @@
     "src": "https://www.fantamaster.it/infortunati-16-giornata-serie-a-le-novita-su-beukema-raspadori-davis-diouf-neres-wesley-mancini-mina-e-goncalves/",
     "next": "2026-12-19 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Bologna v Juventus",
+   "comp": "Serie A",
    "check": false
   },
   "75": {
@@ -1352,9 +1344,9 @@
     "src": "https://www.pazzidifanta.com/news/mctominay-viery-espulsi-coppa-italia-squalifica-fantacalcio-16-giornata-461499",
     "next": "2026-12-20 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 18:00",
+   "m": "Parma v Napoli",
+   "comp": "Serie A",
    "check": false
   },
   "81": {
@@ -1420,9 +1412,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "85": {
@@ -1498,18 +1490,17 @@
    "club": "TOT",
    "pos": "FWD",
    "prev": {
-    "s": "bench",
-    "p": "50-50",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Fit; predicted XIs for tonight start Solanke up front instead.",
-    "src": "https://lastwordonsports.com/football/2026/12/14/hull-vs-tottenham-predicted-lineups/",
+    "c": "Not on injury list; starting role unconfirmed.",
+    "src": "https://sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/simons-savio-updates-spurs-injury-suspension-list-vs-bournemouth_611673.html",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "90": {
    "n": "Palacios|IPS",
@@ -1519,15 +1510,14 @@
     "s": "injured",
     "p": "no",
     "ret": "no date",
-    "c": "Listed as injured in Squawka preview (18 Dec); no return date.",
-    "src": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-ipswich-town-20-12-26-premier-league/",
+    "c": "Thigh injury; out, not in predicted XI.",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-brentford-26-12-26-premier-league/",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Ipswich v BRE",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "91": {
    "n": "Palmer|CHE",
@@ -1605,15 +1595,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Started at Brighton; predicted to keep goal at Fleetwood, cup rotation possible.",
-    "src": "https://footyaccumulators.com/predictions/english-league-cup/fleetwood-town-vs-everton-preview-prediction-and-betting-tips",
+    "c": "Predicted GK v Sunderland; no injury reported.",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-everton-vs-sunderland-26-12-26-premier-league/",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Everton v SUN",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "96": {
    "n": "Pope|NEW",
@@ -1623,8 +1612,8 @@
     "s": "bench",
     "p": "unlikely",
     "ret": "-",
-    "c": "Lost his place to Hornicek; dropped to U21s on 13 Dec for match practice.",
-    "src": "https://www.shieldsgazette.com/sport/football/newcastle-united/newcastle-united-nick-pope-arsenal-9502379",
+    "c": "Back-up to Hornicek; no injury reported (21 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -1638,17 +1627,16 @@
    "pos": "DEF",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "In predicted XIs for tonight; no injury flag.",
-    "src": "https://thefootballfaithful.com/tottenham-hotspur-xi-vs-hull-city/",
+    "c": "No concerns; not on Spurs injury list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/simons-savio-updates-spurs-injury-suspension-list-vs-bournemouth_611673.html",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "98": {
    "n": "Pulisic|ACM",
@@ -1757,18 +1745,17 @@
    "club": "LEE",
    "pos": "DEF",
    "prev": {
-    "s": "bench",
-    "p": "unlikely",
+    "s": "fit",
+    "p": "likely",
     "ret": "-",
-    "c": "Fit, but benched at Liverpool; no new injury news.",
-    "src": "https://www.whoscored.com/news/m4uaGpwHfUyBfOAbZalj5w/show/cng112-20261212-liverpool-vs-leeds-confirmed-lineup-1797083765",
+    "c": "Not among Leeds absentees; role unconfirmed.",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-aston-villa-vs-leeds-26-12-26-premier-league/",
     "next": "2026-12-26 13:30"
    },
    "next": "2026-12-26 13:30",
    "m": "AVL v Leeds",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 44 h"
+   "check": false
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1812,8 +1799,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Predicted XI vs Hull, no injury reported (Squawka preview 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Not on City injury list; predicted starter (22-23 Dec).",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -1833,9 +1820,9 @@
     "src": "https://www.goal.com/en-za/news/luis-enrique-sends-mamelodi-sundowns-warning-psg-is-coming-into-it-at-a-very-good-moment/bltab87a699279e28c0",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "109": {
@@ -1846,8 +1833,8 @@
     "s": "bench",
     "p": "unlikely",
     "ret": "-",
-    "c": "Backup keeper; Donnarumma in predicted XI vs Hull (Squawka 16 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-city-vs-hull-city-19-12-26-premier-league/",
+    "c": "Backup keeper; Donnarumma is first choice.",
+    "src": "https://britbrief.co.uk/sports/football/man-city-xi-vs-newcastle-kovacic-only-injury-worry.html",
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-26 21:00",
@@ -1948,15 +1935,14 @@
     "s": "injured",
     "p": "no",
     "ret": "10 Apr 2027 (possible)",
-    "c": "Long-term knee injury; return around start of April possible (Sports Mole 16 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
+    "c": "Knee/ACL; April or February at earliest (sources conflict).",
+    "src": "https://sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/simons-savio-updates-spurs-injury-suspension-list-vs-bournemouth_611673.html",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "116": {
    "n": "Simón|ATH",
@@ -1970,9 +1956,9 @@
     "src": "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "next": "2026-12-21 21:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 18:30",
+   "m": "Racing Santander v Athletic Club",
+   "comp": "La Liga",
    "check": false
   },
   "117": {
@@ -2083,17 +2069,16 @@
    "pos": "MID",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "Groin doubt, missed Hull; expected back in squad for Anfield (Sports Mole 16 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
+    "c": "No concerns; not on Spurs injury list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/simons-savio-updates-spurs-injury-suspension-list-vs-bournemouth_611673.html",
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-26 16:00",
    "m": "Tottenham v Bournemouth",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "124": {
    "n": "Trafford|LEE",
@@ -2101,17 +2086,16 @@
    "pos": "GK",
    "prev": {
     "s": "fit",
-    "p": "yes",
+    "p": "likely",
     "ret": "-",
-    "c": "Played full 90 with a clean sheet at Liverpool; no injury reported.",
-    "src": "https://thefalse9.com/2026/12/leeds-news-today-14-december-2026.html",
+    "c": "Predicted GK v Villa; no injury reported.",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-aston-villa-vs-leeds-26-12-26-premier-league/",
     "next": "2026-12-26 13:30"
    },
    "next": "2026-12-26 13:30",
    "m": "AVL v Leeds",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 44 h"
+   "check": false
   },
   "125": {
    "n": "Upamecano|FCB",
@@ -2154,9 +2138,9 @@
    "prev": {
     "s": "injured",
     "p": "unlikely",
-    "ret": "19 Dec v Tottenham (sources conflict)",
-    "c": "Knee doubt; day to day, Tottenham cited as possible return (sources conflict).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+    "ret": "26 Dec v Hull (possible)",
+    "c": "Knee: major doubt, had not trained as of 23 Dec.",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -2176,9 +2160,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Bologna v Juventus",
+   "comp": "Serie A",
    "check": false
   },
   "129": {
@@ -2210,9 +2194,9 @@
     "src": "https://www.mediasportif.fr/2026/12/14/psg-mercato-le-groupe-pour-la-coupe-intercontinentale-devoile-avec-doue-et-kvaratskhelia-attendus-a-lhopital-de-doha/",
     "next": "2026-12-16 17:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Lens v Paris Saint-Germain",
+   "comp": "Ligue 1",
    "check": false
   },
   "131": {
@@ -2221,10 +2205,10 @@
    "pos": "MID",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "No injury reported; in predicted XI vs Tottenham (Squawka, weak source).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+    "c": "Not on Liverpool injury/suspension list (23 Dec).",
+    "src": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-26 18:30",
@@ -2244,9 +2228,9 @@
     "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
     "next": "2026-12-19 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Bologna v Juventus",
+   "comp": "Serie A",
    "check": false
   },
   "133": {
@@ -2261,9 +2245,9 @@
     "src": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/14-153290838/juve_yildiz_convocato_finito_lincubo",
     "next": "2026-12-19 20:45"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-03 20:45",
+   "m": "Bologna v Juventus",
+   "comp": "Serie A",
    "check": false
   },
   "134": {
