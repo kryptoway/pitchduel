@@ -1,14 +1,10 @@
 {
- "generated": "2026-12-25T17:51+01:00",
+ "generated": "2026-12-26T11:40+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "CHE",
-  "MUN",
-  "NFO"
- ],
- "n_check": 14,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -35,15 +31,14 @@
     "s": "bench",
     "p": "unlikely",
     "ret": "-",
-    "c": "Unused substitute at Sunderland; no injury reported.",
+    "c": "Unchanged; no fresh Forest source found 26 Dec.",
     "src": "https://www.espn.co.uk/football/match/_/gameId/401878741/nottingham-forest-sunderland",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "4": {
    "n": "Akliouche|PSG",
@@ -159,9 +154,9 @@
     "src": "https://www.fotmob.com/matches/athletic-club-vs-real-betis/2d7p20",
     "next": "2026-12-21 21:00"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-04 21:00",
+   "m": "Real Betis v Alavés",
+   "comp": "La Liga",
    "check": false
   },
   "11": {
@@ -240,15 +235,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; played and no injury reported after the 13 Dec game at Palace.",
-    "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+    "c": "Not on Man Utd injury list; no suspensions (Sports Mole 24 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "16": {
    "n": "Burkardt|SGE",
@@ -275,15 +269,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Knock at Man City; club says Moises is fine for Villa. Sports Mole mentions hip issue.",
-    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+    "c": "Not on Chelsea injury list (23 Dec); earlier knock/hip concern.",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "18": {
    "n": "Çalhanoglu|INT",
@@ -429,8 +422,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Fit and starred v United; expected in goal, though cup rotation is possible.",
-    "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+    "c": "Expected in goal v Arsenal per Squawka 25 Dec; Benitez doubtful.",
+    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -497,15 +490,14 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "Not injured; only came on in the 87th minute at Palace.",
-    "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+    "c": "Not on injury list (Sports Mole 24 Dec); bench role, start unclear.",
+    "src": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "31": {
    "n": "Díaz|FCB",
@@ -634,8 +626,8 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "No injury; dropped to the bench v Bournemouth and came on late.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not injured or suspended (Sports Mole 24 Dec); rotation risk, starter unclear.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -702,8 +694,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started v Bournemouth; no injury reported.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not on injury list; no suspensions (Sports Mole 24 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -719,15 +711,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started at Sunderland; no injury reported.",
+    "c": "Unchanged; no fresh Forest source found 26 Dec.",
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "44": {
    "n": "Gnabry|FCB",
@@ -856,8 +847,8 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "No injury; came on late v Bournemouth while Havertz started up front.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not injured or suspended (Sports Mole 24 Dec); rotation risk, starter unclear.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1006,18 +997,17 @@
    "club": "CHE",
    "pos": "FWD",
    "prev": {
-    "s": "injured",
-    "p": "unlikely",
-    "ret": "Aston Villa 21 Dec (doubtful)",
-    "c": "Thigh; 3 good training days, Alonso optimistic, to be assessed before game. Unconfirmed return.",
-    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+    "s": "fit",
+    "p": "likely",
+    "ret": "-",
+    "c": "Back from thigh injury, sub v Villa; start decision pending (Sports Mole 23 Dec).",
+    "src": "https://sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-pedro-james-hato-injury-updates-ahead-of-coventry-trip_611692.html",
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "61": {
    "n": "Jonathan David|ATM",
@@ -1044,8 +1034,8 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "No injury reported; unused v Bournemouth as White started at right-back.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not injured or suspended (Sports Mole 24 Dec); rotation risk, starter unclear.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1129,8 +1119,8 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "No injury reported; unused v Bournemouth with Saliba starting.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not injured or suspended (Sports Mole 24 Dec); rotation risk, starter unclear.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1282,33 +1272,31 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; absent from Chelsea injury list.",
-    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+    "c": "No concerns; not on Chelsea injury list (23 Dec).",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "77": {
    "n": "Matheus Cunha|MUN",
    "club": "MUN",
    "pos": "FWD",
    "prev": {
-    "s": "unclear",
-    "p": "50-50",
-    "ret": "20 Dec v Arsenal (hoped)",
-    "c": "Minor doubt; expected back v Arsenal per Sports Mole 17 Dec, unconfirmed.",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html",
+    "s": "fit",
+    "p": "likely",
+    "ret": "-",
+    "c": "Not injured; came on as sub v Arsenal after missing previous game.",
+    "src": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "78": {
    "n": "Mbappé|RMD",
@@ -1332,18 +1320,17 @@
    "club": "MUN",
    "pos": "FWD",
    "prev": {
-    "s": "fit",
-    "p": "yes",
-    "ret": "-",
-    "c": "No concerns; played and scored at Palace.",
-    "src": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
+    "s": "unclear",
+    "p": "50-50",
+    "ret": "27 Dec (assessed pre-match)",
+    "c": "Ankle/foot, limped off v Arsenal; major doubt, assess near kickoff.",
+    "src": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "80": {
    "n": "McTominay|NAP",
@@ -1455,8 +1442,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started and scored twice v Bournemouth; no injury reported.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not on injury list; no suspensions (Sports Mole 24 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1540,15 +1527,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; absent from Chelsea injury list.",
-    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+    "c": "No concerns; not on Chelsea injury list (23 Dec).",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "92": {
    "n": "Pavlovic|ACM",
@@ -1592,15 +1578,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; absent from Chelsea injury list.",
-    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
+    "c": "No concerns; not on Chelsea injury list (23 Dec).",
+    "src": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-27 15:00",
    "m": "COV v Chelsea",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "95": {
    "n": "Pickford|EVE",
@@ -1712,15 +1697,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Back from hip injury: came on at half-time at Palace and assisted.",
-    "src": "https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-manchester-united-december-2026/",
+    "c": "Not on injury list (Sports Mole 24 Dec); back from hip injury, minutes managed.",
+    "src": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "102": {
    "n": "Raya|ARS",
@@ -1730,8 +1714,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started v Bournemouth; no injury reported.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not on injury list; no suspensions (Sports Mole 24 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1747,8 +1731,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started v Bournemouth; no injury reported.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not on injury list; no suspensions (Sports Mole 24 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1865,9 +1849,9 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "27 Dec v Palace (target)",
-    "c": "Quad injury; Sports Mole (17 Dec) says Sunday comes too soon.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/zubimendi-chances-saka-latest-arsenal-injury-suspension-list-vs-man-utd_611330.html",
+    "ret": "30 Dec v Fulham (possible)",
+    "c": "Quad; Arteta: not available Sunday. Squawka also lists him as only absence.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1883,8 +1867,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Started v Bournemouth; load still managed after back injury.",
-    "src": "https://thefalse9.com/2026/12/arsenal-player-ratings-vs-bournemouth-13-december.html",
+    "c": "Not on injury list (Sports Mole 24 Dec); load managed after back injury.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-27 20:00",
@@ -1934,15 +1918,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Started at Sunderland; no injury reported.",
+    "c": "Unchanged; no fresh Forest source found 26 Dec.",
     "src": "https://www.espn.com/soccer/report/_/gameId/401878741",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "115": {
    "n": "Simons|TOT",
@@ -2274,16 +2257,15 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "mid-Jan 2027 (approx.)",
-    "c": "Hamstring injury; out with no confirmed return date.",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/cunha-baleba-sesko-de-ligt-latest-man-united-injury-suspension-list-vs-arsenal_611317.html",
+    "ret": "2 Jan v Brighton (possible)",
+    "c": "Hamstring; out until new year. Single source.",
+    "src": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-27 17:30",
    "m": "Manchester United v Nottingham Forest",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   }
  }
 }
