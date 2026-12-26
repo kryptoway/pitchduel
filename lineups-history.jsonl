@@ -75,3 +75,6 @@
 {"t":"2026-12-20T19:00:26+00:00","k":"2026-12-20 20:45|ata|napoli","m":"ATA v Napoli","ko":"2026-12-20 20:45","fid":null,"src":"espn","xi":[["29","Di Lorenzo"],["55","Højlund"],["80","McTominay"]],"bench":[]}
 {"t":"2026-12-20T19:10:24+00:00","k":"2026-12-20 21:00|dep|real madrid","m":"DEP v Real Madrid","ko":"2026-12-20 21:00","fid":null,"src":"espn","xi":[["13","Bellingham"],["22","Courtois"],["24","Cucurella"],["49","Güler"],["78","Mbappé"],["126","Valverde"]],"bench":[["5","Alexander-Arnold"],["19","Carreras"],["35","Dumfries"],["36","Éder Militão"],["129","Vinícius Júnior"]]}
 {"t":"2026-12-21T19:05:23+00:00","k":"2026-12-21 21:00|athletic club|real betis","m":"Athletic Club v Real Betis","ko":"2026-12-21 21:00","fid":null,"src":"espn","xi":[["116","Simón"]],"bench":[]}
+{"t":"2026-12-26T14:05:25+00:00","k":"2026-12-26 16:00|tottenham|bournemouth","m":"Tottenham v Bournemouth","ko":"2026-12-26 16:00","fid":null,"src":"espn","xi":[["69","Kudus"],["97","Porro"],["123","Tonali"]],"bench":[["28","Di Gregorio"]]}
+{"t":"2026-12-26T14:05:25+00:00","k":"2026-12-26 16:00|ipswich|bre","m":"Ipswich v BRE","ko":"2026-12-26 16:00","fid":null,"src":"espn","xi":[],"bench":[]}
+{"t":"2026-12-26T14:05:25+00:00","k":"2026-12-26 16:00|everton|sun","m":"Everton v SUN","ko":"2026-12-26 16:00","fid":null,"src":"espn","xi":[["95","Pickford"]],"bench":[]}
