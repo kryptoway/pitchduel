@@ -67,7 +67,7 @@ export function suggestSwap(ids,badId,pr,pool,lu,st,now){
   const ok=x=>{const e=pr[x.id];if(!e||typeof e.v!=='number'||cur.includes(x.id)||x.id===badId)return false;
     if(slot==='WILD'?x.pos==='GK':x.pos!==slot)return false;
     if(e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=now)return false;
-    const l=((lu.players||{})[x.id]||{}).l;if(l==='bench'||l==='out')return false;
+    const l=luOf(x.id,lu,pr);if(l==='bench'||l==='out')return false;
     const s=((st.players||{})[x.id]||{}).s;if(['injured','suspended','unavailable'].includes(s))return false;
     if(sal+(e.sal||0)>100)return false;
     if(cur.filter(id=>by(id).club===x.club).length>=2)return false;return true};
@@ -76,8 +76,10 @@ export function suggestSwap(ids,badId,pr,pool,lu,st,now){
   return {mine:mine||null,any:any||null}}
 const nm=(id,pr,pool)=>((pool.find(x=>x.id===id)||{}).n)||('#'+id);
 const fmtFive=(ids,cap,pr,pool)=>ids.map(id=>(id===cap?'© ':'• ')+nm(id,pr,pool)+(pr[id]?' ('+pr[id].v+')':'')).join('\n');
+// sklad liczy sie tylko dla NAJBLIZSZEGO meczu zawodnika (klucz meczu musi zaczynac sie od jego ko), inaczej stary sklad z poprzedniej kolejki
+const luOf=(id,lu,pr)=>{const e=((lu||{}).players||{})[id],ko=((pr||{})[id]||{}).ko;return e&&ko&&String(e.k||'').startsWith(ko)?e.l:undefined};
 const started=(id,pr,now)=>{const e=(pr||{})[id];return !!(e&&e.ko&&Date.parse(e.ko.replace(' ','T')+':00+01:00')<=now)};
-export function myState(ids,lu,st,pr,now){return Object.fromEntries(ids.filter(Boolean).filter(id=>!started(id,pr,now)).map(id=>[id,((lu.players||{})[id]||{}).l||'—']).map(([id,l])=>[id,l+'|'+((st.players||{})[id]||{}).s]))}
+export function myState(ids,lu,st,pr,now){return Object.fromEntries(ids.filter(Boolean).filter(id=>!started(id,pr,now)).map(id=>[id,luOf(id,lu,pr)||'—']).map(([id,l])=>[id,l+'|'+((st.players||{})[id]||{}).s]))}
 
 export async function runAlerts(env){
   const pk=await jget('picks-data/picks.json');if(!pk||!pk.five)return;
