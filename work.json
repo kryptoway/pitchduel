@@ -1,10 +1,15 @@
 {
- "generated": "2026-12-27T17:38+01:00",
+ "generated": "2026-12-28T11:34+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [],
- "n_check": 0,
+ "teams": [
+  "EVE",
+  "LEE",
+  "MCI",
+  "TOT"
+ ],
+ "n_check": 19,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -140,7 +145,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "10": {
    "n": "Antony|BET",
@@ -327,7 +333,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "21": {
    "n": "Chevalier|PSG",
@@ -426,8 +433,8 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Crystal Palace v AFC Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -531,7 +538,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "33": {
    "n": "Donnarumma|MCI",
@@ -548,7 +556,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "34": {
    "n": "Doué|PSG",
@@ -630,8 +639,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -650,7 +659,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "40": {
    "n": "Flekken|B04",
@@ -684,7 +694,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "42": {
    "n": "Gabriel Magalhães|ARS",
@@ -698,8 +709,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -786,7 +797,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "48": {
    "n": "Guirassy|BVB",
@@ -837,7 +849,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "51": {
    "n": "Gyökeres|ARS",
@@ -851,8 +864,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -871,7 +884,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "53": {
    "n": "Hakimi|PSG",
@@ -1038,8 +1052,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1123,8 +1137,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1160,7 +1174,8 @@
    "next": "2026-12-29 20:30",
    "m": "Tottenham Hotspur v Brighton & Hove Albion",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "70": {
    "n": "Kvaratskhelia|PSG",
@@ -1446,8 +1461,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1500,7 +1515,8 @@
    "next": "2026-12-29 20:30",
    "m": "Tottenham Hotspur v Brighton & Hove Albion",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "90": {
    "n": "Palacios|IPS",
@@ -1602,7 +1618,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "96": {
    "n": "Pope|NEW",
@@ -1636,7 +1653,8 @@
    "next": "2026-12-29 20:30",
    "m": "Tottenham Hotspur v Brighton & Hove Albion",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "98": {
    "n": "Pulisic|ACM",
@@ -1718,8 +1736,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1735,8 +1753,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1755,7 +1773,8 @@
    "next": "2026-12-29 20:30",
    "m": "Hull City v Leeds United",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1806,7 +1825,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "108": {
    "n": "Ruiz|PSG",
@@ -1840,7 +1860,8 @@
    "next": "2026-12-29 21:15",
    "m": "Everton v Manchester City",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 34 h"
   },
   "110": {
    "n": "Saka|ARS",
@@ -1854,8 +1875,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1871,8 +1892,8 @@
     "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html",
     "next": "2026-12-27 20:00"
    },
-   "next": "2026-12-27 20:00",
-   "m": "Crystal Palace v Arsenal",
+   "next": "2026-12-30 20:30",
+   "m": "Fulham v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1942,7 +1963,8 @@
    "next": "2026-12-29 20:30",
    "m": "Tottenham Hotspur v Brighton & Hove Albion",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "116": {
    "n": "Simón|ATH",
@@ -2078,7 +2100,8 @@
    "next": "2026-12-29 20:30",
    "m": "Tottenham Hotspur v Brighton & Hove Albion",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "124": {
    "n": "Trafford|LEE",
@@ -2095,7 +2118,8 @@
    "next": "2026-12-29 20:30",
    "m": "Hull City v Leeds United",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 33 h"
   },
   "125": {
    "n": "Upamecano|FCB",
