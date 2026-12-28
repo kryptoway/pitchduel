@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:34+01:00",
+ "generated": "2026-12-28T12:18+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
@@ -41,7 +41,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Newcastle United v Nottingham Forest",
+   "m": "Newcastle v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -92,7 +92,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -146,7 +146,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "10": {
    "n": "Antony|BET",
@@ -246,7 +246,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Manchester United v Sunderland",
+   "m": "Manchester United v SUN",
    "comp": "Premier League",
    "check": false
   },
@@ -280,7 +280,7 @@
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-30 21:15",
-   "m": "Ipswich Town v Chelsea",
+   "m": "Ipswich v Chelsea",
    "comp": "Premier League",
    "check": false
   },
@@ -334,7 +334,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "21": {
    "n": "Chevalier|PSG",
@@ -434,7 +434,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Crystal Palace v AFC Bournemouth",
+   "m": "Crystal Palace v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -468,7 +468,7 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Crystal Palace v AFC Bournemouth",
+   "m": "Crystal Palace v Bournemouth",
    "comp": "Premier League",
    "check": false
   },
@@ -502,7 +502,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Manchester United v Sunderland",
+   "m": "Manchester United v SUN",
    "comp": "Premier League",
    "check": false
   },
@@ -539,7 +539,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "33": {
    "n": "Donnarumma|MCI",
@@ -557,7 +557,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "34": {
    "n": "Doué|PSG",
@@ -623,7 +623,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -640,7 +640,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -660,7 +660,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "40": {
    "n": "Flekken|B04",
@@ -695,7 +695,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "42": {
    "n": "Gabriel Magalhães|ARS",
@@ -710,7 +710,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -727,7 +727,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Newcastle United v Nottingham Forest",
+   "m": "Newcastle v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -761,7 +761,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -798,7 +798,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "48": {
    "n": "Guirassy|BVB",
@@ -850,7 +850,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "51": {
    "n": "Gyökeres|ARS",
@@ -865,7 +865,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -885,7 +885,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "53": {
    "n": "Hakimi|PSG",
@@ -968,7 +968,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -1019,7 +1019,7 @@
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-30 21:15",
-   "m": "Ipswich Town v Chelsea",
+   "m": "Ipswich v Chelsea",
    "comp": "Premier League",
    "check": false
   },
@@ -1053,7 +1053,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1087,7 +1087,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -1138,7 +1138,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1172,10 +1172,10 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-29 20:30",
-   "m": "Tottenham Hotspur v Brighton & Hove Albion",
+   "m": "Tottenham v BHA",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "70": {
    "n": "Kvaratskhelia|PSG",
@@ -1292,7 +1292,7 @@
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-30 21:15",
-   "m": "Ipswich Town v Chelsea",
+   "m": "Ipswich v Chelsea",
    "comp": "Premier League",
    "check": false
   },
@@ -1309,7 +1309,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Manchester United v Sunderland",
+   "m": "Manchester United v SUN",
    "comp": "Premier League",
    "check": false
   },
@@ -1343,7 +1343,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Manchester United v Sunderland",
+   "m": "Manchester United v SUN",
    "comp": "Premier League",
    "check": false
   },
@@ -1462,7 +1462,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1513,10 +1513,10 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-29 20:30",
-   "m": "Tottenham Hotspur v Brighton & Hove Albion",
+   "m": "Tottenham v BHA",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "90": {
    "n": "Palacios|IPS",
@@ -1531,7 +1531,7 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-30 21:15",
-   "m": "Ipswich Town v Chelsea",
+   "m": "Ipswich v Chelsea",
    "comp": "Premier League",
    "check": false
   },
@@ -1548,7 +1548,7 @@
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-30 21:15",
-   "m": "Ipswich Town v Chelsea",
+   "m": "Ipswich v Chelsea",
    "comp": "Premier League",
    "check": false
   },
@@ -1599,7 +1599,7 @@
     "next": "2026-12-27 15:00"
    },
    "next": "2026-12-30 21:15",
-   "m": "Ipswich Town v Chelsea",
+   "m": "Ipswich v Chelsea",
    "comp": "Premier League",
    "check": false
   },
@@ -1619,7 +1619,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "96": {
    "n": "Pope|NEW",
@@ -1634,7 +1634,7 @@
     "next": "2026-12-26 21:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Newcastle United v Nottingham Forest",
+   "m": "Newcastle v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -1651,10 +1651,10 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-29 20:30",
-   "m": "Tottenham Hotspur v Brighton & Hove Albion",
+   "m": "Tottenham v BHA",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "98": {
    "n": "Pulisic|ACM",
@@ -1720,7 +1720,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Manchester United v Sunderland",
+   "m": "Manchester United v SUN",
    "comp": "Premier League",
    "check": false
   },
@@ -1737,7 +1737,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1754,7 +1754,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1771,10 +1771,10 @@
     "next": "2026-12-26 13:30"
    },
    "next": "2026-12-29 20:30",
-   "m": "Hull City v Leeds United",
+   "m": "HUL v Leeds",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1826,7 +1826,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "108": {
    "n": "Ruiz|PSG",
@@ -1861,7 +1861,7 @@
    "m": "Everton v Manchester City",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 34 h"
+   "why": "plays in 33 h"
   },
   "110": {
    "n": "Saka|ARS",
@@ -1876,7 +1876,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1893,7 +1893,7 @@
     "next": "2026-12-27 20:00"
    },
    "next": "2026-12-30 20:30",
-   "m": "Fulham v Arsenal",
+   "m": "FUL v Arsenal",
    "comp": "Premier League",
    "check": false
   },
@@ -1944,7 +1944,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Newcastle United v Nottingham Forest",
+   "m": "Newcastle v Nottingham Forest",
    "comp": "Premier League",
    "check": false
   },
@@ -1961,10 +1961,10 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-29 20:30",
-   "m": "Tottenham Hotspur v Brighton & Hove Albion",
+   "m": "Tottenham v BHA",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "116": {
    "n": "Simón|ATH",
@@ -2098,10 +2098,10 @@
     "next": "2026-12-26 16:00"
    },
    "next": "2026-12-29 20:30",
-   "m": "Tottenham Hotspur v Brighton & Hove Albion",
+   "m": "Tottenham v BHA",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "124": {
    "n": "Trafford|LEE",
@@ -2116,10 +2116,10 @@
     "next": "2026-12-26 13:30"
    },
    "next": "2026-12-29 20:30",
-   "m": "Hull City v Leeds United",
+   "m": "HUL v Leeds",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 33 h"
+   "why": "plays in 32 h"
   },
   "125": {
    "n": "Upamecano|FCB",
@@ -2168,7 +2168,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -2236,7 +2236,7 @@
     "next": "2026-12-26 18:30"
    },
    "next": "2026-12-30 21:15",
-   "m": "Aston Villa v Liverpool",
+   "m": "AVL v Liverpool",
    "comp": "Premier League",
    "check": false
   },
@@ -2287,7 +2287,7 @@
     "next": "2026-12-27 17:30"
    },
    "next": "2026-12-30 20:30",
-   "m": "Manchester United v Sunderland",
+   "m": "Manchester United v SUN",
    "comp": "Premier League",
    "check": false
   }
