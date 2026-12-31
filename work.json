@@ -1,20 +1,15 @@
 {
- "generated": "2026-12-30T18:17+01:00",
+ "generated": "2026-12-31T14:08+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
  "teams": [
-  "ARS",
-  "BOU",
-  "CHE",
-  "CRY",
-  "IPS",
-  "LIV",
-  "MUN",
-  "NEW",
-  "NFO"
+  "ATM",
+  "EVE",
+  "LEE",
+  "MUN"
  ],
- "n_check": 35,
+ "n_check": 15,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -29,7 +24,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -45,11 +40,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Newcastle v Nottingham Forest",
+   "next": "2027-01-02 16:00",
+   "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "4": {
    "n": "Akliouche|PSG",
@@ -64,7 +58,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -81,7 +75,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -97,11 +91,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "7": {
    "n": "Alvarez|ATM",
@@ -116,9 +109,10 @@
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
-   "m": "Rayo Vallecano v Atlético Madrid",
+   "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "8": {
    "n": "Amir Rrahmani|NAP",
@@ -133,7 +127,7 @@
     "next": "2027-01-03 18:00"
    },
    "next": "2027-01-03 18:00",
-   "m": "Parma v Napoli",
+   "m": "PAR v Napoli",
    "comp": "Serie A",
    "check": false
   },
@@ -150,7 +144,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -167,7 +161,7 @@
     "next": "2027-01-04 21:00"
    },
    "next": "2027-01-04 21:00",
-   "m": "Real Betis v Alavés",
+   "m": "Real Betis v ALA",
    "comp": "La Liga",
    "check": false
   },
@@ -184,7 +178,7 @@
     "next": "2027-01-03 12:30"
    },
    "next": "2027-01-03 12:30",
-   "m": "Internazionale v Sassuolo",
+   "m": "Inter v SAS",
    "comp": "Serie A",
    "check": false
   },
@@ -201,7 +195,7 @@
     "next": "2027-01-03 12:30"
    },
    "next": "2027-01-03 12:30",
-   "m": "Internazionale v Sassuolo",
+   "m": "Inter v SAS",
    "comp": "Serie A",
    "check": false
   },
@@ -218,7 +212,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -251,11 +245,11 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Manchester United v SUN",
+   "next": "2027-01-02 13:30",
+   "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 2 h"
+   "why": "plays in 47 h"
   },
   "16": {
    "n": "Burkardt|SGE",
@@ -286,11 +280,10 @@
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "Ipswich v Chelsea",
+   "next": "2027-01-03 15:00",
+   "m": "Chelsea v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "18": {
    "n": "Çalhanoglu|INT",
@@ -305,7 +298,7 @@
     "next": "2027-01-03 12:30"
    },
    "next": "2027-01-03 12:30",
-   "m": "Internazionale v Sassuolo",
+   "m": "Inter v SAS",
    "comp": "Serie A",
    "check": false
   },
@@ -322,7 +315,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -339,7 +332,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -356,7 +349,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -373,7 +366,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -390,7 +383,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -407,7 +400,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -424,7 +417,7 @@
     "next": "2027-01-03 18:00"
    },
    "next": "2027-01-03 18:00",
-   "m": "Parma v Napoli",
+   "m": "PAR v Napoli",
    "comp": "Serie A",
    "check": false
   },
@@ -440,11 +433,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Crystal Palace v Bournemouth",
+   "next": "2027-01-02 16:00",
+   "m": "BRE v Crystal Palace",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "27": {
    "n": "Dembélé|PSG",
@@ -459,7 +451,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -475,11 +467,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Crystal Palace v Bournemouth",
+   "next": "2027-01-02 18:30",
+   "m": "Bournemouth v AVL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -494,7 +485,7 @@
     "next": "2027-01-03 18:00"
    },
    "next": "2027-01-03 18:00",
-   "m": "Parma v Napoli",
+   "m": "PAR v Napoli",
    "comp": "Serie A",
    "check": false
   },
@@ -510,11 +501,11 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Manchester United v SUN",
+   "next": "2027-01-02 13:30",
+   "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 2 h"
+   "why": "plays in 47 h"
   },
   "31": {
    "n": "Díaz|FCB",
@@ -528,9 +519,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "32": {
@@ -546,7 +537,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -563,7 +554,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -580,7 +571,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -597,7 +588,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -614,7 +605,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -630,11 +621,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "38": {
    "n": "Eze|ARS",
@@ -648,11 +638,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "39": {
    "n": "Fernández|MCI",
@@ -667,7 +656,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -701,7 +690,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -717,11 +706,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "43": {
    "n": "Gibbs-White|NFO",
@@ -735,11 +723,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Newcastle v Nottingham Forest",
+   "next": "2027-01-02 16:00",
+   "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "44": {
    "n": "Gnabry|FCB",
@@ -753,9 +740,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "45": {
@@ -770,11 +757,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "46": {
    "n": "Grimaldo|ATM",
@@ -789,9 +775,10 @@
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
-   "m": "Rayo Vallecano v Atlético Madrid",
+   "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "47": {
    "n": "Guéhi|MCI",
@@ -806,7 +793,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -840,7 +827,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -857,7 +844,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -873,11 +860,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "52": {
    "n": "Haaland|MCI",
@@ -892,7 +878,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -909,7 +895,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -926,7 +912,7 @@
     "next": "2027-01-02 17:00"
    },
    "next": "2027-01-02 17:00",
-   "m": "Brest v Marseille",
+   "m": "BRS v Marseille",
    "comp": "Ligue 1",
    "check": false
   },
@@ -943,7 +929,7 @@
     "next": "2027-01-03 18:00"
    },
    "next": "2027-01-03 18:00",
-   "m": "Parma v Napoli",
+   "m": "PAR v Napoli",
    "comp": "Serie A",
    "check": false
   },
@@ -960,7 +946,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -976,11 +962,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "58": {
    "n": "Joan García|BAR",
@@ -995,7 +980,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1012,7 +997,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -1028,11 +1013,10 @@
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "Ipswich v Chelsea",
+   "next": "2027-01-03 15:00",
+   "m": "Chelsea v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "61": {
    "n": "Jonathan David|ATM",
@@ -1047,9 +1031,10 @@
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
-   "m": "Rayo Vallecano v Atlético Madrid",
+   "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "62": {
    "n": "Jurriën Timber|ARS",
@@ -1063,11 +1048,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "63": {
    "n": "Kane|FCB",
@@ -1081,9 +1065,9 @@
     "src": "https://www.90min.de/vor-jahres-endspiel-gegen-werder-kompany-deutet-neue-bayern-sorgen-an",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "64": {
@@ -1098,11 +1082,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "65": {
    "n": "Kimmich|FCB",
@@ -1116,9 +1099,9 @@
     "src": "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-werder-bremen-prediction-team-news-lineups_611321.html",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "66": {
@@ -1150,11 +1133,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "68": {
    "n": "Koundé|BAR",
@@ -1169,7 +1151,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1186,7 +1168,7 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1203,7 +1185,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -1220,7 +1202,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1237,7 +1219,7 @@
     "next": "2027-01-03 12:30"
    },
    "next": "2027-01-03 12:30",
-   "m": "Internazionale v Sassuolo",
+   "m": "Inter v SAS",
    "comp": "Serie A",
    "check": false
   },
@@ -1254,9 +1236,10 @@
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
-   "m": "Rayo Vallecano v Atlético Madrid",
+   "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "74": {
    "n": "Locatelli|JUV",
@@ -1271,7 +1254,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Bologna v Juventus",
+   "m": "BOL v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -1288,7 +1271,7 @@
     "next": "2027-01-02 20:45"
    },
    "next": "2027-01-02 20:45",
-   "m": "Monza v AC Milan",
+   "m": "MNZ v Ac Milan",
    "comp": "Serie A",
    "check": false
   },
@@ -1304,11 +1287,10 @@
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "Ipswich v Chelsea",
+   "next": "2027-01-03 15:00",
+   "m": "Chelsea v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "77": {
    "n": "Matheus Cunha|MUN",
@@ -1322,11 +1304,11 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Manchester United v SUN",
+   "next": "2027-01-02 13:30",
+   "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 2 h"
+   "why": "plays in 47 h"
   },
   "78": {
    "n": "Mbappé|RMD",
@@ -1341,7 +1323,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -1357,11 +1339,11 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Manchester United v SUN",
+   "next": "2027-01-02 13:30",
+   "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 2 h"
+   "why": "plays in 47 h"
   },
   "80": {
    "n": "McTominay|NAP",
@@ -1376,7 +1358,7 @@
     "next": "2027-01-03 18:00"
    },
    "next": "2027-01-03 18:00",
-   "m": "Parma v Napoli",
+   "m": "PAR v Napoli",
    "comp": "Serie A",
    "check": false
   },
@@ -1409,9 +1391,9 @@
     "src": "https://www.90min.de/vor-jahres-endspiel-gegen-werder-kompany-deutet-neue-bayern-sorgen-an",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "83": {
@@ -1444,7 +1426,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -1461,9 +1443,10 @@
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
-   "m": "Rayo Vallecano v Atlético Madrid",
+   "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "86": {
    "n": "Ødegaard|ARS",
@@ -1477,11 +1460,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "87": {
    "n": "Olise|FCB",
@@ -1495,9 +1477,9 @@
     "src": "https://www.rotowire.com/soccer/headlines/michael-olise-injury-still-uncertain-for-bremen-554038",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "88": {
@@ -1513,7 +1495,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1530,7 +1512,7 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1546,11 +1528,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-chelsea-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "Ipswich v Chelsea",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "91": {
    "n": "Palmer|CHE",
@@ -1564,11 +1545,10 @@
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "Ipswich v Chelsea",
+   "next": "2027-01-03 15:00",
+   "m": "Chelsea v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "92": {
    "n": "Pavlovic|ACM",
@@ -1583,7 +1563,7 @@
     "next": "2027-01-02 20:45"
    },
    "next": "2027-01-02 20:45",
-   "m": "Monza v AC Milan",
+   "m": "MNZ v Ac Milan",
    "comp": "Serie A",
    "check": false
   },
@@ -1600,7 +1580,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1616,11 +1596,10 @@
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "Ipswich v Chelsea",
+   "next": "2027-01-03 15:00",
+   "m": "Chelsea v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "95": {
    "n": "Pickford|EVE",
@@ -1635,9 +1614,10 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-01 21:00",
-   "m": "Leeds United v Everton",
+   "m": "Leeds v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 31 h"
   },
   "96": {
    "n": "Pope|NEW",
@@ -1651,11 +1631,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Newcastle v Nottingham Forest",
+   "next": "2027-01-03 15:00",
+   "m": "Chelsea v Newcastle",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "97": {
    "n": "Porro|TOT",
@@ -1670,7 +1649,7 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1687,7 +1666,7 @@
     "next": "2027-01-02 20:45"
    },
    "next": "2027-01-02 20:45",
-   "m": "Monza v AC Milan",
+   "m": "MNZ v Ac Milan",
    "comp": "Serie A",
    "check": false
   },
@@ -1721,7 +1700,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1737,11 +1716,11 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Manchester United v SUN",
+   "next": "2027-01-02 13:30",
+   "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 2 h"
+   "why": "plays in 47 h"
   },
   "102": {
    "n": "Raya|ARS",
@@ -1755,11 +1734,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "103": {
    "n": "Rice|ARS",
@@ -1773,11 +1751,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "104": {
    "n": "Rodon|LEE",
@@ -1792,9 +1769,10 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-01 21:00",
-   "m": "Leeds United v Everton",
+   "m": "Leeds v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 31 h"
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1809,7 +1787,7 @@
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
-   "m": "Espanyol v Barcelona",
+   "m": "ESP v Barcelona",
    "comp": "La Liga",
    "check": false
   },
@@ -1826,9 +1804,10 @@
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
-   "m": "Rayo Vallecano v Atlético Madrid",
+   "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "107": {
    "n": "Rúben Dias|MCI",
@@ -1843,7 +1822,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1860,7 +1839,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -1877,7 +1856,7 @@
     "next": "2026-12-29 21:15"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1893,11 +1872,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "111": {
    "n": "Saliba|ARS",
@@ -1911,11 +1889,10 @@
     "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "FUL v Arsenal",
+   "next": "2027-01-02 16:00",
+   "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "112": {
    "n": "Sánchez|COM",
@@ -1930,7 +1907,7 @@
     "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
-   "m": "Como v Lecce",
+   "m": "Como v LEC",
    "comp": "Serie A",
    "check": false
   },
@@ -1963,11 +1940,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Newcastle v Nottingham Forest",
+   "next": "2027-01-02 16:00",
+   "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 2 h"
+   "check": false
   },
   "115": {
    "n": "Simons|TOT",
@@ -1982,7 +1958,7 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -1999,7 +1975,7 @@
     "next": "2027-01-03 18:30"
    },
    "next": "2027-01-03 18:30",
-   "m": "Racing Santander v Athletic Club",
+   "m": "RAC v Athletic Club",
    "comp": "La Liga",
    "check": false
   },
@@ -2016,7 +1992,7 @@
     "next": "2027-01-02 18:00"
    },
    "next": "2027-01-02 18:00",
-   "m": "AS Roma v Frosinone",
+   "m": "As Roma v FRO",
    "comp": "Serie A",
    "check": false
   },
@@ -2066,9 +2042,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "121": {
@@ -2118,7 +2094,7 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-03 17:30",
-   "m": "Manchester City v Tottenham Hotspur",
+   "m": "Manchester City v Tottenham",
    "comp": "Premier League",
    "check": false
   },
@@ -2135,9 +2111,10 @@
     "next": "2026-12-29 20:30"
    },
    "next": "2027-01-01 21:00",
-   "m": "Leeds United v Everton",
+   "m": "Leeds v Everton",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 31 h"
   },
   "125": {
    "n": "Upamecano|FCB",
@@ -2151,9 +2128,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-09 18:30",
+   "m": "Borussia Mönchengladbach v Bayern Munich",
+   "comp": "Bundesliga",
    "check": false
   },
   "126": {
@@ -2169,7 +2146,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -2185,11 +2162,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "128": {
    "n": "Vicario|JUV",
@@ -2204,7 +2180,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Bologna v Juventus",
+   "m": "BOL v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -2221,7 +2197,7 @@
     "next": "2027-01-03 16:15"
    },
    "next": "2027-01-03 16:15",
-   "m": "Real Madrid v Getafe",
+   "m": "Real Madrid v GET",
    "comp": "La Liga",
    "check": false
   },
@@ -2238,7 +2214,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Lens v Paris Saint-Germain",
+   "m": "LEN v Paris Saint Germain",
    "comp": "Ligue 1",
    "check": false
   },
@@ -2254,11 +2230,10 @@
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
     "next": "2026-12-30 21:15"
    },
-   "next": "2026-12-30 21:15",
-   "m": "AVL v Liverpool",
+   "next": "2027-01-02 16:00",
+   "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 3 h"
+   "check": false
   },
   "132": {
    "n": "Woltemade|JUV",
@@ -2273,7 +2248,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Bologna v Juventus",
+   "m": "BOL v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -2290,7 +2265,7 @@
     "next": "2027-01-03 20:45"
    },
    "next": "2027-01-03 20:45",
-   "m": "Bologna v Juventus",
+   "m": "BOL v Juventus",
    "comp": "Serie A",
    "check": false
   },
@@ -2306,11 +2281,11 @@
     "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
     "next": "2026-12-30 20:30"
    },
-   "next": "2026-12-30 20:30",
-   "m": "Manchester United v SUN",
+   "next": "2027-01-02 13:30",
+   "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 2 h"
+   "why": "plays in 47 h"
   }
  }
 }
