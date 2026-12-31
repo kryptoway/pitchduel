@@ -1,15 +1,23 @@
 {
- "generated": "2026-12-31T14:08+01:00",
+ "generated": "2026-12-31T18:30+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
  "teams": [
+  "ARS",
   "ATM",
+  "BOU",
+  "CRY",
   "EVE",
+  "IPS",
   "LEE",
-  "MUN"
+  "LIV",
+  "MUN",
+  "NFO",
+  "OM",
+  "ROM"
  ],
- "n_check": 15,
+ "n_check": 40,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -43,7 +51,8 @@
    "next": "2027-01-02 16:00",
    "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "4": {
    "n": "Akliouche|PSG",
@@ -94,7 +103,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "7": {
    "n": "Alvarez|ATM",
@@ -112,7 +122,7 @@
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
    "check": true,
-   "why": "plays in 48 h"
+   "why": "plays in 43 h"
   },
   "8": {
    "n": "Amir Rrahmani|NAP",
@@ -249,7 +259,7 @@
    "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 47 h"
+   "why": "plays in 43 h"
   },
   "16": {
    "n": "Burkardt|SGE",
@@ -436,7 +446,8 @@
    "next": "2027-01-02 16:00",
    "m": "BRE v Crystal Palace",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "27": {
    "n": "Dembélé|PSG",
@@ -470,7 +481,8 @@
    "next": "2027-01-02 18:30",
    "m": "Bournemouth v AVL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 48 h"
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -505,7 +517,7 @@
    "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 47 h"
+   "why": "plays in 43 h"
   },
   "31": {
    "n": "Díaz|FCB",
@@ -624,7 +636,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "38": {
    "n": "Eze|ARS",
@@ -641,7 +654,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "39": {
    "n": "Fernández|MCI",
@@ -672,9 +686,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-10 17:30",
+   "m": "Hamburg SV v Bayer Leverkusen",
+   "comp": "Bundesliga",
    "check": false
   },
   "41": {
@@ -709,7 +723,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "43": {
    "n": "Gibbs-White|NFO",
@@ -726,7 +741,8 @@
    "next": "2027-01-02 16:00",
    "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "44": {
    "n": "Gnabry|FCB",
@@ -760,7 +776,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "46": {
    "n": "Grimaldo|ATM",
@@ -778,7 +795,7 @@
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
    "check": true,
-   "why": "plays in 48 h"
+   "why": "plays in 43 h"
   },
   "47": {
    "n": "Guéhi|MCI",
@@ -863,7 +880,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "52": {
    "n": "Haaland|MCI",
@@ -914,7 +932,8 @@
    "next": "2027-01-02 17:00",
    "m": "BRS v Marseille",
    "comp": "Ligue 1",
-   "check": false
+   "check": true,
+   "why": "plays in 46 h"
   },
   "55": {
    "n": "Højlund|NAP",
@@ -965,7 +984,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "58": {
    "n": "Joan García|BAR",
@@ -1034,7 +1054,7 @@
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
    "check": true,
-   "why": "plays in 48 h"
+   "why": "plays in 43 h"
   },
   "62": {
    "n": "Jurriën Timber|ARS",
@@ -1051,7 +1071,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "63": {
    "n": "Kane|FCB",
@@ -1085,7 +1106,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "65": {
    "n": "Kimmich|FCB",
@@ -1136,7 +1158,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "68": {
    "n": "Koundé|BAR",
@@ -1239,7 +1262,7 @@
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
    "check": true,
-   "why": "plays in 48 h"
+   "why": "plays in 43 h"
   },
   "74": {
    "n": "Locatelli|JUV",
@@ -1308,7 +1331,7 @@
    "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 47 h"
+   "why": "plays in 43 h"
   },
   "78": {
    "n": "Mbappé|RMD",
@@ -1343,7 +1366,7 @@
    "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 47 h"
+   "why": "plays in 43 h"
   },
   "80": {
    "n": "McTominay|NAP",
@@ -1446,7 +1469,7 @@
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
    "check": true,
-   "why": "plays in 48 h"
+   "why": "plays in 43 h"
   },
   "86": {
    "n": "Ødegaard|ARS",
@@ -1463,7 +1486,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "87": {
    "n": "Olise|FCB",
@@ -1531,7 +1555,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "91": {
    "n": "Palmer|CHE",
@@ -1617,7 +1642,7 @@
    "m": "Leeds v Everton",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 31 h"
+   "why": "plays in 26 h"
   },
   "96": {
    "n": "Pope|NEW",
@@ -1682,9 +1707,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-10 17:30",
+   "m": "Hamburg SV v Bayer Leverkusen",
+   "comp": "Bundesliga",
    "check": false
   },
   "100": {
@@ -1720,7 +1745,7 @@
    "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 47 h"
+   "why": "plays in 43 h"
   },
   "102": {
    "n": "Raya|ARS",
@@ -1737,7 +1762,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "103": {
    "n": "Rice|ARS",
@@ -1754,7 +1780,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "104": {
    "n": "Rodon|LEE",
@@ -1772,7 +1799,7 @@
    "m": "Leeds v Everton",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 31 h"
+   "why": "plays in 26 h"
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1807,7 +1834,7 @@
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
    "check": true,
-   "why": "plays in 48 h"
+   "why": "plays in 43 h"
   },
   "107": {
    "n": "Rúben Dias|MCI",
@@ -1875,7 +1902,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "111": {
    "n": "Saliba|ARS",
@@ -1892,7 +1920,8 @@
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "112": {
    "n": "Sánchez|COM",
@@ -1943,7 +1972,8 @@
    "next": "2027-01-02 16:00",
    "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "115": {
    "n": "Simons|TOT",
@@ -1994,7 +2024,8 @@
    "next": "2027-01-02 18:00",
    "m": "As Roma v FRO",
    "comp": "Serie A",
-   "check": false
+   "check": true,
+   "why": "plays in 47 h"
   },
   "118": {
    "n": "Stiller|STU",
@@ -2059,9 +2090,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-10 17:30",
+   "m": "Hamburg SV v Bayer Leverkusen",
+   "comp": "Bundesliga",
    "check": false
   },
   "122": {
@@ -2076,9 +2107,9 @@
     "src": "-",
     "next": "-"
    },
-   "next": "-",
-   "m": "-",
-   "comp": "-",
+   "next": "2027-01-10 17:30",
+   "m": "Hamburg SV v Bayer Leverkusen",
+   "comp": "Bundesliga",
    "check": false
   },
   "123": {
@@ -2114,7 +2145,7 @@
    "m": "Leeds v Everton",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 31 h"
+   "why": "plays in 26 h"
   },
   "125": {
    "n": "Upamecano|FCB",
@@ -2165,7 +2196,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "128": {
    "n": "Vicario|JUV",
@@ -2233,7 +2265,8 @@
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": false
+   "check": true,
+   "why": "plays in 45 h"
   },
   "132": {
    "n": "Woltemade|JUV",
@@ -2285,7 +2318,7 @@
    "m": "BHA v Manchester United",
    "comp": "Premier League",
    "check": true,
-   "why": "plays in 47 h"
+   "why": "plays in 43 h"
   }
  }
 }
