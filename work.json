@@ -1,23 +1,10 @@
 {
- "generated": "2026-12-31T18:30+01:00",
+ "generated": "2027-01-01T11:37+01:00",
  "espn_ok": true,
  "horizon_days": 10,
  "check_hours": 48,
- "teams": [
-  "ARS",
-  "ATM",
-  "BOU",
-  "CRY",
-  "EVE",
-  "IPS",
-  "LEE",
-  "LIV",
-  "MUN",
-  "NFO",
-  "OM",
-  "ROM"
- ],
- "n_check": 40,
+ "teams": [],
+ "n_check": 0,
  "players": {
   "2": {
    "n": "Adeyemi|BAR",
@@ -27,8 +14,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Not on injury list (ysscores 27 Dec); no rotation info.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -44,15 +31,14 @@
     "s": "bench",
     "p": "unlikely",
     "ret": "-",
-    "c": "Not mentioned in Newcastle v Forest news; backup role unchanged (Squawka 28 Dec).",
+    "c": "Not mentioned in Newcastle v Forest news; backup role unchanged (Squawka 28 Dec); no newer info",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
-    "next": "2026-12-30 20:30"
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "4": {
    "n": "Akliouche|PSG",
@@ -96,33 +82,31 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on injury list; predicted in goal (Squawka 28 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "c": "Not on Liverpool injury list (Squawka 31 Dec).",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "7": {
    "n": "Alvarez|ATM",
    "club": "ATM",
    "pos": "FWD",
    "prev": {
-    "s": "injured",
-    "p": "unlikely",
-    "ret": "no date",
-    "c": "Foot trauma; still pending evolution on 17 Dec, no club clearance.",
-    "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "s": "fit",
+    "p": "likely",
+    "ret": "-",
+    "c": "Back in group training, expected to start v Rayo (ESPN 29 Dec).",
+    "src": "https://www.espn.com.ar/futbol/espana/nota/_/id/17684527/julian-alvarez-titular-juega-atletico-madrid-vs-rayo-vallecano",
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "8": {
    "n": "Amir Rrahmani|NAP",
@@ -151,7 +135,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -251,15 +235,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on Man Utd injury/suspension list (Sports Mole 28 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "next": "2026-12-30 20:30"
+    "c": "Available, played v Sunderland (Sports Mole 30 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+    "next": "2027-01-02 13:30"
    },
    "next": "2027-01-02 13:30",
    "m": "BHA v Manchester United",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "16": {
    "n": "Burkardt|SGE",
@@ -288,7 +271,7 @@
     "ret": "-",
     "c": "Not on Chelsea injury list (Sports Mole 28 Dec); in predicted XI.",
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "next": "2026-12-30 21:15"
+    "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
    "m": "Chelsea v Newcastle",
@@ -339,7 +322,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -388,8 +371,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Not on injury list (ysscores 27 Dec); no rotation info.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -439,15 +422,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Predicted in goal, no injury noted (Squawka 28 Dec).",
+    "c": "Predicted in goal, no injury noted (Squawka 28 Dec); no newer info",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
-    "next": "2026-12-30 20:30"
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "BRE v Crystal Palace",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "27": {
    "n": "Dembélé|PSG",
@@ -474,15 +456,14 @@
     "s": "bench",
     "p": "unlikely",
     "ret": "-",
-    "c": "Not injured; Petrovic predicted in goal (Squawka 28 Dec).",
+    "c": "Not injured; Petrovic predicted in goal (Squawka 28 Dec); no newer info",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
-    "next": "2026-12-30 20:30"
+    "next": "2027-01-02 18:30"
    },
    "next": "2027-01-02 18:30",
    "m": "Bournemouth v AVL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 48 h"
+   "check": false
   },
   "29": {
    "n": "Di Lorenzo|NAP",
@@ -509,15 +490,14 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "Not on injury list (Sports Mole 28 Dec); bench role, start unclear.",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not injured; out of favour (Sports Mole 30 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+    "next": "2027-01-02 13:30"
    },
    "next": "2027-01-02 13:30",
    "m": "BHA v Manchester United",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "31": {
    "n": "Díaz|FCB",
@@ -546,7 +526,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -563,7 +543,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -628,16 +608,15 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "16 Jan 2027 v Crystal Palace (possible)",
-    "c": "Achilles; listed out (Squawka 28 Dec), return possible mid/late Jan.",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "ret": "16 Jan (possible)",
+    "c": "Calf/shin/heel injury; out (Squawka 31 Dec).",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "38": {
    "n": "Eze|ARS",
@@ -647,15 +626,14 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec). Rotation risk unchanged.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury list (Sports Mole 31 Dec); rotation risk unchanged.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "39": {
    "n": "Fernández|MCI",
@@ -667,7 +645,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -701,7 +679,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -716,15 +694,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury/suspension list (Sports Mole 31 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "43": {
    "n": "Gibbs-White|NFO",
@@ -734,15 +711,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Likely to start; no injury noted (Squawka 28 Dec).",
+    "c": "Likely to start; no injury noted (Squawka 28 Dec); no newer info",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
-    "next": "2026-12-30 20:30"
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "44": {
    "n": "Gnabry|FCB",
@@ -767,17 +743,16 @@
    "pos": "MID",
    "prev": {
     "s": "injured",
-    "p": "no",
+    "p": "unlikely",
     "ret": "no date",
-    "c": "Doubt per Squawka 28 Dec; earlier heel injury, unconfirmed return.",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "c": "Ankle/foot doubt (Squawka 31 Dec).",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "46": {
    "n": "Grimaldo|ATM",
@@ -787,15 +762,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Club says no injury, only fatigue; rested in cup, may return to XI.",
-    "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "c": "No absence reported; probable left-back (ESPN 29 Dec).",
+    "src": "https://www.espn.com.ar/futbol/espana/nota/_/id/17684527/julian-alvarez-titular-juega-atletico-madrid-vs-rayo-vallecano",
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "47": {
    "n": "Guéhi|MCI",
@@ -807,7 +781,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -858,7 +832,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -873,15 +847,14 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec). Rotation risk unchanged.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury list (Sports Mole 31 Dec); rotation risk unchanged.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "52": {
    "n": "Haaland|MCI",
@@ -893,7 +866,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -925,15 +898,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Played the full 90 at Lyon; some cup rotation possible against lower-league Castanet.",
+    "c": "Played the full 90 at Lyon; some cup rotation possible against lower-league Castanet; no newer info",
     "src": "https://www.maxifoot.fr/football/article-66857.htm",
     "next": "2027-01-02 17:00"
    },
    "next": "2027-01-02 17:00",
    "m": "BRS v Marseille",
    "comp": "Ligue 1",
-   "check": true,
-   "why": "plays in 46 h"
+   "check": false
   },
   "55": {
    "n": "Højlund|NAP",
@@ -977,26 +949,25 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on injury list; predicted to start (Squawka 28 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "c": "Not on Liverpool injury list (Squawka 31 Dec).",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "58": {
    "n": "Joan García|BAR",
    "club": "BAR",
    "pos": "GK",
    "prev": {
-    "s": "fit",
-    "p": "likely",
+    "s": "unclear",
+    "p": "50-50",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Broken nose v Real Sociedad; may play with mask (27 Dec).",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1031,7 +1002,7 @@
     "ret": "30 Dec v Ipswich (possible)",
     "c": "Knee scare v Coventry; major doubt, tests pending; sources conflict.",
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "next": "2026-12-30 21:15"
+    "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
    "m": "Chelsea v Newcastle",
@@ -1046,15 +1017,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury; ahead in race for striker spot.",
-    "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "c": "No injury; competing with Lee for striker spot (ESPN 29 Dec).",
+    "src": "https://www.espn.com.ar/futbol/espana/nota/_/id/17684527/julian-alvarez-titular-juega-atletico-madrid-vs-rayo-vallecano",
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "62": {
    "n": "Jurriën Timber|ARS",
@@ -1064,15 +1034,14 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec). Rotation risk unchanged.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury list (Sports Mole 31 Dec); rotation risk unchanged.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "63": {
    "n": "Kane|FCB",
@@ -1096,18 +1065,17 @@
    "club": "LIV",
    "pos": "DEF",
    "prev": {
-    "s": "fit",
-    "p": "yes",
-    "ret": "-",
-    "c": "Not on injury list; predicted at left-back (Squawka 28 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "s": "suspended",
+    "p": "no",
+    "ret": "1 match",
+    "c": "Listed suspended for Coventry (Squawka 31 Dec); single source.",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "65": {
    "n": "Kimmich|FCB",
@@ -1151,15 +1119,14 @@
     "s": "bench",
     "p": "50-50",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec). Rotation risk unchanged.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury list (Sports Mole 31 Dec); rotation risk unchanged.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "68": {
    "n": "Koundé|BAR",
@@ -1169,8 +1136,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Not on injury list (ysscores 27 Dec); no rotation info.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1188,7 +1155,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -1219,9 +1186,9 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "Espanyol 2 Jan 2027",
-    "c": "Hamstring injury; on sidelines per 14 Dec report, individual training only.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "ret": "Espanyol 2 Jan (expected)",
+    "c": "Hamstring; expected back v Espanyol per 27 Dec reports, unconfirmed return.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1254,15 +1221,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported.",
-    "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "c": "Not on Atletico absence lists (ESPN 29 Dec).",
+    "src": "https://www.espn.com.ar/futbol/espana/nota/_/id/17684527/julian-alvarez-titular-juega-atletico-madrid-vs-rayo-vallecano",
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "74": {
    "n": "Locatelli|JUV",
@@ -1289,8 +1255,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
-    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
+    "c": "Probable XI, no injury (Calciomercato 30 Dec).",
+    "src": "https://www.calciomercato.com/scommesse/pronostici/monza-milan-02-01-2027/A~blt66a36559b4def906",
     "next": "2027-01-02 20:45"
    },
    "next": "2027-01-02 20:45",
@@ -1308,7 +1274,7 @@
     "ret": "-",
     "c": "Not on Chelsea injury list (Sports Mole 28 Dec); predicted in goal.",
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "next": "2026-12-30 21:15"
+    "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
    "m": "Chelsea v Newcastle",
@@ -1320,18 +1286,17 @@
    "club": "MUN",
    "pos": "FWD",
    "prev": {
-    "s": "fit",
-    "p": "likely",
-    "ret": "-",
-    "c": "Not on injury list (Sports Mole 28 Dec); minutes managed.",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "next": "2026-12-30 20:30"
+    "s": "unclear",
+    "p": "50-50",
+    "ret": "assess near kickoff",
+    "c": "Absent v Sunderland; Brighton availability unclear (Sports Mole 30 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+    "next": "2027-01-02 13:30"
    },
    "next": "2027-01-02 13:30",
    "m": "BHA v Manchester United",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "78": {
    "n": "Mbappé|RMD",
@@ -1358,15 +1323,14 @@
     "s": "unclear",
     "p": "50-50",
     "ret": "assess near kickoff",
-    "c": "Limped off v Arsenal; not on 28 Dec list but unconfirmed return.",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "next": "2026-12-30 20:30"
+    "c": "Limped off v Arsenal; no fresh status found.",
+    "src": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+    "next": "2027-01-02 13:30"
    },
    "next": "2027-01-02 13:30",
    "m": "BHA v Manchester United",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "80": {
    "n": "McTominay|NAP",
@@ -1459,17 +1423,16 @@
    "pos": "GK",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "No injury or doubt reported.",
-    "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "c": "Not injured; probable in goal (ESPN 29 Dec).",
+    "src": "https://www.espn.com.ar/futbol/espana/nota/_/id/17684527/julian-alvarez-titular-juega-atletico-madrid-vs-rayo-vallecano",
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "86": {
    "n": "Ødegaard|ARS",
@@ -1479,15 +1442,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury/suspension list (Sports Mole 31 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "87": {
    "n": "Olise|FCB",
@@ -1514,8 +1476,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Not on injury list (ysscores 27 Dec); no rotation info.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1533,7 +1495,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -1548,15 +1510,14 @@
     "s": "injured",
     "p": "no",
     "ret": "no date",
-    "c": "Thigh injury; out, not in predicted XI (Squawka 28 Dec).",
+    "c": "Thigh injury; out, not in predicted XI (Squawka 28 Dec); no newer info",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-ipswich-town-vs-chelsea-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "91": {
    "n": "Palmer|CHE",
@@ -1568,7 +1529,7 @@
     "ret": "-",
     "c": "Not on Chelsea injury list (Sports Mole 28 Dec); in predicted XI.",
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "next": "2026-12-30 21:15"
+    "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
    "m": "Chelsea v Newcastle",
@@ -1583,8 +1544,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
-    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
+    "c": "Probable XI, no injury (Calciomercato 30 Dec).",
+    "src": "https://www.calciomercato.com/scommesse/pronostici/monza-milan-02-01-2027/A~blt66a36559b4def906",
     "next": "2027-01-02 20:45"
    },
    "next": "2027-01-02 20:45",
@@ -1599,9 +1560,9 @@
    "prev": {
     "s": "injured",
     "p": "no",
-    "ret": "Real Sociedad 19 Dec (unconfirmed)",
-    "c": "Flick hopes to have him Sat (14 Dec); not confirmed, unconfirmed return.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "ret": "Espanyol 2 Jan (unconfirmed)",
+    "c": "Adductor; reported recovered 27 Dec, unconfirmed return.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1619,7 +1580,7 @@
     "ret": "-",
     "c": "Fit, but one booking from a ban (Sports Mole 28 Dec).",
     "src": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "next": "2026-12-30 21:15"
+    "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
    "m": "Chelsea v Newcastle",
@@ -1634,15 +1595,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
-    "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "c": "Predicted XI, no injury (Sports Mole 31 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "next": "2027-01-01 21:00"
    },
    "next": "2027-01-01 21:00",
    "m": "Leeds v Everton",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 26 h"
+   "check": false
   },
   "96": {
    "n": "Pope|NEW",
@@ -1654,7 +1614,7 @@
     "ret": "-",
     "c": "Back-up to Hornicek; not mentioned in injury news (Squawka 28 Dec).",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
-    "next": "2026-12-30 20:30"
+    "next": "2027-01-03 15:00"
    },
    "next": "2027-01-03 15:00",
    "m": "Chelsea v Newcastle",
@@ -1671,7 +1631,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -1686,8 +1646,8 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
-    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
+    "c": "Probable XI, no injury (Calciomercato 30 Dec).",
+    "src": "https://www.calciomercato.com/scommesse/pronostici/monza-milan-02-01-2027/A~blt66a36559b4def906",
     "next": "2027-01-02 20:45"
    },
    "next": "2027-01-02 20:45",
@@ -1720,8 +1680,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Not on injury list (ysscores 27 Dec); no rotation info.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1737,15 +1697,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Not on injury list (Sports Mole 28 Dec); minutes managed after hip injury.",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "next": "2026-12-30 20:30"
+    "c": "Available, played v Sunderland (Sports Mole 30 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+    "next": "2027-01-02 13:30"
    },
    "next": "2027-01-02 13:30",
    "m": "BHA v Manchester United",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "102": {
    "n": "Raya|ARS",
@@ -1755,15 +1714,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury/suspension list (Sports Mole 31 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "103": {
    "n": "Rice|ARS",
@@ -1773,15 +1731,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury/suspension list (Sports Mole 31 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "104": {
    "n": "Rodon|LEE",
@@ -1791,15 +1748,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
-    "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "c": "Predicted XI, no injury (Sports Mole 31 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "next": "2027-01-01 21:00"
    },
    "next": "2027-01-01 21:00",
    "m": "Leeds v Everton",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 26 h"
+   "check": false
   },
   "105": {
    "n": "Rodri|BAR",
@@ -1809,8 +1765,8 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "No injury reported; absent list (14 Dec) excludes him; no league rotation info.",
-    "src": "https://sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/news/red-hot-barcelona-in-line-for-double-injury-boost-vs-real-sociedad_611186.html",
+    "c": "Not on injury list (ysscores 27 Dec); no rotation info.",
+    "src": "https://www.ysscores.com/en/news/14135170/flick-welcomes-2027-with-key-returns-at-barcelona",
     "next": "2027-01-02 21:00"
    },
    "next": "2027-01-02 21:00",
@@ -1824,17 +1780,16 @@
    "pos": "DEF",
    "prev": {
     "s": "fit",
-    "p": "likely",
+    "p": "yes",
     "ret": "-",
-    "c": "No injury; competing for a centre-back spot.",
-    "src": "https://www.comuniate.com/noticias/39749/celta-atletico-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "c": "Not injured; in probable XI (ESPN 29 Dec).",
+    "src": "https://www.espn.com.ar/futbol/espana/nota/_/id/17684527/julian-alvarez-titular-juega-atletico-madrid-vs-rayo-vallecano",
     "next": "2027-01-02 14:00"
    },
    "next": "2027-01-02 14:00",
    "m": "RAY v Atletico Madrid",
    "comp": "La Liga",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   },
   "107": {
    "n": "Rúben Dias|MCI",
@@ -1846,7 +1801,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -1880,7 +1835,7 @@
     "ret": "-",
     "c": "Backup keeper; not on injury list, Donnarumma first choice.",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 21:15"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -1894,16 +1849,15 @@
    "prev": {
     "s": "injured",
     "p": "unlikely",
-    "ret": "30 Dec v Fulham (possible)",
-    "c": "Quad; major doubt, needs training assessment, Arteta says ahead of schedule.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "ret": "2 Jan v Ipswich (possible)",
+    "c": "Quad; major doubt, could return v Ipswich (Sports Mole 31 Dec).",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "111": {
    "n": "Saliba|ARS",
@@ -1913,15 +1867,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Not on Arsenal injury/suspension list (Sports Mole 28 Dec). Load managed after back injury.",
-    "src": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "next": "2026-12-30 20:30"
+    "c": "Not on Arsenal injury list (Sports Mole 31 Dec); load managed after back injury.",
+    "src": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-latest-arsenal-injury-suspension-list-vs-ipswich-town_612132.html",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Arsenal v Ipswich",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "112": {
    "n": "Sánchez|COM",
@@ -1965,15 +1918,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Predicted in goal, no injury noted (Squawka 28 Dec).",
+    "c": "Predicted in goal, no injury noted (Squawka 28 Dec); no newer info",
     "src": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
-    "next": "2026-12-30 20:30"
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Nottingham Forest v FUL",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "115": {
    "n": "Simons|TOT",
@@ -1985,7 +1937,7 @@
     "ret": "27 Feb 2027 (possible)",
     "c": "Knee/ACL; FFS says 27 Feb, earlier note said April (sources conflict).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -2017,15 +1969,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "Listed as starter in probable XI (FantaMaster 16 Dec); no injury reported.",
-    "src": "https://www.fantamaster.it/probabili-formazioni-16-giornata-seriea-titolari-ballottaggi-novita/",
+    "c": "Probable XI, no injury reported (Calciomercato 30 Dec).",
+    "src": "https://www.calciomercato.com/scommesse/pronostici/roma-frosinone-02-01-2027/A~blt122e415245b21b61",
     "next": "2027-01-02 18:00"
    },
    "next": "2027-01-02 18:00",
    "m": "As Roma v FRO",
    "comp": "Serie A",
-   "check": true,
-   "why": "plays in 47 h"
+   "check": false
   },
   "118": {
    "n": "Stiller|STU",
@@ -2122,7 +2073,7 @@
     "ret": "-",
     "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
     "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "next": "2027-01-03 17:30"
    },
    "next": "2027-01-03 17:30",
    "m": "Manchester City v Tottenham",
@@ -2137,15 +2088,14 @@
     "s": "fit",
     "p": "yes",
     "ret": "-",
-    "c": "No concerns; not on injury/suspension lists (FFS, 27 Dec).",
-    "src": "https://www.fantasyfootballscout.co.uk/fantasy-football-injuries/",
-    "next": "2026-12-29 20:30"
+    "c": "Predicted XI, no injury (Sports Mole 31 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "next": "2027-01-01 21:00"
    },
    "next": "2027-01-01 21:00",
    "m": "Leeds v Everton",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 26 h"
+   "check": false
   },
   "125": {
    "n": "Upamecano|FCB",
@@ -2189,15 +2139,14 @@
     "s": "injured",
     "p": "unlikely",
     "ret": "no date",
-    "c": "Knee; listed out by Squawka 28 Dec (single low-quality source).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "c": "Knee doubt (Squawka 31 Dec).",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "128": {
    "n": "Vicario|JUV",
@@ -2258,15 +2207,14 @@
     "s": "fit",
     "p": "likely",
     "ret": "-",
-    "c": "Not on injury list, but absent from one predicted XI (Squawka 28 Dec).",
-    "src": "https://www.squawka.com/ca/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "next": "2026-12-30 21:15"
+    "c": "Not on Liverpool injury list (Squawka 31 Dec).",
+    "src": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+    "next": "2027-01-02 16:00"
    },
    "next": "2027-01-02 16:00",
    "m": "Liverpool v COV",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 45 h"
+   "check": false
   },
   "132": {
    "n": "Woltemade|JUV",
@@ -2310,15 +2258,14 @@
     "s": "injured",
     "p": "no",
     "ret": "no date",
-    "c": "Hamstring; out, lengthy absence expected (Sports Mole 28 Dec).",
-    "src": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "next": "2026-12-30 20:30"
+    "c": "Hamstring; absent v Sunderland, no return date (Sports Mole 30 Dec).",
+    "src": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/news/not-all-good-news-man-utd-suffer-huge-blow-as-important-midfielder-is-ruled-out-of-brighton-contest_612129.html",
+    "next": "2027-01-02 13:30"
    },
    "next": "2027-01-02 13:30",
    "m": "BHA v Manchester United",
    "comp": "Premier League",
-   "check": true,
-   "why": "plays in 43 h"
+   "check": false
   }
  }
 }
