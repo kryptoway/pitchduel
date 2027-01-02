@@ -631,3 +631,12 @@
 {"t":"2027-01-01T23:37:58Z","k":"2027-01-03 15:00|NEW","m":"Wellington Phoenix FC vs. Newcastle United Jets FC","ko":"2027-01-03 15:00","w":27,"d":21,"l":52,"vol":33101,"src":"polymarket"}
 {"t":"2027-01-01T23:37:58Z","k":"2027-01-02 18:00|ROM","m":"AS Roma vs. Frosinone Calcio","ko":"2027-01-02 18:00","w":68,"d":17,"l":15,"vol":2499,"src":"polymarket"}
 {"t":"2027-01-01T23:37:58Z","k":"2027-01-03 17:30|TOT","m":"Manchester City FC vs. Tottenham Hotspur FC","ko":"2027-01-03 17:30","w":19,"d":23,"l":58,"vol":6037,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 20:45|ACM","m":"AC Monza vs. AC Milan","ko":"2027-01-02 20:45","w":52,"d":26,"l":22,"vol":6294,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 16:00|ARS","m":"Arsenal FC vs. Ipswich Town FC","ko":"2027-01-02 16:00","w":86,"d":10,"l":4,"vol":195951,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 21:00|BAR","m":"RCD Espanyol de Barcelona vs. FC Barcelona","ko":"2027-01-02 21:00","w":83,"d":10,"l":7,"vol":256572,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 18:30|BOU","m":"AFC Bournemouth vs. Aston Villa FC","ko":"2027-01-02 18:30","w":43,"d":27,"l":30,"vol":38185,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 16:00|CRY","m":"Brentford FC vs. Crystal Palace FC","ko":"2027-01-02 16:00","w":16,"d":21,"l":63,"vol":18362,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-03 12:30|INT","m":"FC Internazionale Milano vs. US Sassuolo Calcio","ko":"2027-01-03 12:30","w":80,"d":13,"l":7,"vol":2762,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 16:00|IPS","m":"Arsenal FC vs. Ipswich Town FC","ko":"2027-01-02 16:00","w":4,"d":10,"l":86,"vol":195951,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-03 15:00|NEW","m":"Wellington Phoenix FC vs. Newcastle United Jets FC","ko":"2027-01-03 15:00","w":100,"d":0,"l":0,"vol":655062,"src":"polymarket"}
+{"t":"2027-01-02T06:15:50Z","k":"2027-01-02 18:00|ROM","m":"AS Roma vs. Frosinone Calcio","ko":"2027-01-02 18:00","w":69,"d":17,"l":14,"vol":12582,"src":"polymarket"}
